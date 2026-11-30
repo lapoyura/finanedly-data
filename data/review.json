@@ -2675,7 +2675,7 @@
    "source": "https://www.wikidata.org/wiki/Q30504331",
    "sector_group": "Технологии",
    "notes": [
-    "сектор определён по типу объекта в Wikidata: free and open-source software, digital currency, cryptocurrency, directed acyclic graph ledger"
+    "сектор определён по типу объекта в Wikidata: digital currency, cryptocurrency, directed acyclic graph ledger, free and open-source software"
    ],
    "problems": [
     "возможно, не компания: cryptocurrency, торгуется только на криптобиржах",
@@ -4372,8 +4372,8 @@
    "sectors": [],
    "industries": [],
    "founded": 2008,
-   "exchange": "Мумбаи (BSE)",
-   "ticker": "543320",
+   "exchange": "Мумбаи (NSE)",
+   "ticker": "ZOMATO",
    "founders": [],
    "ceo": [],
    "hq": [

@@ -8,60 +8,35 @@
 ## Убраны (0)
 —
 
-## Изменились (53)
-- Samsung: ticker: 005935 → 005930
-- BMW: ticker: BMW3 → BMW
-- Alphabet: ticker: GOOGL → GOOG
-- Ericsson: ticker: ERIC B → ERIC A
-- Berkshire Hathaway: ticker: BRK.B → BRK.A
-- Industrial and Commercial Bank of China: ticker: 4604 → 1398
-- Viacom: ticker: VIAB → VIA
-- Engie: sector: Нефть и газ → Электроэнергетика; sectors: ['Нефть и газ'] → ['Электроэнергетика']
-- 21st Century Fox: ticker: TFCFA → TFCF
-- Western Union: sector: Банки → Платежи и финтех; sectors: ['Банки'] → ['Платежи и финтех']
-- Euronext: sector: Банки → Инвестиции и биржи; sectors: ['Банки'] → ['Инвестиции и биржи']
-- Electrolux: ticker: ELUX B → ELUX A
-- Under Armour: ticker: UAA → UA
-- Enel: sector: Нефть и газ → Электроэнергетика; sectors: ['Нефть и газ'] → ['Электроэнергетика']
-- Discovery: ticker: DISCB → DISCA
-- China Mobile: ticker: 80941 → 0941
-- Henkel KGaA: ticker: HEN3 → HEN
-- Mil Moscow Helicopter Plant: ticker: None → MVZM
-- Leonardo: ticker: LDO → FNC
-- Fox: ticker: FOXA → FOX
-- Wiley: ticker: WLYB → WLY
-- ICICI Bank: exchange: Мумбаи (NSE) → Мумбаи (BSE); ticker: ICICIBANK → 532174
-- Tata Steel: exchange: Мумбаи (NSE) → Мумбаи (BSE); ticker: TATASTEEL → 500470
-- KazMunayGas: exchange: Астана → Алматы; ticker: KMG → KMGZ
-- Bank of Brazil: ticker: BBAS11 → BBAS3
-- Axis Bank: exchange: Мумбаи (NSE) → Мумбаи (BSE); ticker: AXISBANK → 532215
-- Life Insurance Corporation of India: exchange: Мумбаи (NSE) → Мумбаи (BSE); ticker: LICI → 543526
-- Taurus: ticker: TASA15 → TASA3
-- Kazatomprom: exchange: Астана → Алматы; ticker: KAP → KZAP
-- Nice: ticker: None → NICE
-- Sartorius: ticker: SRT3 → SRT
-- Israel: ticker: None → ILCO
-- Bandhan Bank: exchange: Мумбаи (NSE) → Мумбаи (BSE); ticker: BANDHANBNK → 541153
-- Paz Retail And Energy: ticker: None → PZOL
-- Jio Platforms: exchange: Мумбаи (NSE) → Мумбаи (BSE); ticker: JPL → 545004
-- First International Bank Of Israel: ticker: None → FIBI
-- IDBI Bank: exchange: Мумбаи (NSE) → Мумбаи (BSE); ticker: IDBI → 500116
-- Virgin Australia Regional Airlines: ticker: VAH → SXR
-- Reliance Infrastructure: exchange: Мумбаи (NSE) → Мумбаи (BSE)
-- South Indian Bank: exchange: Мумбаи (NSE) → Мумбаи (BSE); ticker: SOUTHBANK → 532218
-- Tata Chemicals: exchange: Мумбаи (NSE) → Мумбаи (BSE)
-- Mizrahi Tefahot Bank: ticker: None → MZTF
-- Oil Refineries: ticker: None → ORL
-- Atlantic Petroleum: exchange: Осло → Копенгаген; ticker: ATLA NOK → ATLA DKK
-- Zillow: ticker: ZG → Z
-- Halyk Bank of Kazakhstan: exchange: Астана → Алматы
-- Vodafone Idea: exchange: Мумбаи (NSE) → Мумбаи (BSE); ticker: IDEA → 532822
-- Balkrishna Industries: exchange: Мумбаи (NSE) → Мумбаи (BSE); ticker: BALKRISIND → 502355
-- BTG Pactual: ticker: BPAC11 → BPAC3
-- Banco Santander (Brasil): ticker: SANB11 → SANB3
-- DLF: exchange: Мумбаи (NSE) → Мумбаи (BSE); ticker: DLF → 532868
-- Adama Agricultural Solutions: ticker: None → ADAMA
-- Idea Cellular: exchange: Мумбаи (NSE) → Мумбаи (BSE); ticker: IDEA → 532822
+## Изменились (28)
+- Tata Motors: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 544569 → TMCV
+- Infosys limited: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 500209 → INFY
+- State Bank of India: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 500112 → SBIN
+- Reliance Industries: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 500325 → RELIANCE
+- Bajaj Auto: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 532977 → BAJAJ-AUTO
+- Hindustan Aeronautics: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 541154 → HAL
+- ICICI Bank: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 532174 → ICICIBANK
+- Tata Steel: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 500470 → TATASTEEL
+- Wipro: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 507685 → WIPRO
+- Axis Bank: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 532215 → AXISBANK
+- Sun Pharmaceutical: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 524715 → SUNPHARMA
+- Life Insurance Corporation of India: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 543526 → LICI
+- Kotak Mahindra Bank: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 500247 → KOTAKBANK
+- HCL Technologies: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 532281 → HCLTECH
+- Bharat Dynamics: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 541143 → BDL
+- Bandhan Bank: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 541153 → BANDHANBNK
+- Jio Platforms: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 545004 → JPL
+- IDBI Bank: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 500116 → IDBI
+- Reliance Infrastructure: exchange: Мумбаи (BSE) → Мумбаи (NSE)
+- South Indian Bank: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 532218 → SOUTHBANK
+- Tata Chemicals: exchange: Мумбаи (BSE) → Мумбаи (NSE)
+- Hyundai Motor India: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 544274 → HYUNDAI
+- Vodafone Idea: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 532822 → IDEA
+- Balkrishna Industries: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 502355 → BALKRISIND
+- Dhanlaxmi Bank: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 532180 → DHANBANK
+- DLF: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 532868 → DLF
+- Vedanta: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 500295 → VEDL
+- Idea Cellular: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 532822 → IDEA
 
 ## Ручные правки (overrides.json): применено 34
 
