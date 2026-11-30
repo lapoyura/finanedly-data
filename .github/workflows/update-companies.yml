@@ -8,6 +8,11 @@ on:
 permissions:
   contents: write
 
+# Не запускать два сбора одновременно
+concurrency:
+  group: update-companies
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -27,5 +32,14 @@ jobs:
           git config user.name "finanedly-bot"
           git config user.email "actions@users.noreply.github.com"
           git add data/
-          git diff --cached --quiet || git commit -m "Обновление базы компаний $(date +%F)"
-          git push
+          if git diff --cached --quiet; then echo "Изменений нет"; exit 0; fi
+          git commit -m "Обновление базы компаний $(date +%F)"
+          # Пока шёл сбор, в репозиторий могли загрузить файлы (скрипт, overrides.json).
+          # Сначала подтягиваем их, потом сохраняем базу; при конфликте в data/ побеждает свежесобранная база.
+          for i in 1 2 3; do
+            if git pull --rebase -X theirs origin main && git push origin HEAD:main; then exit 0; fi
+            echo "Не получилось сохранить, попытка $i из 3 — жду 15 секунд"
+            git rebase --abort 2>/dev/null || true
+            sleep 15
+          done
+          exit 1
