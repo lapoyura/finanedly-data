@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-27",
- "count": 2241,
+ "updated": "2026-11-30",
+ "count": 2242,
  "sources": [
   "Wikidata (CC0)",
   "SEC EDGAR"
@@ -8,7 +8,7 @@
  "levels": {
   "лёгкий": 48,
   "средний": 282,
-  "сложный": 742,
+  "сложный": 743,
   "эксперт": 1169
  },
  "sectors": {
@@ -754,7 +754,7 @@
    "hq": [
     "Дирборн"
    ],
-   "popularity": 116,
+   "popularity": 117,
    "level": "лёгкий",
    "source": "https://www.wikidata.org/wiki/Q44294",
    "market_cap_usd": 40481000000,
@@ -2259,8 +2259,8 @@
    "popularity": 85,
    "level": "лёгкий",
    "source": "https://www.wikidata.org/wiki/Q182477",
-   "market_cap_usd": 3031000000000,
-   "market_cap_date": "2026-11-21",
+   "market_cap_usd": 3634000000000,
+   "market_cap_date": "2026-11-29",
    "market_cap_currency": "USD",
    "employees": 42000,
    "employees_date": "2026-01-25",
@@ -2705,6 +2705,56 @@
    }
   },
   {
+   "id": "Q19900",
+   "name": "Oracle",
+   "name_ru": "Oracle",
+   "aliases": [
+    "Big Red",
+    "ORCL",
+    "Oracle Corporation",
+    "Oracle International Corporation (Redwood Shores, CA)",
+    "oracle.com"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Программы и облачные сервисы",
+   "sectors": [
+    "Программы и облачные сервисы"
+   ],
+   "industries": [
+    "software development",
+    "information technology consulting"
+   ],
+   "founded": 1977,
+   "exchange": "NYSE",
+   "ticker": "ORCL",
+   "founders": [
+    "Лоуренс Эллисон",
+    "Боб Майнер",
+    "Эд Оутс"
+   ],
+   "ceo": [],
+   "hq": [
+    "Остин"
+   ],
+   "popularity": 79,
+   "level": "средний",
+   "source": "https://www.wikidata.org/wiki/Q19900",
+   "market_cap_usd": 390805000000,
+   "market_cap_date": "2026-11-14",
+   "market_cap_currency": "USD",
+   "employees": 162000,
+   "employees_date": "2025-05-31",
+   "sector_group": "Технологии",
+   "sec": {
+    "cik": "0001341439",
+    "revenue_usd": 67357000000,
+    "net_income_usd": 17087000000,
+    "fiscal_year": 2026,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001341439"
+   }
+  },
+  {
    "id": "Q53247",
    "name": "Panasonic",
    "name_ru": "Panasonic",
@@ -2908,56 +2958,6 @@
    "sector_group": "Промышленность"
   },
   {
-   "id": "Q19900",
-   "name": "Oracle",
-   "name_ru": "Oracle",
-   "aliases": [
-    "Big Red",
-    "ORCL",
-    "Oracle Corporation",
-    "Oracle International Corporation (Redwood Shores, CA)",
-    "oracle.com"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Программы и облачные сервисы",
-   "sectors": [
-    "Программы и облачные сервисы"
-   ],
-   "industries": [
-    "software development",
-    "information technology consulting"
-   ],
-   "founded": 1977,
-   "exchange": "NYSE",
-   "ticker": "ORCL",
-   "founders": [
-    "Лоуренс Эллисон",
-    "Боб Майнер",
-    "Эд Оутс"
-   ],
-   "ceo": [],
-   "hq": [
-    "Остин"
-   ],
-   "popularity": 78,
-   "level": "средний",
-   "source": "https://www.wikidata.org/wiki/Q19900",
-   "market_cap_usd": 390805000000,
-   "market_cap_date": "2026-11-14",
-   "market_cap_currency": "USD",
-   "employees": 162000,
-   "employees_date": "2025-05-31",
-   "sector_group": "Технологии",
-   "sec": {
-    "cik": "0001341439",
-    "revenue_usd": 67357000000,
-    "net_income_usd": 17087000000,
-    "fiscal_year": 2026,
-    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001341439"
-   }
-  },
-  {
    "id": "Q259011",
    "name": "Motorola",
    "name_ru": null,
@@ -3057,6 +3057,49 @@
    "employees_date": "2020-12-31",
    "employees_old": true,
    "sector_group": "Технологии"
+  },
+  {
+   "id": "Q55931",
+   "name": "Hyundai Motor",
+   "name_ru": "Hyundai Motor",
+   "aliases": [
+    "005380",
+    "HYMTF",
+    "HYUD",
+    "Hyeondae",
+    "Hyundai",
+    "Hyundai Motor Company",
+    "Hyundai Motor Europe",
+    "Hyŏndae",
+    "Хундай",
+    "Хёндэ"
+   ],
+   "country": "Республика Корея",
+   "region": "Азия",
+   "sector": "Автомобили и автодетали",
+   "sectors": [
+    "Автомобили и автодетали"
+   ],
+   "industries": [
+    "automotive industry"
+   ],
+   "founded": 1967,
+   "exchange": "Сеул",
+   "ticker": "005380",
+   "founders": [
+    "Чон Чжу-ён"
+   ],
+   "ceo": [
+    "Chung Eui-sun"
+   ],
+   "hq": [
+    "Сеул"
+   ],
+   "popularity": 77,
+   "level": "средний",
+   "source": "https://www.wikidata.org/wiki/Q55931",
+   "edited": true,
+   "sector_group": "Транспорт"
   },
   {
    "id": "Q154950",
@@ -3258,49 +3301,6 @@
     "fiscal_year": 2025,
     "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001652044"
    }
-  },
-  {
-   "id": "Q55931",
-   "name": "Hyundai Motor",
-   "name_ru": "Hyundai Motor",
-   "aliases": [
-    "005380",
-    "HYMTF",
-    "HYUD",
-    "Hyeondae",
-    "Hyundai",
-    "Hyundai Motor Company",
-    "Hyundai Motor Europe",
-    "Hyŏndae",
-    "Хундай",
-    "Хёндэ"
-   ],
-   "country": "Республика Корея",
-   "region": "Азия",
-   "sector": "Автомобили и автодетали",
-   "sectors": [
-    "Автомобили и автодетали"
-   ],
-   "industries": [
-    "automotive industry"
-   ],
-   "founded": 1967,
-   "exchange": "Сеул",
-   "ticker": "005380",
-   "founders": [
-    "Чон Чжу-ён"
-   ],
-   "ceo": [
-    "Chung Eui-sun"
-   ],
-   "hq": [
-    "Сеул"
-   ],
-   "popularity": 76,
-   "level": "средний",
-   "source": "https://www.wikidata.org/wiki/Q55931",
-   "edited": true,
-   "sector_group": "Транспорт"
   },
   {
    "id": "Q170614",
@@ -6105,8 +6105,8 @@
    "popularity": 61,
    "level": "средний",
    "source": "https://www.wikidata.org/wiki/Q487907",
-   "market_cap_usd": 352049000000,
-   "market_cap_date": "2026-11-14",
+   "market_cap_usd": 338593000000,
+   "market_cap_date": "2026-11-29",
    "market_cap_currency": "USD",
    "employees": 213000,
    "employees_date": "2023-12-31",
@@ -6409,10 +6409,9 @@
    "popularity": 59,
    "level": "средний",
    "source": "https://www.wikidata.org/wiki/Q192314",
-   "market_cap_usd": 686132000000,
-   "market_cap_date": "2025-05-01",
+   "market_cap_usd": 857656000000,
+   "market_cap_date": "2026-11-29",
    "market_cap_currency": "USD",
-   "market_cap_stale": true,
    "employees": 271025,
    "employees_date": "2021-12-31",
    "employees_old": true,
@@ -7426,10 +7425,9 @@
    "popularity": 55,
    "level": "средний",
    "source": "https://www.wikidata.org/wiki/Q194360",
-   "market_cap_usd": 118000000000,
-   "market_cap_date": "2022-08-05",
+   "market_cap_usd": 212163000000,
+   "market_cap_date": "2026-11-29",
    "market_cap_currency": "USD",
-   "market_cap_stale": true,
    "employees": 64000,
    "employees_date": "2021-01-01",
    "employees_old": true,
@@ -9772,8 +9770,8 @@
    "popularity": 50,
    "level": "средний",
    "source": "https://www.wikidata.org/wiki/Q219508",
-   "market_cap_usd": 205262000000,
-   "market_cap_date": "2026-11-14",
+   "market_cap_usd": 191325000000,
+   "market_cap_date": "2026-11-29",
    "market_cap_currency": "USD",
    "employees": 219000,
    "employees_date": "2016-01-01",
@@ -9832,6 +9830,41 @@
    "sector_group": "Потребительские товары",
    "notes": [
     "страна компании (Испания) не совпадает со страной штаб-квартиры (Франция) — взята страна штаб-квартиры"
+   ]
+  },
+  {
+   "id": "Q406643",
+   "name": "AirAsia",
+   "name_ru": "AirAsia",
+   "aliases": [
+    "5099",
+    "AK",
+    "Air Asia",
+    "AirAsia Berhad"
+   ],
+   "country": "Малайзия",
+   "region": "Азия",
+   "sector": "Перевозки и логистика",
+   "sectors": [
+    "Перевозки и логистика"
+   ],
+   "industries": [],
+   "founded": 1993,
+   "exchange": "Куала-Лумпур",
+   "ticker": "5099",
+   "founders": [],
+   "ceo": [
+    "Riad Asmat"
+   ],
+   "hq": [
+    "Куала-Лумпур"
+   ],
+   "popularity": 50,
+   "level": "средний",
+   "source": "https://www.wikidata.org/wiki/Q406643",
+   "sector_group": "Транспорт",
+   "notes": [
+    "сектор определён по типу объекта в Wikidata: airline, public company"
    ]
   },
   {
@@ -10210,41 +10243,6 @@
    }
   },
   {
-   "id": "Q406643",
-   "name": "AirAsia",
-   "name_ru": "AirAsia",
-   "aliases": [
-    "5099",
-    "AK",
-    "Air Asia",
-    "AirAsia Berhad"
-   ],
-   "country": "Малайзия",
-   "region": "Азия",
-   "sector": "Перевозки и логистика",
-   "sectors": [
-    "Перевозки и логистика"
-   ],
-   "industries": [],
-   "founded": 1993,
-   "exchange": "Куала-Лумпур",
-   "ticker": "5099",
-   "founders": [],
-   "ceo": [
-    "Riad Asmat"
-   ],
-   "hq": [
-    "Куала-Лумпур"
-   ],
-   "popularity": 49,
-   "level": "средний",
-   "source": "https://www.wikidata.org/wiki/Q406643",
-   "sector_group": "Транспорт",
-   "notes": [
-    "сектор определён по типу объекта в Wikidata: airline, public company"
-   ]
-  },
-  {
    "id": "Q459477",
    "name": "FedEx",
    "name_ru": "FedEx",
@@ -10479,10 +10477,9 @@
    "popularity": 49,
    "level": "средний",
    "source": "https://www.wikidata.org/wiki/Q744149",
-   "market_cap_usd": 243673000000,
-   "market_cap_date": "2025-05-12",
+   "market_cap_usd": 246992000000,
+   "market_cap_date": "2026-11-29",
    "market_cap_currency": "USD",
-   "market_cap_stale": true,
    "employees": 150500,
    "employees_date": null,
    "employees_old": true,
@@ -16003,9 +16000,8 @@
    "popularity": 38,
    "level": "сложный",
    "source": "https://www.wikidata.org/wiki/Q1632461",
-   "employees": 220000,
-   "employees_date": "2022-01-01",
-   "employees_old": true,
+   "employees": 215000,
+   "employees_date": "2025-01-01",
    "sector_group": "Энергетика и сырьё"
   },
   {
@@ -17373,6 +17369,56 @@
    "sector_group": "Транспорт"
   },
   {
+   "id": "Q1416215",
+   "name": "GoDaddy",
+   "name_ru": "Go Daddy",
+   "aliases": [
+    "GDDY",
+    "Go Daddy",
+    "GoDaddy Inc.",
+    "GoDaddy, Inc.",
+    "GoDaddy, LLC"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Платежи и финтех",
+   "sectors": [
+    "Платежи и финтех"
+   ],
+   "industries": [
+    "commerce",
+    "e-commerce",
+    "payment terminal",
+    "payment processing",
+    "web hosting service",
+    "fintech"
+   ],
+   "founded": 1997,
+   "exchange": "NYSE",
+   "ticker": "GDDY",
+   "founders": [
+    "Bob Parsons"
+   ],
+   "ceo": [],
+   "hq": [
+    "Темпе"
+   ],
+   "popularity": 36,
+   "level": "сложный",
+   "source": "https://www.wikidata.org/wiki/Q1416215",
+   "employees": 5990,
+   "employees_date": "2017-01-01",
+   "employees_old": true,
+   "sector_group": "Финансы",
+   "sec": {
+    "cik": "0001609711",
+    "revenue_usd": 4951100000,
+    "net_income_usd": 875000000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001609711"
+   }
+  },
+  {
    "id": "Q157852",
    "name": "Deutsche Börse",
    "name_ru": "Deutsche Börse",
@@ -17992,56 +18038,6 @@
    "level": "сложный",
    "source": "https://www.wikidata.org/wiki/Q10910065",
    "sector_group": "Транспорт"
-  },
-  {
-   "id": "Q1416215",
-   "name": "GoDaddy",
-   "name_ru": "Go Daddy",
-   "aliases": [
-    "GDDY",
-    "Go Daddy",
-    "GoDaddy Inc.",
-    "GoDaddy, Inc.",
-    "GoDaddy, LLC"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Платежи и финтех",
-   "sectors": [
-    "Платежи и финтех"
-   ],
-   "industries": [
-    "commerce",
-    "e-commerce",
-    "payment terminal",
-    "payment processing",
-    "web hosting service",
-    "fintech"
-   ],
-   "founded": 1997,
-   "exchange": "NYSE",
-   "ticker": "GDDY",
-   "founders": [
-    "Bob Parsons"
-   ],
-   "ceo": [],
-   "hq": [
-    "Темпе"
-   ],
-   "popularity": 35,
-   "level": "сложный",
-   "source": "https://www.wikidata.org/wiki/Q1416215",
-   "employees": 5990,
-   "employees_date": "2017-01-01",
-   "employees_old": true,
-   "sector_group": "Финансы",
-   "sec": {
-    "cik": "0001609711",
-    "revenue_usd": 4951100000,
-    "net_income_usd": 875000000,
-    "fiscal_year": 2025,
-    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001609711"
-   }
   },
   {
    "id": "Q1471346",
@@ -21116,8 +21112,8 @@
     "iron and steel industry in India"
    ],
    "founded": 1907,
-   "exchange": "Мумбаи (BSE)",
-   "ticker": "500470",
+   "exchange": "Мумбаи (NSE)",
+   "ticker": "TATASTEEL",
    "founders": [
     "Дорабджи Тата"
    ],
@@ -22962,6 +22958,53 @@
    "sector_group": "Транспорт"
   },
   {
+   "id": "Q24890758",
+   "name": "CrowdStrike",
+   "name_ru": "CrowdStrike",
+   "aliases": [
+    "CRWD",
+    "CrowdStrikes Holdings",
+    "CrowdStrikes Holdings, Inc."
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Программы и облачные сервисы",
+   "sectors": [
+    "Программы и облачные сервисы"
+   ],
+   "industries": [
+    "computer security"
+   ],
+   "founded": 2011,
+   "exchange": "NASDAQ",
+   "ticker": "CRWD",
+   "founders": [
+    "Дмитрий Альперович",
+    "George Kurtz"
+   ],
+   "ceo": [],
+   "hq": [
+    "Остин"
+   ],
+   "popularity": 31,
+   "level": "сложный",
+   "source": "https://www.wikidata.org/wiki/Q24890758",
+   "market_cap_usd": 234932000000,
+   "market_cap_date": "2026-11-21",
+   "market_cap_currency": "USD",
+   "employees": 7925,
+   "employees_date": "2024-01-01",
+   "employees_old": true,
+   "sector_group": "Технологии",
+   "sec": {
+    "cik": "0001535527",
+    "revenue_usd": null,
+    "net_income_usd": -162502000,
+    "fiscal_year": 2026,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001535527"
+   }
+  },
+  {
    "id": "Q313542",
    "name": "Tsingtao Brewery",
    "name_ru": "Циндао",
@@ -23488,6 +23531,9 @@
    "popularity": 31,
    "level": "сложный",
    "source": "https://www.wikidata.org/wiki/Q735261",
+   "market_cap_usd": 262114000000,
+   "market_cap_date": "2026-11-29",
+   "market_cap_currency": "USD",
    "sector_group": "Финансы"
   },
   {
@@ -24311,53 +24357,6 @@
    "sector_group": "Технологии"
   },
   {
-   "id": "Q24890758",
-   "name": "CrowdStrike",
-   "name_ru": "CrowdStrike",
-   "aliases": [
-    "CRWD",
-    "CrowdStrikes Holdings",
-    "CrowdStrikes Holdings, Inc."
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Программы и облачные сервисы",
-   "sectors": [
-    "Программы и облачные сервисы"
-   ],
-   "industries": [
-    "computer security"
-   ],
-   "founded": 2011,
-   "exchange": "NASDAQ",
-   "ticker": "CRWD",
-   "founders": [
-    "Дмитрий Альперович",
-    "George Kurtz"
-   ],
-   "ceo": [],
-   "hq": [
-    "Остин"
-   ],
-   "popularity": 30,
-   "level": "сложный",
-   "source": "https://www.wikidata.org/wiki/Q24890758",
-   "market_cap_usd": 234932000000,
-   "market_cap_date": "2026-11-21",
-   "market_cap_currency": "USD",
-   "employees": 7925,
-   "employees_date": "2024-01-01",
-   "employees_old": true,
-   "sector_group": "Технологии",
-   "sec": {
-    "cik": "0001535527",
-    "revenue_usd": null,
-    "net_income_usd": -162502000,
-    "fiscal_year": 2026,
-    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001535527"
-   }
-  },
-  {
    "id": "Q29921278",
    "name": "Nio",
    "name_ru": "NIO",
@@ -25079,6 +25078,9 @@
    "popularity": 29,
    "level": "сложный",
    "source": "https://www.wikidata.org/wiki/Q1194832",
+   "market_cap_usd": 190900000000,
+   "market_cap_date": "2026-11-29",
+   "market_cap_currency": "USD",
    "sector_group": "Финансы"
   },
   {
@@ -30749,6 +30751,9 @@
    "popularity": 26,
    "level": "сложный",
    "source": "https://www.wikidata.org/wiki/Q589288",
+   "market_cap_usd": 100706000000,
+   "market_cap_date": "2026-11-29",
+   "market_cap_currency": "USD",
    "sector_group": "Финансы",
    "sec": {
     "cik": "0001390777",
@@ -32862,6 +32867,38 @@
     "fiscal_year": null,
     "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000892450"
    }
+  },
+  {
+   "id": "Q545579",
+   "name": "JAC",
+   "name_ru": "JAC Motors",
+   "aliases": [
+    "600418",
+    "Anhui Jianghuai Automobile Co., Ltd.",
+    "JAC Group",
+    "JAC Motors"
+   ],
+   "country": "Китай",
+   "region": "Азия",
+   "sector": "Автомобили и автодетали",
+   "sectors": [
+    "Автомобили и автодетали"
+   ],
+   "industries": [
+    "automotive industry"
+   ],
+   "founded": 1964,
+   "exchange": "Шанхай",
+   "ticker": "600418",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Хэфэй"
+   ],
+   "popularity": 25,
+   "level": "сложный",
+   "source": "https://www.wikidata.org/wiki/Q545579",
+   "sector_group": "Транспорт"
   },
   {
    "id": "Q570473",
@@ -35059,38 +35096,6 @@
    "employees_date": null,
    "employees_old": true,
    "sector_group": "Энергетика и сырьё"
-  },
-  {
-   "id": "Q545579",
-   "name": "JAC",
-   "name_ru": "JAC Motors",
-   "aliases": [
-    "600418",
-    "Anhui Jianghuai Automobile Co., Ltd.",
-    "JAC Group",
-    "JAC Motors"
-   ],
-   "country": "Китай",
-   "region": "Азия",
-   "sector": "Автомобили и автодетали",
-   "sectors": [
-    "Автомобили и автодетали"
-   ],
-   "industries": [
-    "automotive industry"
-   ],
-   "founded": 1964,
-   "exchange": "Шанхай",
-   "ticker": "600418",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Хэфэй"
-   ],
-   "popularity": 24,
-   "level": "сложный",
-   "source": "https://www.wikidata.org/wiki/Q545579",
-   "sector_group": "Транспорт"
   },
   {
    "id": "Q56063989",
@@ -37573,6 +37578,41 @@
    }
   },
   {
+   "id": "Q107300119",
+   "name": "Norse Atlantic Airways",
+   "name_ru": "Norse Atlantic Airways",
+   "aliases": [
+    "FlyNorse",
+    "N0",
+    "NBT",
+    "NORSE",
+    "Norse Atlantic"
+   ],
+   "country": "Норвегия",
+   "region": "Европа",
+   "sector": "Перевозки и логистика",
+   "sectors": [
+    "Перевозки и логистика"
+   ],
+   "industries": [
+    "air transport"
+   ],
+   "founded": 2021,
+   "exchange": "Осло",
+   "ticker": "NORSE",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Арендал"
+   ],
+   "popularity": 22,
+   "level": "сложный",
+   "source": "https://www.wikidata.org/wiki/Q107300119",
+   "employees": 326,
+   "employees_date": "2026-05-11",
+   "sector_group": "Транспорт"
+  },
+  {
    "id": "Q1073540",
    "name": "China Telecommunications",
    "name_ru": "China Telecom",
@@ -37650,8 +37690,8 @@
    "popularity": 22,
    "level": "сложный",
    "source": "https://www.wikidata.org/wiki/Q109030760",
-   "market_cap_usd": 2473000000,
-   "market_cap_date": "2026-05-08",
+   "market_cap_usd": 1103000000,
+   "market_cap_date": "2026-11-29",
    "market_cap_currency": "USD",
    "sector_group": "Связь и медиа",
    "notes": [
@@ -38788,6 +38828,41 @@
    }
   },
   {
+   "id": "Q3291801",
+   "name": "Sun Pharmaceutical",
+   "name_ru": "Sun Pharmaceutical",
+   "aliases": [
+    "524715",
+    "SUNPHARMA",
+    "Sun Pharma"
+   ],
+   "country": "Индия",
+   "region": "Азия",
+   "sector": "Фармацевтика",
+   "sectors": [
+    "Фармацевтика"
+   ],
+   "industries": [
+    "pharmaceutical industry"
+   ],
+   "founded": 1983,
+   "exchange": "Мумбаи (BSE)",
+   "ticker": "524715",
+   "founders": [
+    "Дилип Шангхви"
+   ],
+   "ceo": [
+    "Дилип Шангхви"
+   ],
+   "hq": [
+    "Мумбаи"
+   ],
+   "popularity": 22,
+   "level": "сложный",
+   "source": "https://www.wikidata.org/wiki/Q3291801",
+   "sector_group": "Здоровье"
+  },
+  {
    "id": "Q378944",
    "name": "Modern Times",
    "name_ru": "Modern Times Group",
@@ -39257,6 +39332,40 @@
    "level": "сложный",
    "source": "https://www.wikidata.org/wiki/Q688755",
    "sector_group": "Связь и медиа"
+  },
+  {
+   "id": "Q747394",
+   "name": "Alpha Bank",
+   "name_ru": "Alpha Bank",
+   "aliases": [
+    "ALBKY",
+    "ALPHA",
+    "Alpha Bank S.A."
+   ],
+   "country": "Греция",
+   "region": "Европа",
+   "sector": "Банки",
+   "sectors": [
+    "Банки"
+   ],
+   "industries": [
+    "financial sector"
+   ],
+   "founded": 1879,
+   "exchange": "Афины",
+   "ticker": "ALPHA",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Афины"
+   ],
+   "popularity": 22,
+   "level": "сложный",
+   "source": "https://www.wikidata.org/wiki/Q747394",
+   "employees": 8487,
+   "employees_date": null,
+   "employees_old": true,
+   "sector_group": "Финансы"
   },
   {
    "id": "Q753684",
@@ -40487,6 +40596,40 @@
    ]
   },
   {
+   "id": "Q2767170",
+   "name": "Life Insurance Corporation of India",
+   "name_ru": "Life Insurance Corporation of India",
+   "aliases": [
+    "543526",
+    "LIC",
+    "LICI"
+   ],
+   "country": "Индия",
+   "region": "Азия",
+   "sector": "Банки",
+   "sectors": [
+    "Банки"
+   ],
+   "industries": [
+    "financial services"
+   ],
+   "founded": 1956,
+   "exchange": "Мумбаи (NSE)",
+   "ticker": "LICI",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Мумбаи"
+   ],
+   "popularity": 21,
+   "level": "сложный",
+   "source": "https://www.wikidata.org/wiki/Q2767170",
+   "employees": 114498,
+   "employees_date": "2020-01-01",
+   "employees_old": true,
+   "sector_group": "Финансы"
+  },
+  {
    "id": "Q2842931",
    "name": "American Eagle Outfitters",
    "name_ru": "American Eagle Outfitters",
@@ -40693,41 +40836,6 @@
    "level": "сложный",
    "source": "https://www.wikidata.org/wiki/Q30850",
    "sector_group": "Транспорт"
-  },
-  {
-   "id": "Q3291801",
-   "name": "Sun Pharmaceutical",
-   "name_ru": "Sun Pharmaceutical",
-   "aliases": [
-    "524715",
-    "SUNPHARMA",
-    "Sun Pharma"
-   ],
-   "country": "Индия",
-   "region": "Азия",
-   "sector": "Фармацевтика",
-   "sectors": [
-    "Фармацевтика"
-   ],
-   "industries": [
-    "pharmaceutical industry"
-   ],
-   "founded": 1983,
-   "exchange": "Мумбаи (BSE)",
-   "ticker": "524715",
-   "founders": [
-    "Дилип Шангхви"
-   ],
-   "ceo": [
-    "Дилип Шангхви"
-   ],
-   "hq": [
-    "Мумбаи"
-   ],
-   "popularity": 21,
-   "level": "сложный",
-   "source": "https://www.wikidata.org/wiki/Q3291801",
-   "sector_group": "Здоровье"
   },
   {
    "id": "Q409907",
@@ -41416,40 +41524,6 @@
    "sector_group": "Промышленность"
   },
   {
-   "id": "Q747394",
-   "name": "Alpha Bank",
-   "name_ru": "Alpha Bank",
-   "aliases": [
-    "ALBKY",
-    "ALPHA",
-    "Alpha Bank S.A."
-   ],
-   "country": "Греция",
-   "region": "Европа",
-   "sector": "Банки",
-   "sectors": [
-    "Банки"
-   ],
-   "industries": [
-    "financial sector"
-   ],
-   "founded": 1879,
-   "exchange": "Афины",
-   "ticker": "ALPHA",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Афины"
-   ],
-   "popularity": 21,
-   "level": "сложный",
-   "source": "https://www.wikidata.org/wiki/Q747394",
-   "employees": 8487,
-   "employees_date": null,
-   "employees_old": true,
-   "sector_group": "Финансы"
-  },
-  {
    "id": "Q753685",
    "name": "Campari",
    "name_ru": "Gruppo Campari",
@@ -41905,41 +41979,6 @@
     "fiscal_year": 2025,
     "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001830081"
    }
-  },
-  {
-   "id": "Q107300119",
-   "name": "Norse Atlantic Airways",
-   "name_ru": "Norse Atlantic Airways",
-   "aliases": [
-    "FlyNorse",
-    "N0",
-    "NBT",
-    "NORSE",
-    "Norse Atlantic"
-   ],
-   "country": "Норвегия",
-   "region": "Европа",
-   "sector": "Перевозки и логистика",
-   "sectors": [
-    "Перевозки и логистика"
-   ],
-   "industries": [
-    "air transport"
-   ],
-   "founded": 2021,
-   "exchange": "Осло",
-   "ticker": "NORSE",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Арендал"
-   ],
-   "popularity": 20,
-   "level": "сложный",
-   "source": "https://www.wikidata.org/wiki/Q107300119",
-   "employees": 326,
-   "employees_date": "2026-05-11",
-   "sector_group": "Транспорт"
   },
   {
    "id": "Q1073327",
@@ -42592,8 +42631,8 @@
    "popularity": 20,
    "level": "сложный",
    "source": "https://www.wikidata.org/wiki/Q1664911",
-   "employees": 6831,
-   "employees_date": "2012-02-14",
+   "employees": 6517,
+   "employees_date": "2018-01-01",
    "employees_old": true,
    "sector_group": "Потребительские товары"
   },
@@ -43273,40 +43312,6 @@
     "fiscal_year": 2025,
     "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000875320"
    }
-  },
-  {
-   "id": "Q2767170",
-   "name": "Life Insurance Corporation of India",
-   "name_ru": "Life Insurance Corporation of India",
-   "aliases": [
-    "543526",
-    "LIC",
-    "LICI"
-   ],
-   "country": "Индия",
-   "region": "Азия",
-   "sector": "Банки",
-   "sectors": [
-    "Банки"
-   ],
-   "industries": [
-    "financial services"
-   ],
-   "founded": 1956,
-   "exchange": "Мумбаи (NSE)",
-   "ticker": "LICI",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Мумбаи"
-   ],
-   "popularity": 20,
-   "level": "сложный",
-   "source": "https://www.wikidata.org/wiki/Q2767170",
-   "employees": 114498,
-   "employees_date": "2020-01-01",
-   "employees_old": true,
-   "sector_group": "Финансы"
   },
   {
    "id": "Q30291091",
@@ -43995,6 +44000,58 @@
    "notes": [
     "в Wikidata есть только внебиржевой рынок США (OTC) — биржа взята по стране компании, проверить"
    ]
+  },
+  {
+   "id": "Q7128508",
+   "name": "Palo Alto Networks",
+   "name_ru": "Palo Alto Networks",
+   "aliases": [
+    "PAN",
+    "PANW",
+    "Palo Alto Networks Inc.",
+    "Palo Alto Networks, Inc.",
+    "Palo Alto Software",
+    "paloaltonetworks.com"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Программы и облачные сервисы",
+   "sectors": [
+    "Программы и облачные сервисы"
+   ],
+   "industries": [
+    "computer security"
+   ],
+   "founded": 2005,
+   "exchange": "NASDAQ",
+   "ticker": "PANW",
+   "founders": [
+    "Nir Zuk"
+   ],
+   "ceo": [
+    "Nikesh Arora"
+   ],
+   "hq": [
+    "Санта-Клара"
+   ],
+   "popularity": 20,
+   "level": "сложный",
+   "source": "https://www.wikidata.org/wiki/Q7128508",
+   "market_cap_usd": 107000000000,
+   "market_cap_date": "2024-01-01",
+   "market_cap_currency": "USD",
+   "market_cap_stale": true,
+   "employees": 13900,
+   "employees_date": "2024-08-01",
+   "employees_old": true,
+   "sector_group": "Технологии",
+   "sec": {
+    "cik": "0001327567",
+    "revenue_usd": 11480000000,
+    "net_income_usd": 307000000,
+    "fiscal_year": 2026,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001327567"
+   }
   },
   {
    "id": "Q716979",
@@ -46955,58 +47012,6 @@
    ]
   },
   {
-   "id": "Q7128508",
-   "name": "Palo Alto Networks",
-   "name_ru": "Palo Alto Networks",
-   "aliases": [
-    "PAN",
-    "PANW",
-    "Palo Alto Networks Inc.",
-    "Palo Alto Networks, Inc.",
-    "Palo Alto Software",
-    "paloaltonetworks.com"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Программы и облачные сервисы",
-   "sectors": [
-    "Программы и облачные сервисы"
-   ],
-   "industries": [
-    "computer security"
-   ],
-   "founded": 2005,
-   "exchange": "NASDAQ",
-   "ticker": "PANW",
-   "founders": [
-    "Nir Zuk"
-   ],
-   "ceo": [
-    "Nikesh Arora"
-   ],
-   "hq": [
-    "Санта-Клара"
-   ],
-   "popularity": 19,
-   "level": "эксперт",
-   "source": "https://www.wikidata.org/wiki/Q7128508",
-   "market_cap_usd": 107000000000,
-   "market_cap_date": "2024-01-01",
-   "market_cap_currency": "USD",
-   "market_cap_stale": true,
-   "employees": 13900,
-   "employees_date": "2024-08-01",
-   "employees_old": true,
-   "sector_group": "Технологии",
-   "sec": {
-    "cik": "0001327567",
-    "revenue_usd": 11480000000,
-    "net_income_usd": 307000000,
-    "fiscal_year": 2026,
-    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001327567"
-   }
-  },
-  {
    "id": "Q720489",
    "name": "Asahi Kasei",
    "name_ru": "Asahi Kasei",
@@ -48417,7 +48422,7 @@
    ],
    "founded": 1960,
    "exchange": "Торонто",
-   "ticker": "RCI.B",
+   "ticker": "RCI.A",
    "founders": [
     "Эдвард Роджерс"
    ],
@@ -50077,6 +50082,37 @@
    "sector_group": "Энергетика и сырьё"
   },
   {
+   "id": "Q792500",
+   "name": "Axiata",
+   "name_ru": null,
+   "aliases": [
+    "6888",
+    "Axiata Group Berhad",
+    "Axiata Group Bhd."
+   ],
+   "country": "Малайзия",
+   "region": "Азия",
+   "sector": "Телеком",
+   "sectors": [
+    "Телеком"
+   ],
+   "industries": [
+    "telecommunications industry"
+   ],
+   "founded": 1992,
+   "exchange": "Куала-Лумпур",
+   "ticker": "6888",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Куала-Лумпур"
+   ],
+   "popularity": 18,
+   "level": "эксперт",
+   "source": "https://www.wikidata.org/wiki/Q792500",
+   "sector_group": "Связь и медиа"
+  },
+  {
    "id": "Q8034666",
    "name": "Workday",
    "name_ru": null,
@@ -51216,6 +51252,8 @@
    "popularity": 17,
    "level": "эксперт",
    "source": "https://www.wikidata.org/wiki/Q1457152",
+   "employees": 9237,
+   "employees_date": "2025-01-01",
    "sector_group": "Связь и медиа"
   },
   {
@@ -53789,37 +53827,6 @@
    "sector_group": "Транспорт"
   },
   {
-   "id": "Q792500",
-   "name": "Axiata",
-   "name_ru": null,
-   "aliases": [
-    "6888",
-    "Axiata Group Berhad",
-    "Axiata Group Bhd."
-   ],
-   "country": "Малайзия",
-   "region": "Азия",
-   "sector": "Телеком",
-   "sectors": [
-    "Телеком"
-   ],
-   "industries": [
-    "telecommunications industry"
-   ],
-   "founded": 1992,
-   "exchange": "Куала-Лумпур",
-   "ticker": "6888",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Куала-Лумпур"
-   ],
-   "popularity": 17,
-   "level": "эксперт",
-   "source": "https://www.wikidata.org/wiki/Q792500",
-   "sector_group": "Связь и медиа"
-  },
-  {
    "id": "Q806808",
    "name": "Bankinter",
    "name_ru": "Bankinter",
@@ -54843,6 +54850,43 @@
    "level": "эксперт",
    "source": "https://www.wikidata.org/wiki/Q14903417",
    "sector_group": "Торговля"
+  },
+  {
+   "id": "Q15304350",
+   "name": "ThaiBev",
+   "name_ru": null,
+   "aliases": [
+    "TBVPF",
+    "Thai Beverage",
+    "Thai Beverage PCL.",
+    "Thai Beverage Public Co., Ltd",
+    "Thai Beverage Public Co., Ltd.",
+    "Thai Beverage Public Company Limited",
+    "Y92"
+   ],
+   "country": "Таиланд",
+   "region": "Азия",
+   "sector": "Напитки",
+   "sectors": [
+    "Напитки"
+   ],
+   "industries": [
+    "beverage industry"
+   ],
+   "founded": 2003,
+   "exchange": "Сингапур",
+   "ticker": "Y92",
+   "founders": [
+    "Charoen Sirivadhanabhakdi"
+   ],
+   "ceo": [],
+   "hq": [
+    "Бангкок"
+   ],
+   "popularity": 16,
+   "level": "эксперт",
+   "source": "https://www.wikidata.org/wiki/Q15304350",
+   "sector_group": "Потребительские товары"
   },
   {
    "id": "Q1540721",
@@ -58712,43 +58756,6 @@
    "sector_group": "Энергетика и сырьё"
   },
   {
-   "id": "Q15304350",
-   "name": "ThaiBev",
-   "name_ru": null,
-   "aliases": [
-    "TBVPF",
-    "Thai Beverage",
-    "Thai Beverage PCL.",
-    "Thai Beverage Public Co., Ltd",
-    "Thai Beverage Public Co., Ltd.",
-    "Thai Beverage Public Company Limited",
-    "Y92"
-   ],
-   "country": "Таиланд",
-   "region": "Азия",
-   "sector": "Напитки",
-   "sectors": [
-    "Напитки"
-   ],
-   "industries": [
-    "beverage industry"
-   ],
-   "founded": 2003,
-   "exchange": "Сингапур",
-   "ticker": "Y92",
-   "founders": [
-    "Charoen Sirivadhanabhakdi"
-   ],
-   "ceo": [],
-   "hq": [
-    "Бангкок"
-   ],
-   "popularity": 15,
-   "level": "эксперт",
-   "source": "https://www.wikidata.org/wiki/Q15304350",
-   "sector_group": "Потребительские товары"
-  },
-  {
    "id": "Q1538731",
    "name": "Oi",
    "name_ru": null,
@@ -59335,6 +59342,50 @@
    }
   },
   {
+   "id": "Q2038986",
+   "name": "Siam Commercial Bank",
+   "name_ru": "Siam Commercial Bank",
+   "aliases": [
+    "Bank of Siam",
+    "Ngân hàng thái",
+    "Ngân hàng xiêm",
+    "SCB",
+    "Siam Bank",
+    "Siam Commercial Bank Public Company Limited",
+    "The Siam Commercial Bank Public Co., Ltd.",
+    "The Siam Commercial Bank Public Company Limited"
+   ],
+   "country": "Таиланд",
+   "region": "Азия",
+   "sector": "Банки",
+   "sectors": [
+    "Банки"
+   ],
+   "industries": [
+    "insurance",
+    "economics of banking",
+    "financial services",
+    "financial sector"
+   ],
+   "founded": 1907,
+   "exchange": "Бангкок",
+   "ticker": "SCB",
+   "founders": [
+    "Джаянта Монгкол"
+   ],
+   "ceo": [],
+   "hq": [
+    "Бангкок"
+   ],
+   "popularity": 15,
+   "level": "эксперт",
+   "source": "https://www.wikidata.org/wiki/Q2038986",
+   "employees": 20000,
+   "employees_date": "2009-12-31",
+   "employees_old": true,
+   "sector_group": "Финансы"
+  },
+  {
    "id": "Q204727",
    "name": "Alexion Pharmaceuticals",
    "name_ru": null,
@@ -59643,6 +59694,43 @@
    "level": "эксперт",
    "source": "https://www.wikidata.org/wiki/Q253423",
    "sector_group": "Энергетика и сырьё"
+  },
+  {
+   "id": "Q25422888",
+   "name": "Nubank",
+   "name_ru": "Nubank",
+   "aliases": [
+    "NU",
+    "Nu Pagamentos S.A.",
+    "ROXO34"
+   ],
+   "country": "Бразилия",
+   "region": "Южная Америка",
+   "sector": "Банки",
+   "sectors": [
+    "Банки"
+   ],
+   "industries": [
+    "financial services"
+   ],
+   "founded": 2013,
+   "exchange": "Сан-Паулу",
+   "ticker": "ROXO34",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Берлин",
+    "Сан-Паулу",
+    "Буэнос-Айрес",
+    "Мехико"
+   ],
+   "popularity": 15,
+   "level": "эксперт",
+   "source": "https://www.wikidata.org/wiki/Q25422888",
+   "sector_group": "Финансы",
+   "notes": [
+    "страна компании (Бразилия) не совпадает со страной штаб-квартиры (Германия) — взята страна штаб-квартиры"
+   ]
   },
   {
    "id": "Q258748",
@@ -63440,50 +63528,6 @@
    "sector_group": "Финансы"
   },
   {
-   "id": "Q2038986",
-   "name": "Siam Commercial Bank",
-   "name_ru": "Siam Commercial Bank",
-   "aliases": [
-    "Bank of Siam",
-    "Ngân hàng thái",
-    "Ngân hàng xiêm",
-    "SCB",
-    "Siam Bank",
-    "Siam Commercial Bank Public Company Limited",
-    "The Siam Commercial Bank Public Co., Ltd.",
-    "The Siam Commercial Bank Public Company Limited"
-   ],
-   "country": "Таиланд",
-   "region": "Азия",
-   "sector": "Банки",
-   "sectors": [
-    "Банки"
-   ],
-   "industries": [
-    "insurance",
-    "economics of banking",
-    "financial services",
-    "financial sector"
-   ],
-   "founded": 1907,
-   "exchange": "Бангкок",
-   "ticker": "SCB",
-   "founders": [
-    "Джаянта Монгкол"
-   ],
-   "ceo": [],
-   "hq": [
-    "Бангкок"
-   ],
-   "popularity": 14,
-   "level": "эксперт",
-   "source": "https://www.wikidata.org/wiki/Q2038986",
-   "employees": 20000,
-   "employees_date": "2009-12-31",
-   "employees_old": true,
-   "sector_group": "Финансы"
-  },
-  {
    "id": "Q2040394",
    "name": "Yes Bank",
    "name_ru": null,
@@ -63776,43 +63820,6 @@
    "level": "эксперт",
    "source": "https://www.wikidata.org/wiki/Q2527380",
    "sector_group": "Энергетика и сырьё"
-  },
-  {
-   "id": "Q25422888",
-   "name": "Nubank",
-   "name_ru": "Nubank",
-   "aliases": [
-    "NU",
-    "Nu Pagamentos S.A.",
-    "ROXO34"
-   ],
-   "country": "Бразилия",
-   "region": "Южная Америка",
-   "sector": "Банки",
-   "sectors": [
-    "Банки"
-   ],
-   "industries": [
-    "financial services"
-   ],
-   "founded": 2013,
-   "exchange": "Сан-Паулу",
-   "ticker": "ROXO34",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Берлин",
-    "Сан-Паулу",
-    "Буэнос-Айрес",
-    "Мехико"
-   ],
-   "popularity": 14,
-   "level": "эксперт",
-   "source": "https://www.wikidata.org/wiki/Q25422888",
-   "sector_group": "Финансы",
-   "notes": [
-    "страна компании (Бразилия) не совпадает со страной штаб-квартиры (Германия) — взята страна штаб-квартиры"
-   ]
   },
   {
    "id": "Q2627330",
@@ -64384,6 +64391,36 @@
    "level": "эксперт",
    "source": "https://www.wikidata.org/wiki/Q384730",
    "sector_group": "Промышленность"
+  },
+  {
+   "id": "Q389526",
+   "name": "Bloober Team",
+   "name_ru": "Bloober Team",
+   "aliases": [
+    "BLO",
+    "Bloober Team S.A."
+   ],
+   "country": "Польша",
+   "region": "Европа",
+   "sector": "Видеоигры",
+   "sectors": [
+    "Видеоигры"
+   ],
+   "industries": [
+    "video game industry"
+   ],
+   "founded": 2008,
+   "exchange": "Варшава",
+   "ticker": "BLO",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Краков"
+   ],
+   "popularity": 14,
+   "level": "эксперт",
+   "source": "https://www.wikidata.org/wiki/Q389526",
+   "sector_group": "Связь и медиа"
   },
   {
    "id": "Q4047736",
@@ -67065,6 +67102,36 @@
    }
   },
   {
+   "id": "Q1804128",
+   "name": "Uzbekneftegaz",
+   "name_ru": "Узбекнефтегаз",
+   "aliases": [
+    "UZNG",
+    "Узбекнефтегаз"
+   ],
+   "country": "Узбекистан",
+   "region": "Азия",
+   "sector": "Нефть и газ",
+   "sectors": [
+    "Нефть и газ"
+   ],
+   "industries": [
+    "petroleum industry"
+   ],
+   "founded": 1992,
+   "exchange": "Ташкент",
+   "ticker": "UZNG",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Ташкент"
+   ],
+   "popularity": 13,
+   "level": "эксперт",
+   "source": "https://www.wikidata.org/wiki/Q1804128",
+   "sector_group": "Энергетика и сырьё"
+  },
+  {
    "id": "Q1862842",
    "name": "Redes Energéticas Nacionais",
    "name_ru": "Redes Energéticas Nacionais",
@@ -67693,36 +67760,6 @@
    "level": "эксперт",
    "source": "https://www.wikidata.org/wiki/Q3719328",
    "sector_group": "Промышленность"
-  },
-  {
-   "id": "Q389526",
-   "name": "Bloober Team",
-   "name_ru": "Bloober Team",
-   "aliases": [
-    "BLO",
-    "Bloober Team S.A."
-   ],
-   "country": "Польша",
-   "region": "Европа",
-   "sector": "Видеоигры",
-   "sectors": [
-    "Видеоигры"
-   ],
-   "industries": [
-    "video game industry"
-   ],
-   "founded": 2008,
-   "exchange": "Варшава",
-   "ticker": "BLO",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Краков"
-   ],
-   "popularity": 13,
-   "level": "эксперт",
-   "source": "https://www.wikidata.org/wiki/Q389526",
-   "sector_group": "Связь и медиа"
   },
   {
    "id": "Q4059809",
@@ -70539,6 +70576,45 @@
    "sector_group": "Промышленность"
   },
   {
+   "id": "Q1680777",
+   "name": "Siam Cement",
+   "name_ru": null,
+   "aliases": [
+    "SCC",
+    "SCG",
+    "Siam Cement Group",
+    "The Siam Cement",
+    "The Siam Cement Public Co., Ltd.",
+    "The Siam Cement Public Company Limited",
+    "The Siam Cement Public Company Ltd."
+   ],
+   "country": "Таиланд",
+   "region": "Азия",
+   "sector": "Строительство и материалы",
+   "sectors": [
+    "Строительство и материалы"
+   ],
+   "industries": [
+    "holding company",
+    "conglomerate",
+    "construction materials industry"
+   ],
+   "founded": 1913,
+   "exchange": "Бангкок",
+   "ticker": "SCC",
+   "founders": [
+    "Вачиравуд"
+   ],
+   "ceo": [],
+   "hq": [
+    "Бангкок"
+   ],
+   "popularity": 12,
+   "level": "эксперт",
+   "source": "https://www.wikidata.org/wiki/Q1680777",
+   "sector_group": "Промышленность"
+  },
+  {
    "id": "Q17025504",
    "name": "CF MOTO",
    "name_ru": "CFMoto",
@@ -70767,36 +70843,6 @@
    "notes": [
     "страна компании (Гонконг) не совпадает со страной штаб-квартиры (Китай) — взята страна штаб-квартиры"
    ]
-  },
-  {
-   "id": "Q1804128",
-   "name": "Uzbekneftegaz",
-   "name_ru": "Узбекнефтегаз",
-   "aliases": [
-    "UZNG",
-    "Узбекнефтегаз"
-   ],
-   "country": "Узбекистан",
-   "region": "Азия",
-   "sector": "Нефть и газ",
-   "sectors": [
-    "Нефть и газ"
-   ],
-   "industries": [
-    "petroleum industry"
-   ],
-   "founded": 1992,
-   "exchange": "Ташкент",
-   "ticker": "UZNG",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Ташкент"
-   ],
-   "popularity": 12,
-   "level": "эксперт",
-   "source": "https://www.wikidata.org/wiki/Q1804128",
-   "sector_group": "Энергетика и сырьё"
   },
   {
    "id": "Q1807264",
@@ -76234,45 +76280,6 @@
    }
   },
   {
-   "id": "Q1680777",
-   "name": "Siam Cement",
-   "name_ru": null,
-   "aliases": [
-    "SCC",
-    "SCG",
-    "Siam Cement Group",
-    "The Siam Cement",
-    "The Siam Cement Public Co., Ltd.",
-    "The Siam Cement Public Company Limited",
-    "The Siam Cement Public Company Ltd."
-   ],
-   "country": "Таиланд",
-   "region": "Азия",
-   "sector": "Строительство и материалы",
-   "sectors": [
-    "Строительство и материалы"
-   ],
-   "industries": [
-    "holding company",
-    "conglomerate",
-    "construction materials industry"
-   ],
-   "founded": 1913,
-   "exchange": "Бангкок",
-   "ticker": "SCC",
-   "founders": [
-    "Вачиравуд"
-   ],
-   "ceo": [],
-   "hq": [
-    "Бангкок"
-   ],
-   "popularity": 11,
-   "level": "эксперт",
-   "source": "https://www.wikidata.org/wiki/Q1680777",
-   "sector_group": "Промышленность"
-  },
-  {
    "id": "Q1772027",
    "name": "Tryg",
    "name_ru": "Tryg",
@@ -78207,6 +78214,39 @@
    "level": "эксперт",
    "source": "https://www.wikidata.org/wiki/Q4263222",
    "sector_group": "Связь и медиа"
+  },
+  {
+   "id": "Q4391720",
+   "name": "Pharmstandard",
+   "name_ru": "Фармстандарт",
+   "aliases": [
+    "ПАО «Фармстандарт»",
+    "Фармстандарт"
+   ],
+   "country": "Россия",
+   "region": "Европа",
+   "sector": "Фармацевтика",
+   "sectors": [
+    "Фармацевтика"
+   ],
+   "industries": [
+    "pharmaceutical industry"
+   ],
+   "founded": 2003,
+   "exchange": "Мосбиржа",
+   "ticker": null,
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Долгопрудный"
+   ],
+   "popularity": 11,
+   "level": "эксперт",
+   "source": "https://www.wikidata.org/wiki/Q4391720",
+   "employees": 6450,
+   "employees_date": "2015-01-01",
+   "employees_old": true,
+   "sector_group": "Здоровье"
   },
   {
    "id": "Q4688912",

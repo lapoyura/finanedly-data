@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-27",
- "count": 419,
+ "updated": "2026-11-30",
+ "count": 418,
  "companies": [
   {
    "id": "Q131723",
@@ -2622,7 +2622,7 @@
    "source": "https://www.wikidata.org/wiki/Q30504331",
    "sector_group": "Технологии",
    "notes": [
-    "сектор определён по типу объекта в Wikidata: digital currency, cryptocurrency, directed acyclic graph ledger, free and open-source software"
+    "сектор определён по типу объекта в Wikidata: free and open-source software, digital currency, cryptocurrency, directed acyclic graph ledger"
    ],
    "problems": [
     "возможно, не компания: cryptocurrency, торгуется только на криптобиржах",
@@ -7725,7 +7725,10 @@
    "founders": [
     "Министерство энергетики Литвы"
    ],
-   "ceo": [],
+   "ceo": [
+    "Šarūnas Vasiliauskas",
+    "Dalius Misiūnas"
+   ],
    "hq": [
     "Вильнюс"
    ],
@@ -13896,38 +13899,6 @@
    "popularity": 10,
    "level": "эксперт",
    "source": "https://www.wikidata.org/wiki/Q426583",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q4391720",
-   "name": "Pharmstandard",
-   "name_ru": "Фармстандарт",
-   "aliases": [
-    "ПАО «Фармстандарт»",
-    "Фармстандарт"
-   ],
-   "country": "Россия",
-   "region": "Европа",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 2003,
-   "exchange": "Мосбиржа",
-   "ticker": null,
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Долгопрудный"
-   ],
-   "popularity": 10,
-   "level": "эксперт",
-   "source": "https://www.wikidata.org/wiki/Q4391720",
-   "employees": 6450,
-   "employees_date": "2015-01-01",
-   "employees_old": true,
    "sector_group": null,
    "problems": [
     "сектор не определён: отрасль не указана"
