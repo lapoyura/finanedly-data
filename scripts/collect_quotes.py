@@ -113,6 +113,21 @@ def main():
     store = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {"quotes": []}
     known = {q["id"] for q in store["quotes"]}
 
+    # Решения автора из Google-таблицы (меню «Выгрузить решения по цитатам» → data/quotes_review.json)
+    rpath = os.path.join(DATA, "quotes_review.json")
+    if os.path.exists(rpath):
+        decisions = json.load(open(rpath, encoding="utf-8")).get("quotes", {})
+        applied = 0
+        for q in store["quotes"]:
+            d = decisions.get(q["id"])
+            if not d:
+                continue
+            for f in ("status", "quote_ru", "notes"):
+                if d.get(f):
+                    q[f] = d[f]
+            applied += 1
+        print(f"Решения автора применены: {applied}")
+
     pairs = people_with_wikiquote(sorted(by_id))
     print(f"Людей со страницей в Wikiquote: {len({p[1] for p in pairs})}")
     pages = {}
