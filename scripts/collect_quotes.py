@@ -18,7 +18,7 @@ finanedly · еженедельный сбор кандидатов в цита�
 Wikiquote распространяется по лицензии CC BY-SA; сами цитаты принадлежат их авторам.
 Ссылка на страницу Wikiquote и на первоисточник хранится в каждой записи.
 """
-import json, os, re, sys, time, hashlib, datetime, urllib.request, urllib.parse
+import json, os, re, sys, time, hashlib, datetime, urllib.request, urllib.parse, urllib.error
 
 DATA = os.path.join(os.path.dirname(__file__), "..", "data")
 USER_AGENT = "finanedly-data/1.0 (https://finanedly.com; " + os.environ.get("SEC_CONTACT", "contact not set") + ")"
@@ -29,35 +29,62 @@ MAX_PER_PERSON = 15                 # не больше стольких нов�
 SKIP_SECTIONS = re.compile(r"disputed|misattributed|attributed|quotes about|about .*|see also|external links|"
                            r"references|sources|notes|further reading|interviews? about", re.I)
 
-def http_json(url, data=None):
+def http_json(url, data=None, tries=5):
     req = urllib.request.Request(url, data=data, headers={"User-Agent": USER_AGENT,
                                  "Accept": "application/json"})
-    for attempt in range(4):
+    for attempt in range(tries):
         try:
             with urllib.request.urlopen(req, timeout=90) as r:
                 return json.load(r)
+        except urllib.error.HTTPError as e:
+            # 429 — слишком часто: ждём, сколько просит сервер (или по нарастающей)
+            wait = int(e.headers.get("Retry-After") or 0) if e.code == 429 else 0
+            wait = max(wait, 15 * (attempt + 1))
+            print(f"  ! {e}, повтор через {wait} с", file=sys.stderr); time.sleep(wait)
         except Exception as e:
-            print(f"  ! {e}, повтор", file=sys.stderr); time.sleep(10 * (attempt + 1))
+            print(f"  ! {e}, повтор", file=sys.stderr); time.sleep(15 * (attempt + 1))
     raise RuntimeError("сервер не отвечает: " + url)
 
+def sparql(q):
+    """Запрос к Wikidata; при отказе — пустой ответ (эта часть пропускается, сбор не падает)."""
+    try:
+        res = http_json(WIKIDATA_URL, urllib.parse.urlencode({"query": q, "format": "json"}).encode())
+        return res["results"]["bindings"]
+    except Exception as e:
+        print(f"  ! Wikidata: часть пропущена ({e})", file=sys.stderr)
+        return []
+
 def people_with_wikiquote(company_ids):
-    """(компания, человек, роль, название страницы Wikiquote)"""
-    out = []
-    for i in range(0, len(company_ids), 200):
-        chunk = " ".join("wd:" + c for c in company_ids[i:i + 200])
-        q = f"""SELECT ?company ?person ?personLabel ?role ?article WHERE {{
+    """(компания, человек, роль, название страницы Wikiquote).
+    Два лёгких запроса небольшими пачками вместо одного тяжёлого (тяжёлый не укладывался во время Wikidata)."""
+    links = []   # (компания, человек, роль)
+    for i in range(0, len(company_ids), 80):
+        chunk = " ".join("wd:" + c for c in company_ids[i:i + 80])
+        q = f"""SELECT ?company ?person ?role WHERE {{
           VALUES ?company {{ {chunk} }}
           {{ ?company wdt:P112 ?person . BIND("основатель" AS ?role) }}
           UNION {{ ?company wdt:P169 ?person . BIND("CEO" AS ?role) }}
+          ?person wdt:P31 wd:Q5 . }}"""
+        for b in sparql(q):
+            links.append((b["company"]["value"].rsplit("/", 1)[-1], b["person"]["value"].rsplit("/", 1)[-1],
+                          b["role"]["value"]))
+        time.sleep(2)
+    people = sorted({p for _, p, _ in links})
+    print(f"Основателей и CEO: {len(people)}")
+    page, label = {}, {}
+    for i in range(0, len(people), 150):
+        chunk = " ".join("wd:" + p for p in people[i:i + 150])
+        q = f"""SELECT ?person ?article ?ru ?en WHERE {{
+          VALUES ?person {{ {chunk} }}
           ?article schema:about ?person ; schema:isPartOf <https://en.wikiquote.org/> .
-          SERVICE wikibase:label {{ bd:serviceParam wikibase:language "ru,en". }} }}"""
-        res = http_json(WIKIDATA_URL, urllib.parse.urlencode({"query": q, "format": "json"}).encode())
-        for b in res["results"]["bindings"]:
-            title = urllib.parse.unquote(b["article"]["value"].rsplit("/wiki/", 1)[-1]).replace("_", " ")
-            out.append((b["company"]["value"].rsplit("/", 1)[-1], b["person"]["value"].rsplit("/", 1)[-1],
-                        b["personLabel"]["value"], b["role"]["value"], title))
-        time.sleep(1)
-    return out
+          OPTIONAL {{ ?person rdfs:label ?ru . FILTER(LANG(?ru) = "ru") }}
+          OPTIONAL {{ ?person rdfs:label ?en . FILTER(LANG(?en) = "en") }} }}"""
+        for b in sparql(q):
+            pid = b["person"]["value"].rsplit("/", 1)[-1]
+            page[pid] = urllib.parse.unquote(b["article"]["value"].rsplit("/wiki/", 1)[-1]).replace("_", " ")
+            label[pid] = (b.get("ru") or b.get("en") or {}).get("value") or page[pid]
+        time.sleep(2)
+    return [(c, p, label[p], role, page[p]) for c, p, role in links if p in page]
 
 def wikitext(title):
     q = urllib.parse.urlencode({"action": "parse", "page": title, "prop": "wikitext",
