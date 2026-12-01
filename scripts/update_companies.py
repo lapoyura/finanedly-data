@@ -148,10 +148,12 @@ SECTORS = [
     ("Авиация, космос и оборона", "Авиакосмос", "Промышленность"),
     ("Промышленное оборудование", "Оборудование", "Промышленность"),
     ("Строительство и материалы", "Строительство", "Промышленность"),
+    ("Бизнес-услуги", "Услуги", "Промышленность"),            # добавлен 01.12
     ("Нефть и газ", "Нефть и газ", "Энергетика и сырьё"),
     ("Электроэнергетика", "Электроэнергия", "Энергетика и сырьё"),
     ("Металлы и добыча", "Металлы", "Энергетика и сырьё"),
     ("Химия и удобрения", "Химия", "Энергетика и сырьё"),
+    ("Упаковка и бумага", "Упаковка", "Энергетика и сырьё"),  # добавлен 01.12
     ("Банки", "Банки", "Финансы"),
     ("Платежи и финтех", "Платежи", "Финансы"),
     ("Страхование", "Страхование", "Финансы"),
@@ -171,23 +173,23 @@ SECTOR_RULES = [
     ("Табак", ["tobacco", "cigarette", "cigar"]),
     ("Видеоигры", ["online game", "video game", "video game developer", "video game publisher", "esports", "game console"]),
     ("Рестораны", ["gastronomy", "café", "cafe", "restaurant", "fast food", "fast-food", "coffeehouse", "coffee shop", "catering", "foodservice", "pizza", "coffee"]),
-    ("Напитки", ["beverage", "soft drink", "drink", "brewing", "brewery", "beer", "wine", "winery", "spirits", "distill*", "alcoholic beverage", "bottled water", "juice"]),
+    ("Напитки", ["alcohol industry", "winemaking", "beverage", "soft drink", "drink", "brewing", "brewery", "beer", "wine", "winery", "spirits", "distill*", "alcoholic beverage", "bottled water", "juice"]),
     ("Роскошь", ["horology", "luxury", "luxury goods", "jewel*", "watch", "watchmaking", "haute couture"]),
     ("Одежда и обувь", ["clothing", "apparel", "footwear", "fashion", "textile", "sportswear", "shoe"]),
     ("Электронная торговля", ["e-commerce", "ecommerce", "online shopping", "electronic commerce", "online retail*", "online marketplace", "food delivery", "online food ordering", "online food delivery"]),
     ("Розничные сети", ["hardware store", "bricolage", "bookselling", "bookstore", "direct selling", "retail", "supermarket", "hypermarket", "department store", "wholesale", "convenience store", "discount store", "grocery", "variety store"]),
-    ("Продукты питания", ["fish farming", "aquaculture", "food", "food processing", "confectionery", "dairy", "meat", "snack", "agribusiness", "agriculture", "sugar", "chocolate", "bakery", "cereal", "pet food", "seafood"]),
-    ("Полупроводники", ["central processing unit", "semiconductor", "integrated circuit", "microchip", "microprocessor", "chip", "foundry"]),
+    ("Продукты питания", ["meatpacking", "ice cream", "biscuit", "fish farming", "aquaculture", "food", "food processing", "confectionery", "dairy", "meat", "snack", "agribusiness", "agriculture", "sugar", "chocolate", "bakery", "cereal", "pet food", "seafood"]),
+    ("Полупроводники", ["integrated device manufacturer", "central processing unit", "semiconductor", "integrated circuit", "microchip", "microprocessor", "chip", "foundry"]),
     ("Телеком", ["telecommunication", "telecom", "mobile network", "wireless", "internet service provider", "cable television", "mobile telephony", "telecommunications service", "mobile telecommunications", "mobile phone operator", "telephone company"]),
-    ("Авиация, космос и оборона", ["aerospace", "aircraft", "aircraft manufactur*", "defense", "defence", "arms industry", "military", "spaceflight", "weapon"]),
+    ("Авиация, космос и оборона", ["space industry", "aerospace", "aircraft", "aircraft manufactur*", "defense", "defence", "arms industry", "military", "spaceflight", "weapon"]),
     ("Автомобили и автодетали", ["transit bus", "bus manufactur*", "automotive", "automobile", "car manufactur*", "motor vehicle", "electric vehicle", "auto parts", "automotive parts", "tire", "tyre", "truck", "motorcycle"]),
-    ("Электроника и компьютеры", ["printer", "audio signal processing", "recording medium", "battery", "battery industry", "office equipment", "consumer electronics", "electronics", "home appliance", "computer hardware", "personal computer", "mobile phone", "smartphone", "telecommunications equipment", "networking hardware", "camera", "optics", "household appliance", "home appliances", "data storage", "hard disk drive", "storage media", "computer data storage", "networking equipment"]),
+    ("Электроника и компьютеры", ["photography", "headphone", "audio equipment", "video surveillance", "communication equipment", "electronic component", "printer", "audio signal processing", "recording medium", "battery", "battery industry", "office equipment", "consumer electronics", "electronics", "home appliance", "computer hardware", "personal computer", "mobile phone", "smartphone", "telecommunications equipment", "networking hardware", "camera", "optics", "household appliance", "home appliances", "data storage", "hard disk drive", "storage media", "computer data storage", "networking equipment"]),
     ("Платежи и финтех", ["payment", "financial technology", "fintech", "credit card", "payment card", "money transfer", "payment processor", "digital payment"]),
     ("Бытовая химия и косметика", ["cosmetic*", "personal care", "household", "toiletries", "beauty", "hygiene", "consumer goods", "fast-moving consumer goods"]),
-    ("Медтехника и клиники", ["medical device", "medical equipment", "medical technology", "hospital", "health insurance", "managed care", "diagnostic*", "medical imaging"]),
+    ("Медтехника и клиники", ["prosthes*", "medical device", "medical equipment", "medical technology", "hospital", "health insurance", "managed care", "diagnostic*", "medical imaging"]),
     ("Биотехнологии", ["biotechnolog*", "biopharm*", "genetic*", "genomic*", "life science"]),
     ("Фармацевтика", ["pharmaceutical", "pharmaceutics", "drug", "medicine", "vaccine", "generic drug"]),
-    ("Интернет-сервисы", ["internet", "search engine", "social media", "social network*", "online service", "web portal", "online advertising", "ride-sharing", "ridesharing", "online platform", "web service"]),
+    ("Интернет-сервисы", ["mobile app", "internet", "search engine", "social media", "social network*", "online service", "web portal", "online advertising", "ride-sharing", "ridesharing", "online platform", "web service"]),
     ("Программы и облачные сервисы", ["video conference", "videoconferencing", "software", "cloud computing", "cloud", "information technology", "it service", "it consulting", "computer security", "cybersecurity", "artificial intelligence", "enterprise software", "software as a service", "data"]),
     ("Медиа и стриминг", ["cinematography", "show business", "motion picture", "video on demand", "journalism", "scientific publication", "talent agent", "professional wrestling", "television channel", "film", "mass media", "media", "broadcasting", "television", "publishing", "music", "streaming", "entertainment", "newspaper", "radio", "advertising", "cinema", "movie theater"]),
     ("Страхование", ["insurance", "reinsurance"]),
@@ -195,18 +197,20 @@ SECTOR_RULES = [
     ("Инвестиции и биржи", ["investment", "asset management", "stock exchange", "private equity", "brokerage", "venture capital", "wealth management", "hedge fund", "credit rating", "credit rating agency", "financial market"]),
     ("Недвижимость", ["real estate", "property", "real estate investment trust", "reit"]),
     ("Химия и удобрения", ["chemical", "chemistry", "fertilizer", "fertiliser", "plastic", "potash", "agrochemical", "paint", "industrial gas"]),
-    ("Нефть и газ", ["petroleum", "oil", "natural gas", "gas industry", "oil and gas", "oil refinery", "refining", "coal", "pipeline transport", "liquefied natural gas"]),
+    ("Нефть и газ", ["oilfield service", "petroleum", "oil", "natural gas", "gas industry", "oil and gas", "oil refinery", "refining", "coal", "pipeline transport", "liquefied natural gas"]),
     ("Электроэнергетика", ["photovoltaic*", "water supply", "water collection", "solar power", "electric utility", "electricity", "electric power", "utility", "public utility", "renewable energy", "power generation", "nuclear power", "water utility", "solar energy", "wind power", "hydroelectricity"]),
-    ("Металлы и добыча", ["mining", "steel", "metal", "metallurgy", "aluminium", "aluminum", "gold", "copper", "iron", "nickel", "diamond", "iron ore"]),
-    ("Туризм и отели", ["hotel", "travel", "tourism", "cruise", "cruise line", "casino", "gambling", "hospitality", "resort", "online travel"]),
-    ("Перевозки и логистика", ["aviation", "commercial aviation", "civil aviation", "mail", "postal service", "fixed-base operator", "tram", "airline", "shipping", "logistics", "railway", "rail transport", "transport", "courier", "freight", "delivery", "port", "maritime", "container shipping"]),
-    ("Строительство и материалы", ["construction", "building material", "cement", "civil engineering", "glass", "homebuilding", "infrastructure", "construction industry"]),
+    ("Металлы и добыча", ["zinc", "metalworking", "mineral exploration", "mining", "steel", "metal", "metallurgy", "aluminium", "aluminum", "gold", "copper", "iron", "nickel", "diamond", "iron ore"]),
+    ("Туризм и отели", ["bookmaker", "hotel", "travel", "tourism", "cruise", "cruise line", "casino", "gambling", "hospitality", "resort", "online travel"]),
+    ("Перевозки и логистика", ["airport authority", "aviation", "commercial aviation", "civil aviation", "mail", "postal service", "fixed-base operator", "tram", "airline", "shipping", "logistics", "railway", "rail transport", "transport", "courier", "freight", "delivery", "port", "maritime", "container shipping"]),
+    ("Упаковка и бумага", ["packaging", "product packaging", "pulp and paper", "paper", "pulp", "paperboard", "corrugated", "forestry", "forest product", "wood industry", "timber", "glass container", "metal container", "paper container"]),
+    ("Строительство и материалы", ["house-building", "construction", "building material", "cement", "civil engineering", "glass", "homebuilding", "infrastructure", "construction industry"]),
+    ("Бизнес-услуги", ["professional service", "professional services industry", "employment", "employment agency", "staffing", "recruitment", "human resource*", "temporary work", "facility management", "facility service", "security service", "private security", "security company", "cash-in-transit", "management consulting", "consulting", "market research", "outsourcing", "business process outsourcing", "waste management", "recycling", "testing", "inspection", "certification", "pest control", "uniform", "business service", "corporate service", "auction", "funeral", "private prison", "marketing", "office supply"]),
     # --- самые общие слова: голосуют, но проигрывают любому узкому правилу при равенстве ---
     ("Банки", ["financial services", "finance", "financial"]),
     ("Нефть и газ", ["energy", "energy industry"]),
     ("Программы и облачные сервисы", ["technology", "computer", "high tech*"]),
     ("Медтехника и клиники", ["health care", "healthcare", "medical", "health"]),
-    ("Промышленное оборудование", ["shipbuilding", "power tool", "3d printing", "rapid prototyping", "sōgō shōsha", "sogo shosha", "trading company", "rail vehicle", "machinery", "industrial", "engineering", "conglomerate", "manufacturing", "electrical equipment", "heavy equipment", "robotics", "automation", "industrial machinery"]),
+    ("Промышленное оборудование", ["electrical industry", "electrical device", "heavy industry", "crane", "lifting and handling", "plumbing", "personal protective equipment", "scientific instrument", "vending machine", "shipbuilding", "power tool", "3d printing", "rapid prototyping", "sōgō shōsha", "sogo shosha", "trading company", "rail vehicle", "machinery", "industrial", "engineering", "conglomerate", "manufacturing", "electrical equipment", "heavy equipment", "robotics", "automation", "industrial machinery"]),
 ]
 
 def _pattern(key):
@@ -479,6 +483,21 @@ def latest_annual(facts, tags):
                     best = u
     return best
 
+def fetch_sec_exchanges():
+    """Тикер → биржа (NYSE / NASDAQ) из официального списка SEC; пусто, если SEC выключен."""
+    if not SEC_CONTACT:
+        return {}
+    try:
+        d = sec_get("https://www.sec.gov/files/company_tickers_exchange.json")
+    except Exception as e:
+        print(f"  ! SEC: список бирж не загрузился ({e})", file=sys.stderr)
+        return {}
+    f = d.get("fields", [])
+    ti, ei = f.index("ticker"), f.index("exchange")
+    m = {"nyse": "NYSE", "nasdaq": "NASDAQ"}
+    return {str(r[ti]).upper(): m[str(r[ei]).lower()] for r in d.get("data", [])
+            if r[ti] and str(r[ei]).lower() in m}
+
 def enrich_sec(companies):
     if not SEC_CONTACT:
         print("SEC_CONTACT не задан — пропускаю SEC EDGAR")
@@ -623,46 +642,52 @@ def parse_wiki_tables(wt):
 
 # --- Сектор из таблицы индекса (классификация GICS / FTSE ICB) → наши 34 сектора ---
 # Используется только если по Wikidata сектор не определился.
-GICS_SUB = [  # (регулярное выражение по подотрасли, наш сектор) — от узких к общим
+GICS_SUB = [  # (регулярное выражение по подотрасли GICS или ICB, наш сектор) — от узких к общим
+    (r"personal care, drug and grocery", None),   # ICB: в одной группе Tesco и Unilever — не угадываем
+    (r"reit|real estate", "Недвижимость"),
+    (r"drug retail|food retail", "Розничные сети"),
+    (r"oil|gas (drilling|equipment|exploration|refining|storage)|integrated oil", "Нефть и газ"),
+    (r"paper|packaging|containers|forest products", "Упаковка и бумага"),
+    (r"commercial printing|environmental & facilities|office services|diversified support|security & alarm|human resource|research & consulting|industrial support services|waste and disposal", "Бизнес-услуги"),
     (r"semiconductor", "Полупроводники"),
     (r"application software|systems software|it consulting|internet services|data processing|software", "Программы и облачные сервисы"),
     (r"technology hardware|communications equipment|electronic (components|equipment|manufacturing)|technology distributors|consumer electronics", "Электроника и компьютеры"),
     (r"interactive media", "Интернет-сервисы"),
     (r"interactive home entertainment", "Видеоигры"),
-    (r"movies|entertainment|broadcasting|cable|publishing|advertising", "Медиа и стриминг"),
+    (r"movies|entertainment|broadcasting|cable|publishing|advertising|^media$", "Медиа и стриминг"),
     (r"telecom|alternative carriers", "Телеком"),
     (r"internet & direct marketing|internet retail", "Электронная торговля"),
     (r"restaurant", "Рестораны"),
     (r"automobile|automotive|tires|motorcycle", "Автомобили и автодетали"),
-    (r"hotels|cruise|casinos|leisure facilities", "Туризм и отели"),
-    (r"apparel|footwear|textiles", "Одежда и обувь"),
-    (r"homebuilding", "Строительство и материалы"),
+    (r"hotels|cruise|casinos|leisure facilities|travel and leisure", "Туризм и отели"),
+    (r"apparel|footwear|textiles|personal goods", "Одежда и обувь"),
+    (r"homebuilding|home construction|construction and materials", "Строительство и материалы"),
     (r"soft drinks|brewers|distillers|vintners|beverages", "Напитки"),
-    (r"packaged foods|agricultural products|food distributors", "Продукты питания"),
+    (r"packaged foods|agricultural products|food distributors|food producers", "Продукты питания"),
     (r"tobacco", "Табак"),
     (r"household products|personal care|personal products", "Бытовая химия и косметика"),
     (r"trading companies", "Промышленное оборудование"),
     (r"health care distributors", "Медтехника и клиники"),
     (r"retail|department stores|specialty stores|^distributors$", "Розничные сети"),
     (r"coal|uranium", "Металлы и добыча"),
-    (r"oil|gas (drilling|equipment|exploration|refining|storage)|integrated oil", "Нефть и газ"),
     (r"transaction & payment|payment", "Платежи и финтех"),
     (r"banks|consumer finance|thrifts", "Банки"),
     (r"insurance|reinsurance", "Страхование"),
-    (r"asset management|investment banking|exchanges|capital markets|multi-sector holdings|mortgage reits|specialized finance|mortgage finance|financial services", "Инвестиции и биржи"),
-    (r"reit|real estate", "Недвижимость"),
+    (r"asset management|investment banking|exchanges|capital markets|multi-sector holdings|specialized finance|mortgage finance|financial services|finance and credit|closed end investments", "Инвестиции и биржи"),
     (r"pharmaceutical", "Фармацевтика"),
     (r"biotechnology|life sciences", "Биотехнологии"),
-    (r"health care|healthcare|managed health", "Медтехника и клиники"),
+    (r"health care|healthcare|managed health|medical", "Медтехника и клиники"),
     (r"aerospace|defense", "Авиация, космос и оборона"),
-    (r"airlines|air freight|logistics|marine|railroads|trucking|ground transportation|airport|highways", "Перевозки и логистика"),
+    (r"airlines|air freight|logistics|marine|railroads|trucking|ground transportation|airport|highways|industrial transportation", "Перевозки и логистика"),
     (r"building products|construction & engineering|construction materials", "Строительство и материалы"),
-    (r"machinery|electrical components|heavy electrical|heavy trucks|industrial conglomerates|trading companies", "Промышленное оборудование"),
+    (r"machinery|electrical components|electrical equipment|heavy electrical|heavy trucks|industrial conglomerates|industrial engineering|general industrials", "Промышленное оборудование"),
     (r"steel|aluminum|gold|silver|copper|metals|mining", "Металлы и добыча"),
     (r"chemicals|fertilizers|industrial gases", "Химия и удобрения"),
     (r"utilit|electricity|power producers", "Электроэнергетика"),
 ]
 # Если подотрасли нет (только сектор GICS) — сопоставляем лишь однозначные сектора
+KEEP_WIKIDATA_SECTOR = {"Электронная торговля", "Роскошь", "Видеоигры"}
+INDEX_COUNTRY_RU = {"Q30": "США", "Q159": "Россия", "Q145": "Великобритания", "Q16": "Канада", "Q408": "Австралия", "Q232": "Казахстан"}
 GICS_SECTOR = {"real estate": "Недвижимость", "utilities": "Электроэнергетика", "energy": "Нефть и газ"}
 
 
@@ -732,10 +757,11 @@ def rows_from_html(html, company_re, ticker_re, sector_re=None):
             continue
         score = (ti is not None, len(rows))
         if best is None or score > best[0]:
-            best = (score, rows, ci, ti, _sector_col(head, sector_re))
+            best = (score, rows, ci, ti, _sector_col(head, sector_re),
+                    next((k for k, h in enumerate(head) if "founded" in h), None))
     if not best:
         return []
-    _, rows, ci, ti, si = best
+    _, rows, ci, ti, si, fi = best
     out = []
     for r in rows[1:]:
         if len(r) <= ci or all(c["th"] for c in r):
@@ -744,8 +770,10 @@ def rows_from_html(html, company_re, ticker_re, sector_re=None):
         cik = re.search(r"\b(\d{10})\b", " ".join(c["text"] for c in r))
         tick = txt(ti)
         tick = re.split(r"[\s(]", tick)[0].upper() if tick else ""
+        fy = re.search(r"\b(1[5-9]\d\d|20[0-2]\d)\b", txt(fi))
         out.append({"name": txt(ci), "title": r[ci]["title"], "ticker": tick or None,
-                    "cik": cik.group(1) if cik else None, "sector": txt(si) or None})
+                    "cik": cik.group(1) if cik else None, "sector": txt(si) or None,
+                    "founded": int(fy.group(1)) if fy else None})
     return out
 
 
@@ -778,6 +806,7 @@ def rows_from_tables(tables, company_re, ticker_re):
         return []
     headers, rows, ci, ti = best
     si = _sector_col([h.lower() for h in headers])
+    fi = next((k for k, h in enumerate(headers) if re.search(r"founded", h.lower())), None)
     out = []
     for cells in rows:
         cells = [c.lstrip("|").strip() for c in cells]
@@ -789,8 +818,10 @@ def rows_from_tables(tables, company_re, ticker_re):
         tick = _cell_text(cells[ti]) if ti is not None and len(cells) > ti else ""
         tick = re.split(r"[\s(]", tick.strip())[0].upper() if tick else ""
         sec = _cell_text(cells[si]) if si is not None and len(cells) > si else ""
+        fy = re.search(r"\b(1[5-9]\d\d|20[0-2]\d)\b", _cell_text(cells[fi])) if fi is not None and len(cells) > fi else None
         out.append({"name": _cell_text(raw), "title": m.group(1).strip() if m else None,
-                    "ticker": tick or None, "cik": cik.group(1) if cik else None, "sector": sec or None})
+                    "ticker": tick or None, "cik": cik.group(1) if cik else None, "sector": sec or None,
+                    "founded": int(fy.group(1)) if fy else None})
     return out
 
 
@@ -815,19 +846,94 @@ def fetch_wikilinks_index(ix):
     return out
 
 
+def moex_json(path, params=None):
+    try:
+        return http_json("https://" + path, params)
+    except Exception as e:
+        # у сайта Мосбиржи российский сертификат, которому не доверяют серверы GitHub — те же открытые данные по http
+        if "CERTIFICATE" not in str(e).upper() and "SSL" not in str(e).upper():
+            raise
+        return http_json("http://" + path, params)
+
+
+def moex_security(secid):
+    """Описание бумаги с сайта Мосбиржи: полное и английское название, ISIN, тип (обычная / привилегированная)."""
+    d = moex_json(f"iss.moex.com/iss/securities/{secid}.json", {"iss.meta": "off", "iss.only": "description"})
+    desc = d.get("description", {})
+    cols = desc.get("columns", [])
+    ni, vi = cols.index("name"), cols.index("value")
+    return {r[ni]: r[vi] for r in desc.get("data", [])}
+
+
+def _clean_ru_name(n):
+    n = re.sub(r"\b(ПАО|ОАО|АО|МКПАО|ао|ап|ап\.|ао\.|-п|-ао)\b", " ", n or "")
+    n = re.sub(r"[\"«»“”]", " ", n)
+    return re.sub(r"\s+", " ", n).strip()
+
+
+def wikidata_by_isin(isins):
+    out = {}
+    isins = sorted(set(x for x in isins if x))
+    for i in range(0, len(isins), 150):
+        q = ("SELECT ?item ?isin WHERE { VALUES ?isin { " + " ".join(json.dumps(x) for x in isins[i:i + 150]) +
+             " } ?item wdt:P946 ?isin . }")
+        for b in sparql(q):
+            out.setdefault(val(b, "isin"), qid(val(b, "item")))
+        time.sleep(1)
+    return out
+
+
+def wikidata_search_company(names):
+    """Поиск в Wikidata по названию; берётся первый результат, который в Wikidata — организация/компания."""
+    cands = []
+    for n, lang in names:
+        if not n:
+            continue
+        try:
+            d = http_json("https://www.wikidata.org/w/api.php", {"action": "wbsearchentities", "search": n,
+                          "language": lang, "uselang": lang, "type": "item", "limit": "5", "format": "json"})
+        except Exception:
+            continue
+        cands += [x["id"] for x in d.get("search", []) if x["id"] not in cands]
+        time.sleep(0.3)
+    if not cands:
+        return None
+    q = ("SELECT DISTINCT ?item WHERE { VALUES ?item { " + " ".join("wd:" + c for c in cands) +
+         " } ?item wdt:P31/wdt:P279* ?t . VALUES ?t { wd:Q4830453 wd:Q783794 wd:Q891723 } }")
+    ok = {qid(val(b, "item")) for b in sparql(q)}
+    return next((c for c in cands if c in ok), None)
+
+
+def moex_resolve(rows, report_name=""):
+    """Тикеры Мосбиржи, которых нет в Wikidata: ISIN → Wikidata, иначе поиск по названию (такие — на проверку).
+    Возвращает {тикер: (Q-id, как найдено)}."""
+    out = {}
+    descs = {}
+    for r in rows:
+        try:
+            descs[r["ticker"]] = moex_security(r["ticker"])
+        except Exception as e:
+            print(f"  ! Мосбиржа {r['ticker']}: {e}", file=sys.stderr)
+        time.sleep(0.3)
+    by_isin = wikidata_by_isin([d.get("ISIN") for d in descs.values()])
+    for t, d in descs.items():
+        q = by_isin.get(d.get("ISIN"))
+        if q:
+            out[t] = (q, "isin")
+            continue
+        q = wikidata_search_company([(_clean_ru_name(d.get("NAME") or d.get("SHORTNAME")), "ru"),
+                                     (d.get("LATNAME"), "en")])
+        if q:
+            out[t] = (q, "name")
+    return out
+
+
 def fetch_moex_index(ix):
     """Состав индекса Мосбиржи с официального API (ISS): тикеры."""
     out, start = [], 0
     while True:
-        path = f"iss.moex.com/iss/statistics/engines/stock/markets/index/analytics/{ix['index']}.json"
-        params = {"iss.meta": "off", "limit": "100", "start": str(start)}
-        try:
-            d = http_json("https://" + path, params)
-        except Exception as e:
-            # у сайта Мосбиржи российский сертификат, которому не доверяют серверы GitHub — те же открытые данные по http
-            if "CERTIFICATE" not in str(e).upper() and "SSL" not in str(e).upper():
-                raise
-            d = http_json("http://" + path, params)
+        d = moex_json(f"iss.moex.com/iss/statistics/engines/stock/markets/index/analytics/{ix['index']}.json",
+                      {"iss.meta": "off", "limit": "100", "start": str(start)})
         a = d.get("analytics", {})
         cols, rows = a.get("columns", []), a.get("data", [])
         if not rows:
@@ -896,6 +1002,7 @@ def fetch_indexes(listed, names_hint=None):
     """Возвращает: {Q-id: [коды индексов]}, список новых Q-id, отчёт, {Q-id: (наш сектор, отрасль из таблицы)}."""
     report = []
     idx_sector = {}
+    by_name = set()   # найдены по названию — на проверку
     ids = sorted(listed)
     ciks = fetch_ciks(ids)
     cik_to_id = {c: i for i, c in ciks.items()}
@@ -958,17 +1065,46 @@ def fetch_indexes(listed, names_hint=None):
                 else:
                     still.append(r)
             unmatched = still
+        if unmatched and ix["kind"] == "moex":
+            # привилегированные акции (SBERP, SNGSP…) — та же компания, что и обычные
+            all_t = {norm_ticker(r["ticker"]) for r in rows if r.get("ticker")}
+            prefs = [r for r in unmatched if norm_ticker(r["ticker"]).endswith("P") and norm_ticker(r["ticker"])[:-1] in all_t]
+            unmatched = [r for r in unmatched if r not in prefs]
+            # решение автора 01.12: недостающие российские компании добавляем — по ISIN или по названию
+            try:
+                res = moex_resolve(unmatched)
+            except Exception as e:
+                res = {}
+                report.append(f"- {ix['name']}: поиск недостающих компаний не удался ({e})")
+            still = []
+            for r in unmatched:
+                hit = res.get(r["ticker"])
+                if hit:
+                    found[hit[0]] = r
+                    if hit[1] == "name":
+                        by_name.add(hit[0])
+                else:
+                    still.append(r)
+            t2q = {norm_ticker(r["ticker"]) for r in found.values() if r.get("ticker")}
+            unmatched = still + [r for r in prefs if norm_ticker(r["ticker"])[:-1] not in t2q]
         added = [q for q in found if q not in listed]
         for q, r in found.items():
             members[q].add(ix["code"])
+            info = idx_sector.setdefault(q, {"sector": None, "founded": None, "ticker": None, "country": ix["country"]})
+            if q in by_name:
+                info["check"] = True
             sec = gics_to_sector(r.get("sector"))
-            if sec and q not in idx_sector:
-                idx_sector[q] = (sec, r.get("sector"))
+            if sec and not info["sector"]:
+                info["sector"] = (sec, r.get("sector"))
+            if r.get("founded") and not info["founded"]:
+                info["founded"] = r["founded"]
+            if r.get("ticker") and not info["ticker"]:
+                info["ticker"] = norm_ticker(r["ticker"])
         new_ids.update(added)
         miss = ", ".join((r["name"] or r["ticker"] or "?") + (f" ({r['ticker']})" if r["ticker"] else "")
                          for r in unmatched[:40]) + (" …" if len(unmatched) > 40 else "")
         report.append(f"- **{ix['name']}**: в составе {len(rows)}, сопоставлено {len(found)}, "
-                      f"из них новых для базы (на проверку) — {len(added)}; не найдено в Wikidata — {len(unmatched)}"
+                      f"из них новых для базы — {len(added)}; не найдено в Wikidata — {len(unmatched)}"
                       + (": " + miss if unmatched else ""))
     return {q: sorted(v) for q, v in members.items()}, sorted(new_ids), report, idx_sector
 
@@ -1097,7 +1233,8 @@ def build():
     hq = fetch_prop(ids, "P159")
     hq_ids = sorted({h[0] for v in hq.values() for h in v})
     hq_country = fetch_prop(hq_ids, "P17")
-    country_ids = sorted({c[0] for v in list(country.values()) + list(hq_country.values()) for c in v})
+    country_ids = sorted({c[0] for v in list(country.values()) + list(hq_country.values()) for c in v} | set(INDEX_COUNTRY_RU))
+    sec_exch = fetch_sec_exchanges() if any(v["country"] == "Q30" for v in idx_sector.values()) else {}
     continent = fetch_prop(country_ids, "P30")
     # Капитализация и сотрудники (с датами)
     caps = fetch_quantity(ids, "P2226", with_unit=True)
@@ -1155,6 +1292,11 @@ def build():
                 notes.append("офшорная страна регистрации не учитывается: " + ", ".join(c[1] for c in pool if c[0] in OFFSHORE))
                 pool = onshore
         countries = list(dict.fromkeys(c[1] for c in pool))
+        ii = idx_sector.get(i) or {}
+        if not countries and ii.get("country") in INDEX_COUNTRY_RU:
+            pool = [(ii["country"], INDEX_COUNTRY_RU[ii["country"]])]
+            countries = [pool[0][1]]
+            notes.append("страны в Wikidata нет — взята страна индекса")
         if not countries: problems.append(("country", "нет страны"))
         elif len(countries) > 1: problems.append(("country", "несколько стран: " + ", ".join(countries)))
         elif hq_c and own_c and hq_c[0][0] not in [c[0] for c in own_c]:
@@ -1170,16 +1312,26 @@ def build():
             votes = sector_votes(kinds)
             if votes: notes.append("сектор определён по типу объекта в Wikidata: " + ", ".join(kinds))
         sectors = [votes[0][0]] if votes else []
-        if not sectors and i in idx_sector:
-            sectors = [idx_sector[i][0]]
-            notes.append("сектор взят из таблицы индекса: " + idx_sector[i][1])
-            report.setdefault("idx_sector", 0); report["idx_sector"] += 1
+        gs = ii.get("sector")
+        if gs and not sectors:
+            sectors = [gs[0]]
+            notes.append("сектор взят из таблицы индекса: " + gs[1])
+            report["idx_sector"] = report.get("idx_sector", 0) + 1
+        elif gs and sectors[0] != gs[0] and sectors[0] not in KEEP_WIKIDATA_SECTOR:
+            # классификация индекса (GICS / ICB) надёжнее отраслей Wikidata
+            notes.append(f"сектор по таблице индекса ({gs[1]}) вместо Wikidata ({sectors[0]})")
+            report.setdefault("idx_sector_changed", []).append((listed[i]["links"], f"{nm.get('en') or i} — {sectors[0]} → {gs[0]} ({gs[1]})"))
+            sectors = [gs[0]]
+            votes = [(gs[0], 99)]
         if not sectors: problems.append(("sector", "сектор не определён: " + (", ".join(ind_labels) or "отрасль не указана")))
         tie = (len(votes) > 1 and votes[1][1] == votes[0][1] and votes[0][1] >= 2
                and SECTOR_INFO[votes[1][0]]["group"] != SECTOR_INFO[votes[0][0]]["group"])
 
         # Год основания
         years = sorted({y for y in (year_of(s) for s in inception.get(i, [])) if y})
+        if not years and ii.get("founded"):
+            years = [ii["founded"]]
+            notes.append("год основания взят из таблицы индекса")
         if not years: problems.append(("founded", "нет года основания"))
         elif len(years) > 1:
             notes.append("в Wikidata несколько годов основания (" + ", ".join(map(str, years)) + ") — взят ранний")
@@ -1189,6 +1341,13 @@ def build():
         # Биржа: сначала биржа родной страны
         exch, ticker, known, ex_note = map_exchange(listed[i]["listings"], c_qid)
         if ex_note: notes.append(ex_note)
+        if not exch and ii.get("ticker"):
+            if ii["country"] == "Q30" and sec_exch.get(ii["ticker"]):
+                exch, ticker, known = sec_exch[ii["ticker"]], ii["ticker"], True
+                notes.append("биржа взята из SEC по тикеру индекса")
+            elif ii["country"] in COUNTRY_HOME_EXCHANGE:
+                exch, ticker, known = COUNTRY_HOME_EXCHANGE[ii["country"]], ii["ticker"], True
+                notes.append("биржа — основная биржа страны индекса")
         if not exch: problems.append(("exchange", "нет биржи"))
         elif not known: problems.append(("exchange", "незнакомая биржа: " + exch))
         if not name: problems.append(("name", "нет названия"))
@@ -1254,6 +1413,8 @@ def build():
         if i in idx_new:
             # решение автора 01.12: член индекса со всеми полями идёт в игру сразу; на проверку — только если чего-то не хватает
             notes.append("добавлена из индекса (" + ", ".join(idx_of.get(i, [])) + ")")
+        if (idx_sector.get(i) or {}).get("check"):
+            problems.append(("index", "найдена по названию с сайта Мосбиржи (в Wikidata нет тикера) — проверить, та ли компания"))
         if rec["card"].get("hq_ru") or rec["card"].get("hq_en"):
             report["card"]["hq"] += 1
         if rec["card"].get("ceo_ru") or rec["card"].get("ceo_en"):
@@ -1358,6 +1519,9 @@ def write_changes(path, added, removed, changed, total, review_count, report):
         f"Из SEC (США): {report['rev']['sec']}" + ("" if SEC_CONTACT else " — SEC выключен: на GitHub не задан секрет SEC_CONTACT") + ".", ""])
     lines.extend(["## Индексы", ""] + (report.get("idx") or ["—"]) +
                  [f"- Сектор взят из таблицы индекса (в Wikidata отрасли нет): {report.get('idx_sector', 0)}", ""])
+    ch = sorted(report.get("idx_sector_changed", []), key=lambda t: -t[0])
+    block("Сектор заменён по таблице индекса (GICS / ICB надёжнее Wikidata)",
+          ["- " + x for _, x in ch[:150]] + ([f"- … и ещё {len(ch) - 150}"] if len(ch) > 150 else []))
     cd = report.get("card", {})
     lines.extend(["## Карточка компании", "",
                   f"- Город штаб-квартиры есть у {cd.get('hq', 0)}, действующий CEO — у {cd.get('ceo', 0)} компаний (файл data/cards.json).", ""])
