@@ -8,9 +8,10 @@ on:
 permissions:
   contents: write
 
-# Общая очередь со сбором базы: два сбора одновременно не идут
+# Своя очередь: в общей очереди GitHub держит только один ожидающий запуск и отменял сбор цитат,
+# если следом ставили сбор базы. Конфликт при сохранении решается повторной попыткой ниже.
 concurrency:
-  group: update-companies
+  group: collect-quotes
   cancel-in-progress: false
 
 jobs:
