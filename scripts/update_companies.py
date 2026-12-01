@@ -418,6 +418,31 @@ def short_name(name):
         s = s[4:]
     return s
 
+# Короткие названия известных компаний (решение автора 01.12): «Toyota Motor» → «Toyota».
+# Только для известных (статей в Википедиях не меньше KNOWN_LINKS) и только если короткое имя не занято
+# другой компанией (Yamaha Motor остаётся: есть Yamaha). Полное название остаётся в синонимах для поиска.
+KNOWN_LINKS = 60
+GENERIC_TAILS = [" Motor Company", " Motor Corporation", " Motor Co.", " Motor", " Companies", " Company",
+                 " Group", " Holdings", " Holding", " Corporation", " Corp.", " Corp", " International", " Incorporated"]
+GENERIC_WORDS = {"general", "american", "united", "national", "first", "royal", "china", "japan", "international",
+                 "global", "world", "new", "great", "central", "standard", "universal", "public", "state", "bank"}
+SHORT_NAMES = {"Walt Disney": "Disney", "International Business Machines": "IBM"}
+
+
+def known_short(name):
+    if name in SHORT_NAMES:
+        return SHORT_NAMES[name]
+    s = name
+    for t in GENERIC_TAILS:
+        if s.endswith(t) and len(s) - len(t) >= 3:
+            cut = s[: -len(t)].rstrip(" ,&")
+            # «General Motors», «American Express»: остаток — общее слово, не сокращаем
+            if cut.lower() not in GENERIC_WORDS:
+                s = cut
+            break
+    return s
+
+
 def year_of(s):
     try: return int(s[:5].lstrip("+")) if s.startswith(("+", "-")) else int(s[:4])
     except Exception: return None
@@ -928,6 +953,56 @@ def moex_resolve(rows, report_name=""):
     return out
 
 
+def fetch_en_titles(ids):
+    """Q-id → название статьи английской Википедии."""
+    out = {}
+    for i in range(0, len(ids), BATCH):
+        q = f"""SELECT ?item ?article WHERE {{ VALUES ?item {{ {batch_values(ids[i:i + BATCH])} }}
+                ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . }}"""
+        for b in sparql(q):
+            out[qid(val(b, "item"))] = urllib.parse.unquote(val(b, "article").rsplit("/wiki/", 1)[-1]).replace("_", " ")
+        time.sleep(1)
+    return out
+
+
+INFOBOX_FOUNDED = re.compile(r"\n\s*\|\s*(?:founded|foundation|established|formation)[ \t]*=[ \t]*([^\n]*)", re.I)
+
+
+def infobox_years(titles):
+    """Название статьи → год из поля «Founded» карточки (инфобокса) английской Википедии.
+    По этому правилу автор сам выбирал годы (Adidas 1949, Coca-Cola 1892, Mercedes-Benz 1926)."""
+    out = {}
+    titles = sorted(set(titles))
+    for i in range(0, len(titles), 50):
+        try:
+            d = http_json("https://en.wikipedia.org/w/api.php", {"action": "query", "prop": "revisions",
+                          "rvprop": "content", "rvslots": "main", "titles": "|".join(titles[i:i + 50]),
+                          "redirects": "1", "format": "json", "formatversion": "2"})
+        except Exception as e:
+            print(f"  ! Википедия, годы основания: {e}", file=sys.stderr)
+            continue
+        q = d.get("query", {})
+        back = {r["to"]: r["from"] for r in q.get("redirects", [])}
+        back.update({n["to"]: n["from"] for n in q.get("normalized", [])})
+        for pg in q.get("pages", []):
+            revs = pg.get("revisions") or []
+            if not revs:
+                continue
+            text = revs[0].get("slots", {}).get("main", {}).get("content", "")
+            m = INFOBOX_FOUNDED.search(text[:20000])
+            if not m:
+                continue
+            raw = re.sub(r"<ref[^>]*/>|<ref[^>]*>.*?</ref>|<!--.*?-->", "", m.group(1))
+            y = re.search(r"\b(1[0-9]\d\d|20[0-2]\d)\b", raw)
+            if y:
+                t = pg["title"]
+                out[t] = int(y.group(1))
+                while t in back:
+                    t = back[t]; out[t] = int(y.group(1))
+        time.sleep(1)
+    return out
+
+
 def fetch_moex_index(ix):
     """Состав индекса Мосбиржи с официального API (ISS): тикеры."""
     out, start = [], 0
@@ -1228,6 +1303,16 @@ def build():
     country = fetch_prop(ids, "P17")
     industry = fetch_prop(ids, "P452", lang="en,mul")
     inception = fetch_prop(ids, "P571", literal=True)
+    # Год из карточки английской Википедии — для тех, у кого в Wikidata года нет или их несколько
+    need_year = [i for i in ids if len({y for y in (year_of(s) for s in inception.get(i, [])) if y}) != 1]
+    wiki_year = {}
+    try:
+        en_titles = fetch_en_titles(need_year)
+        by_title = infobox_years(list(en_titles.values()))
+        wiki_year = {i: by_title[t] for i, t in en_titles.items() if t in by_title}
+    except Exception as e:
+        print(f"  ! годы из Википедии не собраны ({e})", file=sys.stderr)
+    print(f"  год из карточки Википедии найден у {len(wiki_year)} из {len(need_year)}")
     founders = fetch_prop(ids, "P112")
     ceo = fetch_prop(ids, "P169")
     hq = fetch_prop(ids, "P159")
@@ -1259,10 +1344,22 @@ def build():
               "idx": idx_report, "card": {"hq": 0, "ceo": 0}}
     seen_ov = set()
     companies, review = [], []
+    # Занятые названия: короткое имя не должно совпасть с другой компанией
+    taken = defaultdict(set)
+    for k in ids:
+        for n in (names[k]["en"], names[k].get("mul"), names[k]["ru"]):
+            if n:
+                taken[short_name(n).lower()].add(k)
     for i in ids:
         nm = names[i]
         full = nm["en"] or nm.get("mul") or nm["ru"]
         name = short_name(full) if full else None
+        if name and listed[i]["links"] >= KNOWN_LINKS:
+            sn = known_short(name)
+            if sn != name and not (taken.get(sn.lower(), set()) - {i}):
+                report.setdefault("short_names", []).append((listed[i]["links"], f"{name} → {sn}"))
+                nm.setdefault("alt", set()).add(name)
+                name = sn
 
         # Фильтр «не компания»
         kinds = [k[1] for k in kind.get(i, []) if k[1]]
@@ -1329,6 +1426,15 @@ def build():
 
         # Год основания
         years = sorted({y for y in (year_of(s) for s in inception.get(i, [])) if y})
+        wy = wiki_year.get(i)
+        if wy and len(years) != 1:
+            if years:
+                notes.append("в Wikidata несколько годов (" + ", ".join(map(str, years)) + ") — взят год из карточки Википедии: " + str(wy))
+                report.setdefault("year_wiki", []).append((listed[i]["links"], f"{name} ({i}) — {wy}; в Wikidata: " + ", ".join(map(str, years))))
+            else:
+                notes.append("год основания взят из карточки Википедии")
+                report["year_wiki_filled"] = report.get("year_wiki_filled", 0) + 1
+            years = [wy]
         if not years and ii.get("founded"):
             years = [ii["founded"]]
             notes.append("год основания взят из таблицы индекса")
@@ -1525,6 +1631,12 @@ def write_changes(path, added, removed, changed, total, review_count, report):
     cd = report.get("card", {})
     lines.extend(["## Карточка компании", "",
                   f"- Город штаб-квартиры есть у {cd.get('hq', 0)}, действующий CEO — у {cd.get('ceo', 0)} компаний (файл data/cards.json).", ""])
+    sn = sorted(report.get("short_names", []), key=lambda t: -t[0])
+    block("Короткие названия известных компаний (прежнее название осталось в поиске)", ["- " + x for _, x in sn])
+    yw = sorted(report.get("year_wiki", []), key=lambda t: -t[0])
+    block("Год основания по карточке английской Википедии (в Wikidata несколько годов)",
+          ["- " + x for _, x in yw[:150]] + ([f"- … и ещё {len(yw) - 150}"] if len(yw) > 150 else []))
+    lines.extend([f"Год взят из карточки Википедии там, где в Wikidata его не было: {report.get('year_wiki_filled', 0)}", ""])
     block("Проверить год основания: в Wikidata годы расходятся больше чем на 10 лет, взят ранний",
           ["- " + x for _, x in sorted(report["year_check"], key=lambda t: -t[0])])
     open(path, "w", encoding="utf-8").write("\n".join(lines))
