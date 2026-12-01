@@ -509,6 +509,399 @@ def enrich_sec(companies):
     print(f"SEC EDGAR: обогащено {n} компаний")
 
 # ---------------- Сборка ----------------
+# ---------------- Индексы (состав — из Википедии и с сайта Мосбиржи; факты — по-прежнему из Wikidata) ----------------
+# kind: wiki — таблица на странице Википедии (company — столбец с названием компании, ticker — с тикером);
+#       wikilinks — все ссылки на странице (шаблон-навигация); moex — официальный API Мосбиржи (ISS).
+# country — Q-id страны биржи: тикеры сопоставляются только с листингами в этой стране.
+INDEXES = [
+    {"code": "SP500", "name": "S&P 500", "kind": "wiki", "host": "en.wikipedia.org", "page": "List of S&P 500 companies",
+     "company": r"security|company", "ticker": r"symbol", "country": "Q30"},
+    {"code": "SP400", "name": "S&P 400", "kind": "wiki", "host": "en.wikipedia.org", "page": "List of S&P 400 companies",
+     "company": r"security|company", "ticker": r"symbol", "country": "Q30"},
+    {"code": "SP600", "name": "S&P 600", "kind": "wiki", "host": "en.wikipedia.org", "page": "List of S&P 600 companies",
+     "company": r"security|company", "ticker": r"symbol", "country": "Q30"},
+    {"code": "IMOEX", "name": "Индекс МосБиржи", "kind": "moex", "index": "IMOEX", "country": "Q159"},
+    {"code": "MOEXBMI", "name": "Индекс широкого рынка МосБиржи", "kind": "moex", "index": "MOEXBMI", "country": "Q159"},
+    {"code": "FTSE100", "name": "FTSE 100", "kind": "wiki", "host": "en.wikipedia.org", "page": "FTSE 100 Index",
+     "company": r"company", "ticker": r"ticker|epic", "country": "Q145"},
+    {"code": "TSX60", "name": "S&P/TSX 60", "kind": "wiki", "host": "en.wikipedia.org", "page": "S&P/TSX 60",
+     "company": r"company", "ticker": r"symbol|ticker", "country": "Q16"},
+    {"code": "ASX200", "name": "S&P/ASX 200", "kind": "wiki", "host": "en.wikipedia.org", "page": "S&P/ASX 200",
+     "company": r"company", "ticker": r"code|ticker", "country": "Q408"},
+    {"code": "KASE", "name": "Индекс KASE", "kind": "wikilinks", "host": "en.wikipedia.org", "page": "Template:Index KASE",
+     "country": "Q232"},
+]
+# Если строк меньше — значит, страница изменилась: индекс пропускаем, прежние отметки не трогаем
+MIN_INDEX_SIZE = {"SP500": 450, "SP400": 350, "SP600": 500, "IMOEX": 30, "MOEXBMI": 80, "FTSE100": 90,
+                  "TSX60": 50, "ASX200": 150, "KASE": 5}
+
+
+def http_json(url, params=None, timeout=60):
+    if params:
+        url += ("&" if "?" in url else "?") + urllib.parse.urlencode(params)
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return json.load(r)
+
+
+def wiki_wikitext(host, page):
+    d = http_json(f"https://{host}/w/api.php", {"action": "parse", "page": page, "prop": "wikitext",
+                                                 "format": "json", "formatversion": "2", "redirects": "1"})
+    return d["parse"]["wikitext"]
+
+
+def wiki_titles_to_qids(host, titles):
+    """Названия статей Википедии → Q-id Wikidata (с учётом перенаправлений)."""
+    out, titles = {}, list(dict.fromkeys(t for t in titles if t))
+    for i in range(0, len(titles), 50):
+        chunk = titles[i:i + 50]
+        d = http_json(f"https://{host}/w/api.php", {"action": "query", "prop": "pageprops", "ppprop": "wikibase_item",
+                      "titles": "|".join(chunk), "redirects": "1", "format": "json", "formatversion": "2"})
+        q = d.get("query", {})
+        back = {}
+        for n in q.get("normalized", []):
+            back[n["to"]] = n["from"]
+        for r in q.get("redirects", []):
+            back[r["to"]] = back.get(r["from"], r["from"])
+        for pg in q.get("pages", []):
+            item = pg.get("pageprops", {}).get("wikibase_item")
+            if item:
+                t = pg["title"]
+                out[t] = item
+                seen, orig = set(), t
+                while orig in back and orig not in seen:
+                    seen.add(orig)
+                    orig = back[orig]
+                    out[orig] = item
+        time.sleep(0.5)
+    return out
+
+
+LINK_RE = re.compile(r"\[\[([^\]|#]+)(?:#[^\]|]*)?(?:\|[^\]]*)?\]\]")
+
+
+def _cell_text(c):
+    c = re.sub(r"\{\{[^{}]*?\|([^{}|]+)\}\}", r"\1", c)                 # {{NyseSymbol|MMM}} → MMM
+    c = LINK_RE.sub(lambda m: m.group(0).strip("[]").split("|")[-1], c)  # [[Статья|текст]] → текст
+    c = re.sub(r"\[https?://\S+ ([^\]]*)\]", r"\1", c)
+    c = re.sub(r"<[^>]+>|\{\{[^}]*\}\}", "", c)
+    c = c.replace("'''", "").replace("''", "")
+    return re.sub(r"\s+", " ", c).strip()
+
+
+def parse_wiki_tables(wt):
+    """Простой разбор таблиц вики-разметки: [(заголовки, [ячейки строки…]), …]."""
+    tables = []
+    for block in re.findall(r"\{\|.*?\n\|\}", wt, re.S):
+        rows = re.split(r"\n\|-[^\n]*", block)
+        headers, data = [], []
+        for row in rows:
+            lines = [l for l in row.split("\n") if l.strip() and not l.startswith("{|") and not l.startswith("|+")]
+            if not lines:
+                continue
+            if lines[0].startswith("!") and not headers:
+                for l in lines:
+                    if l.startswith("!"):
+                        headers += [_cell_text(h.split("|")[-1]) for h in l[1:].split("!!")]
+                continue
+            cells = []
+            for l in lines:
+                if l.startswith("|") or l.startswith("!"):
+                    for c in re.split(r"\|\||!!", l[1:]):
+                        # «style="…" | значение» → значение
+                        if re.match(r'^\s*[a-z-]+\s*=\s*"[^"]*"\s*\|', c):
+                            c = c.split("|", 1)[1]
+                        cells.append(c)
+                elif cells:
+                    cells[-1] += "\n" + l
+            if cells:
+                data.append(cells)
+        if headers and data:
+            tables.append((headers, data))
+    return tables
+
+
+def rows_from_tables(tables, company_re, ticker_re):
+    best = None
+    for headers, rows in tables:
+        hl = [h.lower() for h in headers]
+        ci = next((k for k, h in enumerate(hl) if re.search(company_re, h)), None)
+        ti = next((k for k, h in enumerate(hl) if re.search(ticker_re, h)), None)
+        if ci is None:
+            continue
+        if best is None or len(rows) > len(best[1]):
+            best = (headers, rows, ci, ti)
+    if not best:
+        return []
+    headers, rows, ci, ti = best
+    out = []
+    for cells in rows:
+        if len(cells) <= ci:
+            continue
+        raw = cells[ci]
+        m = LINK_RE.search(raw)
+        cik = re.search(r"(?:CIK=|cik=|\b)(\d{10})\b", " ".join(cells))
+        tick = _cell_text(cells[ti]) if ti is not None and len(cells) > ti else ""
+        tick = re.split(r"[\s(]", tick.strip())[0].upper() if tick else ""
+        out.append({"name": _cell_text(raw), "title": m.group(1).strip() if m else None,
+                    "ticker": tick or None, "cik": cik.group(1) if cik else None})
+    return out
+
+
+def fetch_wiki_index(ix):
+    """Строки индекса из таблицы Википедии: [{'name', 'title', 'ticker', 'cik'}]."""
+    return rows_from_tables(parse_wiki_tables(wiki_wikitext(ix["host"], ix["page"])), ix["company"], ix["ticker"])
+
+
+def fetch_wikilinks_index(ix):
+    wt = wiki_wikitext(ix["host"], ix["page"])
+    body = re.split(r"<noinclude>", wt)[0]
+    out = []
+    for m in LINK_RE.finditer(body):
+        t = m.group(1).strip()
+        if ":" in t or t.lower().startswith(("kase", "kazakhstan stock")):
+            continue
+        out.append({"name": t, "title": t, "ticker": None, "cik": None})
+    return out
+
+
+def fetch_moex_index(ix):
+    """Состав индекса Мосбиржи с официального API (ISS): тикеры."""
+    out, start = [], 0
+    while True:
+        d = http_json(f"https://iss.moex.com/iss/statistics/engines/stock/markets/index/analytics/{ix['index']}.json",
+                      {"iss.meta": "off", "limit": "100", "start": str(start)})
+        a = d.get("analytics", {})
+        cols, rows = a.get("columns", []), a.get("data", [])
+        if not rows:
+            break
+        ci = cols.index("secids") if "secids" in cols else cols.index("ticker")
+        ni = cols.index("shortnames") if "shortnames" in cols else None
+        for r in rows:
+            out.append({"name": r[ni] if ni is not None else r[ci], "title": None,
+                        "ticker": str(r[ci]).upper(), "cik": None})
+        if len(rows) < 100:
+            break
+        start += 100
+        time.sleep(0.5)
+    return out
+
+
+def fetch_ciks(ids):
+    """Q-id → CIK (номер компании в SEC), из Wikidata P5531."""
+    out = {}
+    for k, v in fetch_prop(ids, "P5531", literal=True).items():
+        for c in v:
+            out.setdefault(k, c.zfill(10))
+    return out
+
+
+def wikidata_by_cik(ciks):
+    out = {}
+    vals = sorted({c for x in ciks for c in (x, x.lstrip("0"))})
+    for i in range(0, len(vals), 200):
+        q = ("SELECT ?item ?cik WHERE { VALUES ?cik { " + " ".join(f'"{c}"' for c in vals[i:i + 200]) +
+             " } ?item wdt:P5531 ?cik . }")
+        for b in sparql(q):
+            out[val(b, "cik").zfill(10)] = qid(val(b, "item"))
+        time.sleep(1)
+    return out
+
+
+def wikidata_by_ticker(tickers, country):
+    """Тикер → Q-id по листингам Wikidata (P414 с квалификатором P249) на биржах нужной страны."""
+    out = {}
+    tickers = sorted(set(t for t in tickers if t))
+    for i in range(0, len(tickers), 150):
+        q = ("SELECT ?item ?t ?exLabel WHERE { VALUES ?t { " + " ".join(json.dumps(t) for t in tickers[i:i + 150]) +
+             ' } ?item p:P414 ?st . ?st pq:P249 ?t ; ps:P414 ?ex . '
+             'SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } }')
+        for b in sparql(q):
+            short = EXCHANGES.get((val(b, "exLabel") or "").lower())
+            if short and EXCHANGE_COUNTRY.get(short) == country:
+                out.setdefault(val(b, "t").upper(), qid(val(b, "item")))
+        time.sleep(1)
+    return out
+
+
+def norm_ticker(t):
+    return re.sub(r"(\.L|\.TO|\.AX|\.ME|:[A-Z]+)$", "", (t or "").upper().strip()).replace(" ", "")
+
+
+INDEX_FETCHERS = {"wiki": "fetch_wiki_index", "wikilinks": "fetch_wikilinks_index", "moex": "fetch_moex_index"}
+
+
+def _key(n):
+    return re.sub(r"[^a-zа-я0-9]", "", short_name(n or "").lower())
+
+
+def fetch_indexes(listed, names_hint=None):
+    """Возвращает: {Q-id: [коды индексов]}, список новых Q-id (членов индексов вне выборки), отчёт."""
+    report = []
+    ids = sorted(listed)
+    ciks = fetch_ciks(ids)
+    cik_to_id = {c: i for i, c in ciks.items()}
+    tick = defaultdict(set)   # (страна, тикер) → Q-id из листингов выборки
+    for i, it in listed.items():
+        for l in it["listings"]:
+            short = EXCHANGES.get(l["exchange_en"].lower())
+            if short and l["ticker"]:
+                tick[(EXCHANGE_COUNTRY.get(short), norm_ticker(l["ticker"]))].add(i)
+    members = defaultdict(set)
+    new_ids = set()
+    name_index = defaultdict(list)
+    for i, nm in (names_hint or {}).items():
+        for n in {nm.get("en"), nm.get("mul"), nm.get("ru")}:
+            if n:
+                name_index[_key(n)].append(i)
+    for ix in INDEXES:
+        try:
+            rows = globals()[INDEX_FETCHERS[ix["kind"]]](ix)
+        except Exception as e:
+            report.append(f"- {ix['name']}: не загрузился ({e}) — пропущен")
+            continue
+        if len(rows) < MIN_INDEX_SIZE.get(ix["code"], 1):
+            report.append(f"- {ix['name']}: найдено только {len(rows)} строк — похоже, страница изменилась; индекс пропущен")
+            continue
+        title_q = {}
+        if any(r["title"] for r in rows):
+            try:
+                title_q = wiki_titles_to_qids(ix.get("host", "en.wikipedia.org"), [r["title"] for r in rows if r["title"]])
+            except Exception as e:
+                report.append(f"- {ix['name']}: ссылки на статьи не разобрались ({e})")
+        need_cik = [r["cik"] for r in rows if r["cik"] and r["cik"] not in cik_to_id]
+        cik_q = wikidata_by_cik(need_cik) if need_cik else {}
+        found, unmatched = {}, []
+        for r in rows:
+            q = None
+            if r["cik"]:
+                q = cik_to_id.get(r["cik"]) or cik_q.get(r["cik"])
+            if not q and r["ticker"]:
+                hit = tick.get((ix["country"], norm_ticker(r["ticker"])))
+                if hit and len(hit) == 1:
+                    q = next(iter(hit))
+            if not q and r["title"]:
+                q = title_q.get(r["title"])
+                # ссылка ведёт на объект вне базы, а по названию в базе есть ровно одна компания — берём её (бренд ≠ компания)
+                if q and q not in listed:
+                    same = [i for i in name_index.get(_key(r["name"]), [])]
+                    if len(same) == 1: q = same[0]
+            if q:
+                found[q] = r
+            else:
+                unmatched.append(r)
+        if unmatched:
+            tq = wikidata_by_ticker([norm_ticker(r["ticker"]) for r in unmatched if r["ticker"]], ix["country"])
+            still = []
+            for r in unmatched:
+                q = tq.get(norm_ticker(r["ticker"])) if r["ticker"] else None
+                if q:
+                    found[q] = r
+                else:
+                    still.append(r)
+            unmatched = still
+        added = [q for q in found if q not in listed]
+        for q in found:
+            members[q].add(ix["code"])
+        new_ids.update(added)
+        miss = ", ".join((r["name"] or r["ticker"] or "?") + (f" ({r['ticker']})" if r["ticker"] else "")
+                         for r in unmatched[:40]) + (" …" if len(unmatched) > 40 else "")
+        report.append(f"- **{ix['name']}**: в составе {len(rows)}, сопоставлено {len(found)}, "
+                      f"из них новых для базы (на проверку) — {len(added)}; не найдено в Wikidata — {len(unmatched)}"
+                      + (": " + miss if unmatched else ""))
+    return {q: sorted(v) for q, v in members.items()}, sorted(new_ids), report
+
+
+def fetch_listings(ids):
+    """Листинги (биржа, тикер) и число статей для конкретных Q-id — для членов индексов вне основной выборки."""
+    out = {}
+    for i in range(0, len(ids), BATCH):
+        chunk = ids[i:i + BATCH]
+        q = f"""SELECT ?item ?exchangeLabel ?ticker ?links WHERE {{ VALUES ?item {{ {batch_values(chunk)} }}
+                ?item wikibase:sitelinks ?links .
+                OPTIONAL {{ ?item p:P414 ?st . ?st ps:P414 ?exchange . FILTER NOT EXISTS {{ ?st pq:P582 ?e . }}
+                           OPTIONAL {{ ?st pq:P249 ?ticker . }} }}
+                SERVICE wikibase:label {{ bd:serviceParam wikibase:language "en". }} }}"""
+        for b in sparql(q):
+            it = out.setdefault(qid(val(b, "item")), {"listings": [], "links": int(val(b, "links"))})
+            if val(b, "exchangeLabel"):
+                it["listings"].append({"exchange_en": val(b, "exchangeLabel").strip(), "ticker": val(b, "ticker")})
+        time.sleep(1)
+    return out
+
+
+# ---------------- Карточка компании: город штаб-квартиры и действующий CEO на двух языках ----------------
+def fetch_current_ceo(ids, lang):
+    out = {}
+    for i in range(0, len(ids), BATCH):
+        chunk = ids[i:i + BATCH]
+        q = f"""SELECT ?item ?ceoLabel ?start WHERE {{ VALUES ?item {{ {batch_values(chunk)} }}
+                ?item p:P169 ?st . ?st ps:P169 ?ceo .
+                FILTER NOT EXISTS {{ ?st pq:P582 ?e . }}
+                FILTER NOT EXISTS {{ ?st wikibase:rank wikibase:DeprecatedRank . }}
+                OPTIONAL {{ ?st pq:P580 ?start . }}
+                SERVICE wikibase:label {{ bd:serviceParam wikibase:language "{lang}". }} }}"""
+        best = {}
+        for b in sparql(q):
+            k, st = qid(val(b, "item")), val(b, "start") or ""
+            if k not in best or st > best[k][1]:
+                best[k] = (val(b, "ceoLabel"), st)
+        for k, v in best.items():
+            if v[0] and not re.fullmatch(r"Q\d+", v[0]):
+                out[k] = v[0]
+        time.sleep(1)
+    return out
+
+
+def fetch_hq(ids, lang):
+    out = {}
+    for k, v in fetch_prop(ids, "P159", lang=lang).items():
+        lab = next((x[1] for x in v if x[1] and not re.fullmatch(r"Q\d+", x[1])), None)
+        if lab:
+            out[k] = lab
+    return out
+
+
+# ---------------- Курсы ЦБ РФ — для валют, которых нет у ЕЦБ (рубль, тенге, дирхам и др.) ----------------
+CBR_URLS = ["https://www.cbr.ru/scripts/XML_daily.asp", "https://www.cbr-xml-daily.ru/daily_utf8.xml"]
+
+
+def parse_cbr_xml(xml):
+    out = {"RUB": 1.0}
+    for v in re.findall(r"<Valute.*?</Valute>", xml, re.S):
+        code = re.search(r"<CharCode>(\w+)</CharCode>", v).group(1)
+        nominal = float(re.search(r"<Nominal>([\d,.]+)</Nominal>", v).group(1).replace(",", "."))
+        value = float(re.search(r"<Value>([\d,.]+)</Value>", v).group(1).replace(",", "."))
+        out[code] = value / nominal
+    return out
+
+
+def fetch_cbr_rub():
+    """Код валюты → рублей за 1 единицу. Официальные курсы ЦБ РФ; запасной адрес — зеркало тех же данных."""
+    for url in CBR_URLS:
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                raw = r.read()
+            m = re.search(rb'encoding="([^"]+)"', raw[:200])
+            out = parse_cbr_xml(raw.decode(m.group(1).decode() if m else "utf-8", errors="replace"))
+            if len(out) > 10:
+                return out
+        except Exception as e:
+            print(f"  ! курсы ЦБ РФ не загрузились с {url} ({e})", file=sys.stderr)
+    return {}
+
+
+def merge_rates(ecb, cbr):
+    """Дополняет курсы ЕЦБ (единиц за 1 евро) курсами ЦБ РФ для валют, которых у ЕЦБ нет."""
+    rates = dict(ecb)
+    if cbr.get("EUR"):
+        for code, rub in cbr.items():
+            if code not in rates and rub:
+                rates[code] = cbr["EUR"] / rub
+    return rates
+
+
 def build():
     print(f"Wikidata: ищу компании с листингом и ≥{MIN_SITELINKS} статьями в Википедиях…")
     listed = fetch_listed()
@@ -519,6 +912,17 @@ def build():
         for k, n in fetch_sitelinks(extra).items():
             listed[k] = {"listings": [], "links": n}
         print(f"  добавлено по списку автора: {len(extra)}")
+    # Индексы: члены индексов, которых нет в выборке, добавляются и идут на проверку
+    try:
+        idx_of, idx_new, idx_report = fetch_indexes(listed, fetch_names(sorted(listed)))
+    except Exception as e:
+        print(f"  ! индексы не собраны ({e})", file=sys.stderr)
+        idx_of, idx_new, idx_report = {}, [], [f"- индексы не собраны: {e}"]
+    if idx_new:
+        for k, v in fetch_listings(idx_new).items():
+            if k not in listed:
+                listed[k] = v
+        print(f"  добавлено из индексов: {len(idx_new)}")
     ids = sorted(listed)
     print(f"  найдено {len(ids)}")
     names = fetch_names(ids)
@@ -540,7 +944,10 @@ def build():
     revs = fetch_quantity(ids, "P2139", with_unit=True)
     cur_ids = sorted({v[2] for vs in list(caps.values()) + list(revs.values()) for v in vs if v[2]})
     cur_code = {k: v[0] for k, v in fetch_prop(cur_ids, "P498", literal=True).items() if v} if cur_ids else {}
-    rates = fetch_ecb_rates()
+    rates = merge_rates(fetch_ecb_rates(), fetch_cbr_rub())
+    # Карточка компании
+    hq_en, hq_ru = fetch_hq(ids, "en,mul"), fetch_hq(ids, "ru,mul,en")
+    ceo_en, ceo_ru = fetch_current_ceo(ids, "en,mul"), fetch_current_ceo(ids, "ru,mul,en")
     # страна (подпись) → регион, чтобы правильно ставить регион при ручной правке страны
     region_of = {}
     for v in list(country.values()) + list(hq_country.values()):
@@ -550,7 +957,8 @@ def build():
     report = {"not_company": [], "removed_by_author": [], "ov_applied": 0, "ov_mismatch": [], "ov_missing": [],
               "second_sector_candidates": [], "year_check": [],
               "cap": {"fresh": 0, "stale": 0, "no_rate": 0, "none": 0}, "emp": {"fresh": 0, "old": 0, "nodate": 0, "none": 0},
-              "rev": {"fresh": 0, "old": 0, "no_rate": 0, "none": 0, "sec": 0}}
+              "rev": {"fresh": 0, "old": 0, "no_rate": 0, "none": 0, "sec": 0},
+              "idx": idx_report, "card": {"hq": 0, "ceo": 0}}
     seen_ov = set()
     companies, review = [], []
     for i in ids:
@@ -569,6 +977,10 @@ def build():
             bad = list(dict.fromkeys(bad))
             report["not_company"].append(f"{name or i} ({i}) — {', '.join(bad)}")
             problems.append(("kind", "возможно, не компания: " + ", ".join(bad)))
+            if i in idx_of:   # входит в биржевой индекс — значит, всё-таки компания
+                problems.pop()
+                report["not_company"].pop()
+                notes.append("тип объекта в Wikidata странный (" + ", ".join(bad) + "), но компания входит в индекс")
         # Страна: по штаб-квартире (надёжнее), если её нет — по свойству «страна» компании
         hq_c = list(dict.fromkeys(c for h in hq.get(i, []) for c in hq_country.get(h[0], [])))
         own_c = list(dict.fromkeys(country.get(i, [])))
@@ -626,6 +1038,9 @@ def build():
             "founders": [x[1] for x in founders.get(i, [])], "ceo": [x[1] for x in ceo.get(i, [])],
             "hq": [x[1] for x in hq.get(i, [])],
             "popularity": listed[i]["links"], "level": level_of(listed[i]["links"]),
+            "idx": idx_of.get(i, []),
+            "card": {k: v for k, v in {"hq_ru": hq_ru.get(i), "hq_en": hq_en.get(i),
+                                       "ceo_ru": ceo_ru.get(i), "ceo_en": ceo_en.get(i)}.items() if v},
             "source": f"https://www.wikidata.org/wiki/{i}",
         }
 
@@ -670,6 +1085,13 @@ def build():
             else: report["emp"]["fresh"] += 1
         else:
             report["emp"]["none"] += 1
+
+        if i in idx_new:
+            problems.append(("index", "новая компания из индекса (" + ", ".join(idx_of.get(i, [])) + "), раньше не было в базе"))
+        if rec["card"].get("hq_ru") or rec["card"].get("hq_en"):
+            report["card"]["hq"] += 1
+        if rec["card"].get("ceo_ru") or rec["card"].get("ceo_en"):
+            report["card"]["ceo"] += 1
 
         # Ручные правки автора
         ov = overrides.get(i)
@@ -768,6 +1190,10 @@ def write_changes(path, added, removed, changed, total, review_count, report):
         f"- Выручка за год (Wikidata, в долларах): не старше двух лет — **{report['rev']['fresh']}**; старше двух лет — {report['rev']['old']}; "
         f"валюта без курса ЕЦБ — {report['rev']['no_rate']}; нет данных — {report['rev']['none']}. "
         f"Из SEC (США): {report['rev']['sec']}" + ("" if SEC_CONTACT else " — SEC выключен: на GitHub не задан секрет SEC_CONTACT") + ".", ""])
+    lines.extend(["## Индексы", ""] + (report.get("idx") or ["—"]) + [""])
+    cd = report.get("card", {})
+    lines.extend(["## Карточка компании", "",
+                  f"- Город штаб-квартиры есть у {cd.get('hq', 0)}, действующий CEO — у {cd.get('ceo', 0)} компаний (файл data/cards.json).", ""])
     block("Проверить год основания: в Wikidata годы расходятся больше чем на 10 лет, взят ранний",
           ["- " + x for _, x in sorted(report["year_check"], key=lambda t: -t[0])])
     open(path, "w", encoding="utf-8").write("\n".join(lines))
@@ -799,7 +1225,7 @@ def main():
             "sectors": sectors_meta,
             "fields": ["id", "name", "aliases", "country", "region", "sector", "founded", "exchange", "ticker",
                        "popularity", "level", "sector2", "cap", "cap_date", "emp", "emp_date", "emp_old",
-                       "rev", "rev_date", "rev_old"],
+                       "rev", "rev_date", "rev_old", "idx"],
             "companies": [[c["id"], c["name"], short_aliases(c), c["country"], c["region"], c["sector"], c["founded"],
                            c["exchange"], c["ticker"], c["popularity"], c["level"],
                            (c.get("sectors") or [None, None])[1] if len(c.get("sectors") or []) > 1 else None,
@@ -809,9 +1235,16 @@ def main():
                            c.get("employees"), c.get("employees_date"), bool(c.get("employees_old")),
                            # выручка — млрд долларов
                            round(c["revenue_usd"] / 1e9, 2) if c.get("revenue_usd") else None,
-                           c.get("revenue_date"), bool(c.get("revenue_old"))]
+                           c.get("revenue_date"), bool(c.get("revenue_old")),
+                           c.get("idx") or []]
                           for c in companies]}
     json.dump(game, open(os.path.join(OUT_DIR, "game.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    # Карточка компании (показывается после ответа): отдельный файл, чтобы не утяжелять game.json
+    cards = {"updated": meta["updated"],
+             "indexes": {ix["code"]: ix["name"] for ix in INDEXES},
+             "companies": {c["id"]: dict(c.get("card") or {}, **({"idx": c["idx"]} if c.get("idx") else {}))
+                           for c in companies if c.get("card") or c.get("idx")}}
+    json.dump(cards, open(os.path.join(OUT_DIR, "cards.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     print(f"Готово: {len(companies)} в игре, {len(review)} на проверке (из них «возможно, не компании»: {len(report['not_company'])}), "
           f"правок применено: {report['ov_applied']}")
 
