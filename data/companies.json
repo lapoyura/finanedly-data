@@ -1,15 +1,15 @@
 {
  "updated": "2026-12-01",
- "count": 3182,
+ "count": 3287,
  "sources": [
   "Wikidata (CC0)",
   "SEC EDGAR"
  ],
  "levels": {
-  "лёгкий": 48,
-  "средний": 289,
-  "сложный": 778,
-  "эксперт": 2067
+  "лёгкий": 49,
+  "средний": 291,
+  "сложный": 781,
+  "эксперт": 2166
  },
  "sectors": {
   "Программы и облачные сервисы": {
@@ -378,16 +378,16 @@
   },
   {
    "id": "Q7414",
-   "name": "Walt Disney",
+   "name": "Disney",
    "name_ru": null,
    "aliases": [
     "DIS",
-    "Disney",
     "Disney Brothers Cartoon Studio",
     "TWDC",
     "The Walt Disney Company",
     "The Walt Disney Studio",
     "WDP",
+    "Walt Disney",
     "Walt Disney Company",
     "Walt Disney Productions",
     "Дисней",
@@ -587,7 +587,7 @@
    "employees_old": true,
    "sector_group": "Связь и медиа",
    "notes": [
-    "в Wikidata несколько годов основания (1889, 1947) — взят ранний"
+    "в Wikidata несколько годов (1889, 1947) — взят год из карточки Википедии: 1889"
    ]
   },
   {
@@ -833,12 +833,12 @@
   },
   {
    "id": "Q44294",
-   "name": "Ford Motor",
+   "name": "Ford",
    "name_ru": "Ford",
    "aliases": [
     "F",
     "FoMoCo",
-    "Ford",
+    "Ford Motor",
     "Ford Motor Co.",
     "Ford Motor Company",
     "Ford Motor Corporation",
@@ -1331,7 +1331,7 @@
    "edited": true,
    "sector_group": "Потребительские товары",
    "notes": [
-    "в Wikidata несколько годов основания (1924, 1949) — взят ранний",
+    "в Wikidata несколько годов (1924, 1949) — взят год из карточки Википедии: 1924",
     "комментарий автора: 1924 — мастерская братьев Дасслер, Adidas основана в 1949"
    ]
   },
@@ -1630,6 +1630,56 @@
    "revenue_source": "SEC"
   },
   {
+   "id": "Q2918660",
+   "name": "Duolingo",
+   "name_ru": null,
+   "aliases": [
+    "duolingo.com",
+    "Дуолинго"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Программы и облачные сервисы",
+   "sectors": [
+    "Программы и облачные сервисы"
+   ],
+   "industries": [],
+   "founded": 2011,
+   "exchange": "NASDAQ",
+   "ticker": "DUOL",
+   "founders": [
+    "Луис фон Ан",
+    "Северин Хакер"
+   ],
+   "ceo": [],
+   "hq": [],
+   "popularity": 102,
+   "level": "лёгкий",
+   "idx": [
+    "SP400"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q2918660",
+   "sector_group": "Технологии",
+   "notes": [
+    "страны в Wikidata нет — взята страна индекса",
+    "сектор определён по типу объекта в Wikidata: website, educational technology, computer-assisted language learning, educational video game, Esperanto learning tool",
+    "год основания взят из карточки Википедии",
+    "биржа взята из SEC по тикеру индекса",
+    "добавлена из индекса (SP400)"
+   ],
+   "sec": {
+    "cik": "0001562088",
+    "revenue_usd": 1037589000,
+    "net_income_usd": 414065000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001562088"
+   },
+   "revenue_usd": 1037589000,
+   "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
+  },
+  {
    "id": "Q9325",
    "name": "Lufthansa",
    "name_ru": "Lufthansa",
@@ -1658,7 +1708,7 @@
     "passenger air transport",
     "freight air transport"
    ],
-   "founded": 1926,
+   "founded": 1953,
    "exchange": "Франкфурт",
    "ticker": "LHA",
    "founders": [],
@@ -1690,7 +1740,7 @@
    "employees_old": true,
    "sector_group": "Транспорт",
    "notes": [
-    "в Wikidata несколько годов основания (1926, 1953) — взят ранний"
+    "в Wikidata несколько годов (1926, 1953) — взят год из карточки Википедии: 1953"
    ]
   },
   {
@@ -1706,7 +1756,8 @@
    "region": "Азия",
    "sector": "Автомобили и автодетали",
    "sectors": [
-    "Автомобили и автодетали"
+    "Автомобили и автодетали",
+    "Промышленное оборудование"
    ],
    "industries": [
     "mechanical engineering",
@@ -1736,9 +1787,10 @@
    "revenue_date": "2025-01-01",
    "employees": 55176,
    "employees_date": "2025-01-01",
+   "edited": true,
    "sector_group": "Транспорт",
    "notes": [
-    "возможен второй сектор: Промышленное оборудование"
+    "комментарий автора: два сектора — решение автора 01.12"
    ]
   },
   {
@@ -2759,7 +2811,7 @@
    "employees_old": true,
    "sector_group": "Торговля",
    "notes": [
-    "в Wikidata несколько годов основания (1962, 1969) — взят ранний"
+    "в Wikidata несколько годов (1962, 1969) — взят год из карточки Википедии: 1962"
    ],
    "sec": {
     "cik": "0000104169",
@@ -2830,13 +2882,13 @@
   },
   {
    "id": "Q181642",
-   "name": "Suzuki Motor",
+   "name": "Suzuki",
    "name_ru": null,
    "aliases": [
     "7269",
-    "Suzuki",
     "Suzuki Kabushiki-Kaisha",
     "Suzuki Loom Works",
+    "Suzuki Motor",
     "Suzuki Motor Corporation"
    ],
    "country": "Япония",
@@ -3633,14 +3685,14 @@
   },
   {
    "id": "Q55931",
-   "name": "Hyundai Motor",
+   "name": "Hyundai",
    "name_ru": "Hyundai Motor",
    "aliases": [
     "005380",
     "HYMTF",
     "HYUD",
     "Hyeondae",
-    "Hyundai",
+    "Hyundai Motor",
     "Hyundai Motor Company",
     "Hyundai Motor Europe",
     "Hyŏndae",
@@ -4762,7 +4814,7 @@
    "market_cap_usd": 695875000000,
    "market_cap_date": "2026-11-14",
    "market_cap_currency": "USD",
-   "revenue_usd": 339250000000,
+   "revenue_usd": 349585000000,
    "revenue_date": "2024-01-01",
    "revenue_old": true,
    "employees": 74900,
@@ -4854,7 +4906,7 @@
     "Перевозки и логистика"
    ],
    "industries": [],
-   "founded": 1926,
+   "founded": 1930,
    "exchange": "NASDAQ",
    "ticker": "AAL",
    "founders": [],
@@ -4877,7 +4929,7 @@
    "sector_group": "Транспорт",
    "notes": [
     "сектор определён по типу объекта в Wikidata: airline, public company",
-    "в Wikidata несколько годов основания (1926, 1936) — взят ранний"
+    "в Wikidata несколько годов (1926, 1936) — взят год из карточки Википедии: 1930"
    ],
    "sec": {
     "cik": "0000006201",
@@ -5456,7 +5508,7 @@
    "sector_group": "Технологии",
    "notes": [
     "сектор по таблице индекса (Communications Equipment) вместо Wikidata (Телеком)",
-    "в Wikidata несколько годов основания (1984, 2021) — взят ранний"
+    "в Wikidata несколько годов (1984, 2021) — взят год из карточки Википедии: 1984"
    ],
    "sec": {
     "cik": "0000858877",
@@ -5543,6 +5595,63 @@
    "sector_group": "Связь и медиа",
    "notes": [
     "сектор определён по типу объекта в Wikidata: public company, radio network, television network"
+   ]
+  },
+  {
+   "id": "Q27074",
+   "name": "Aston Martin Lagonda",
+   "name_ru": "Aston Martin",
+   "aliases": [
+    "ARGGY",
+    "Aston Martin",
+    "Aston Martin Holdings",
+    "Aston Martin Lagonda Global Holdings",
+    "Aston Martin Lagonda Holdings",
+    "Aston Martin Lagonda Holdings plc",
+    "Aston Martin Lagonda Limited"
+   ],
+   "country": "Великобритания",
+   "region": "Европа",
+   "sector": "Автомобили и автодетали",
+   "sectors": [
+    "Автомобили и автодетали"
+   ],
+   "industries": [
+    "automotive industry"
+   ],
+   "founded": 1913,
+   "exchange": "Лондон",
+   "ticker": null,
+   "founders": [
+    "Лайонел Мартин",
+    "Роберт Бэмфорд"
+   ],
+   "ceo": [
+    "Amedeo Felisa"
+   ],
+   "hq": [
+    "Гэйдон"
+   ],
+   "popularity": 68,
+   "level": "средний",
+   "idx": [],
+   "card": {
+    "hq_ru": "Гэйдон",
+    "hq_en": "Gaydon",
+    "ceo_ru": "Amedeo Felisa",
+    "ceo_en": "Amedeo Felisa"
+   },
+   "source": "https://www.wikidata.org/wiki/Q27074",
+   "revenue_usd": 1803624541,
+   "revenue_date": "2022-01-01",
+   "revenue_old": true,
+   "employees": 3000,
+   "employees_date": "2022-01-01",
+   "employees_old": true,
+   "sector_group": "Транспорт",
+   "notes": [
+    "год основания взят из карточки Википедии",
+    "в Wikidata есть только внебиржевой рынок США (OTC) — биржа взята по стране компании, проверить"
    ]
   },
   {
@@ -5910,7 +6019,7 @@
     "extraction of petroleum",
     "extraction of crude petroleum and natural gas"
    ],
-   "founded": 1932,
+   "founded": 1933,
    "exchange": "Эр-Рияд",
    "ticker": "2222",
    "founders": [],
@@ -5941,7 +6050,7 @@
    "employees_old": true,
    "sector_group": "Энергетика и сырьё",
    "notes": [
-    "в Wikidata несколько годов основания (1932, 1933, 1988) — взят ранний"
+    "в Wikidata несколько годов (1932, 1933, 1988) — взят год из карточки Википедии: 1933"
    ]
   },
   {
@@ -6447,7 +6556,7 @@
     "photo industry",
     "Precision engineering and optical industry"
    ],
-   "founded": 1880,
+   "founded": 1892,
    "exchange": "NYSE",
    "ticker": "KODK",
    "founders": [
@@ -6479,7 +6588,7 @@
    "employees_old": true,
    "sector_group": "Энергетика и сырьё",
    "notes": [
-    "в Wikidata несколько годов основания (1880, 1882) — взят ранний"
+    "в Wikidata несколько годов (1880, 1882) — взят год из карточки Википедии: 1892"
    ],
    "sec": {
     "cik": "0000031235",
@@ -6727,7 +6836,7 @@
    "sector_group": "Финансы",
    "notes": [
     "сектор по таблице индекса (Transaction & Payment Processing Services) вместо Wikidata (Банки)",
-    "в Wikidata несколько годов основания (1966, 1979) — взят ранний"
+    "в Wikidata несколько годов (1966, 1979) — взят год из карточки Википедии: 1966"
    ],
    "sec": {
     "cik": "0001141391",
@@ -7766,7 +7875,7 @@
     "financial services",
     "financial sector"
    ],
-   "founded": 1968,
+   "founded": 2000,
    "exchange": "NYSE",
    "ticker": "JPM",
    "founders": [],
@@ -7798,7 +7907,7 @@
    "employees_old": true,
    "sector_group": "Финансы",
    "notes": [
-    "в Wikidata несколько годов основания (1968, 2000) — взят ранний"
+    "в Wikidata несколько годов (1968, 2000) — взят год из карточки Википедии: 2000"
    ],
    "sec": {
     "cik": "0000019617",
@@ -8582,7 +8691,7 @@
     "financial service activities, except insurance and pension funding",
     "financial sector"
    ],
-   "founded": 1854,
+   "founded": 1998,
    "exchange": "Цюрих",
    "ticker": "UBSG",
    "founders": [],
@@ -8607,7 +8716,7 @@
    "revenue_old": true,
    "sector_group": "Финансы",
    "notes": [
-    "в Wikidata несколько годов основания (1854, 1862) — взят ранний"
+    "в Wikidata несколько годов (1854, 1862) — взят год из карточки Википедии: 1998"
    ]
   },
   {
@@ -9636,7 +9745,7 @@
    "employees_old": true,
    "sector_group": "Транспорт",
    "notes": [
-    "в Wikidata несколько годов основания (1927, 2010) — взят ранний"
+    "в Wikidata несколько годов (1927, 2010) — взят год из карточки Википедии: 1927"
    ]
   },
   {
@@ -9966,7 +10075,7 @@
    "employees_date": "2025-12-31",
    "sector_group": "Энергетика и сырьё",
    "notes": [
-    "в Wikidata несколько годов основания (1872, 1920) — взят ранний"
+    "в Wikidata несколько годов (1872, 1920) — взят год из карточки Википедии: 1872"
    ]
   },
   {
@@ -10796,7 +10905,7 @@
    "source": "https://www.wikidata.org/wiki/Q412826",
    "sector_group": "Потребительские товары",
    "notes": [
-    "в Wikidata несколько годов основания (1917, 1925) — взят ранний"
+    "в Wikidata несколько годов (1917, 1925) — взят год из карточки Википедии: 1917"
    ]
   },
   {
@@ -11788,7 +11897,7 @@
     "International Standard Industrial Classification",
     "financial service activities, except insurance and pension funding"
    ],
-   "founded": 1812,
+   "founded": 1998,
    "exchange": "NYSE",
    "ticker": "C",
    "founders": [
@@ -11822,7 +11931,7 @@
    "employees_old": true,
    "sector_group": "Финансы",
    "notes": [
-    "в Wikidata несколько годов основания (1812, 1998) — взят ранний"
+    "в Wikidata несколько годов (1812, 1998) — взят год из карточки Википедии: 1998"
    ],
    "sec": {
     "cik": "0000831001",
@@ -11905,7 +12014,7 @@
     "financial services",
     "financial sector"
    ],
-   "founded": 1924,
+   "founded": 1935,
    "exchange": "NYSE",
    "ticker": "MS",
    "founders": [
@@ -11940,7 +12049,7 @@
    "sector_group": "Финансы",
    "notes": [
     "сектор по таблице индекса (Investment Banking & Brokerage) вместо Wikidata (Банки)",
-    "в Wikidata несколько годов основания (1924, 1931, 1935, 2008) — взят ранний"
+    "в Wikidata несколько годов (1924, 1931, 1935, 2008) — взят год из карточки Википедии: 1935"
    ],
    "sec": {
     "cik": "0000895421",
@@ -12047,7 +12156,7 @@
    "employees_old": true,
    "sector_group": "Связь и медиа",
    "notes": [
-    "в Wikidata несколько годов основания (1983, 2000) — взят ранний"
+    "в Wikidata несколько годов (1983, 2000) — взят год из карточки Википедии: 1983"
    ],
    "sec": {
     "cik": "0000732712",
@@ -12494,7 +12603,7 @@
    "employees_old": true,
    "sector_group": "Финансы",
    "notes": [
-    "в Wikidata несколько годов основания (1890, 1999) — взят ранний"
+    "в Wikidata несколько годов (1890, 1999) — взят год из карточки Википедии: 1890"
    ]
   },
   {
@@ -12609,7 +12718,7 @@
    "revenue_date": "2025-12-31",
    "sector_group": "Потребительские товары",
    "notes": [
-    "в Wikidata несколько годов основания (1806, 1953) — взят ранний"
+    "в Wikidata несколько годов (1806, 1953) — взят год из карточки Википедии: 1806"
    ],
    "sec": {
     "cik": "0000021665",
@@ -13109,7 +13218,7 @@
    "employees_old": true,
    "sector_group": "Промышленность",
    "notes": [
-    "в Wikidata несколько годов основания (1929, 1971) — взят ранний"
+    "в Wikidata несколько годов (1929, 1971) — взят год из карточки Википедии: 1929"
    ]
   },
   {
@@ -13417,7 +13526,7 @@
    "sector_group": "Финансы",
    "notes": [
     "сектор по таблице индекса (Transaction & Payment Processing Services) вместо Wikidata (Банки)",
-    "в Wikidata несколько годов основания (1851, 1856) — взят ранний"
+    "в Wikidata несколько годов (1851, 1856) — взят год из карточки Википедии: 1851"
    ],
    "sec": {
     "cik": "0001365135",
@@ -13593,7 +13702,7 @@
    "employees_old": true,
    "sector_group": "Здоровье",
    "notes": [
-    "в Wikidata несколько годов основания (1934, 2006) — взят ранний"
+    "в Wikidata несколько годов (1934, 2006) — взят год из карточки Википедии: 1934"
    ]
   },
   {
@@ -14085,7 +14194,7 @@
    "employees_old": true,
    "sector_group": "Здоровье",
    "notes": [
-    "в Wikidata несколько годов основания (2010, 2016) — взят ранний"
+    "в Wikidata несколько годов (2010, 2016) — взят год из карточки Википедии: 2010"
    ],
    "sec": {
     "cik": "0001682852",
@@ -14207,7 +14316,7 @@
    "employees_old": true,
    "sector_group": "Промышленность",
    "notes": [
-    "в Wikidata несколько годов основания (1837, 1868) — взят ранний"
+    "в Wikidata несколько годов (1837, 1868) — взят год из карточки Википедии: 1837"
    ],
    "sec": {
     "cik": "0000315189",
@@ -14909,7 +15018,7 @@
     "manufacture of machinery and equipment",
     "motorcycle industry"
    ],
-   "founded": 1878,
+   "founded": 1896,
    "exchange": "Токио",
    "ticker": "7012",
    "founders": [
@@ -14937,7 +15046,7 @@
    "employees_old": true,
    "sector_group": "Промышленность",
    "notes": [
-    "в Wikidata несколько годов основания (1878, 1939, 1969, 2000) — взят ранний"
+    "в Wikidata несколько годов (1878, 1939, 1969, 2000) — взят год из карточки Википедии: 1896"
    ]
   },
   {
@@ -15846,7 +15955,7 @@
    "employees_old": true,
    "sector_group": "Финансы",
    "notes": [
-    "в Wikidata несколько годов основания (1870, 1958) — взят ранний"
+    "в Wikidata несколько годов (1870, 1958) — взят год из карточки Википедии: 1870"
    ]
   },
   {
@@ -15905,7 +16014,7 @@
    "sector_group": "Промышленность",
    "notes": [
     "сектор по таблице индекса (Industrial Conglomerates) вместо Wikidata (Химия и удобрения)",
-    "в Wikidata несколько годов основания (1802, 2015) — взят ранний"
+    "в Wikidata несколько годов (1802, 2015) — взят год из карточки Википедии: 1802"
    ],
    "sec": {
     "cik": "0001666700",
@@ -16238,7 +16347,7 @@
     "financial services",
     "financial sector"
    ],
-   "founded": 1806,
+   "founded": 1955,
    "exchange": "Мумбаи (NSE)",
    "ticker": "SBIN",
    "founders": [],
@@ -16259,7 +16368,7 @@
    "employees_old": true,
    "sector_group": "Финансы",
    "notes": [
-    "в Wikidata несколько годов основания (1806, 1955) — взят ранний"
+    "в Wikidata несколько годов (1806, 1955) — взят год из карточки Википедии: 1955"
    ]
   },
   {
@@ -16526,6 +16635,49 @@
    "sector_group": "Энергетика и сырьё"
   },
   {
+   "id": "Q568642",
+   "name": "Bloomsbury Publishing",
+   "name_ru": null,
+   "aliases": [
+    "BMY",
+    "Bloomsbury",
+    "Bloomsbury Press",
+    "Bloomsbury Publishing plc",
+    "Bloomsbury UK"
+   ],
+   "country": "Великобритания",
+   "region": "Европа",
+   "sector": "Медиа и стриминг",
+   "sectors": [
+    "Медиа и стриминг"
+   ],
+   "industries": [
+    "publishing"
+   ],
+   "founded": 1986,
+   "exchange": "Лондон",
+   "ticker": "BMY",
+   "founders": [
+    "Nigel Newton"
+   ],
+   "ceo": [],
+   "hq": [
+    "Лондон"
+   ],
+   "popularity": 42,
+   "level": "средний",
+   "idx": [],
+   "card": {
+    "hq_ru": "Лондон",
+    "hq_en": "London"
+   },
+   "source": "https://www.wikidata.org/wiki/Q568642",
+   "sector_group": "Связь и медиа",
+   "notes": [
+    "год основания взят из карточки Википедии"
+   ]
+  },
+  {
    "id": "Q628051",
    "name": "Autodesk",
    "name_ru": null,
@@ -16730,7 +16882,8 @@
    "region": "Европа",
    "sector": "Авиация, космос и оборона",
    "sectors": [
-    "Авиация, космос и оборона"
+    "Авиация, космос и оборона",
+    "Автомобили и автодетали"
    ],
    "industries": [
     "mechanical engineering",
@@ -16770,9 +16923,10 @@
    "employees": 28054,
    "employees_date": "2023-12-31",
    "employees_old": true,
+   "edited": true,
    "sector_group": "Промышленность",
    "notes": [
-    "возможен второй сектор: Автомобили и автодетали"
+    "комментарий автора: два сектора — решение автора 01.12"
    ]
   },
   {
@@ -17500,7 +17654,7 @@
    "employees_date": "2025-01-01",
    "sector_group": "Торговля",
    "notes": [
-    "в Wikidata несколько годов основания (1902, 1962) — взят ранний"
+    "в Wikidata несколько годов (1902, 1962) — взят год из карточки Википедии: 1902"
    ],
    "sec": {
     "cik": "0000027419",
@@ -17679,7 +17833,7 @@
    "employees_old": true,
    "sector_group": "Здоровье",
    "notes": [
-    "в Wikidata несколько годов основания (1668, 1850) — взят ранний"
+    "в Wikidata несколько годов (1668, 1850) — взят год из карточки Википедии: 1668"
    ]
   },
   {
@@ -18370,7 +18524,7 @@
    "employees_old": true,
    "sector_group": "Потребительские товары",
    "notes": [
-    "год основания взят из таблицы индекса"
+    "год основания взят из карточки Википедии"
    ],
    "sec": {
     "cik": "0000040704",
@@ -19127,7 +19281,7 @@
    "industries": [
     "pharmaceutical industry"
    ],
-   "founded": 1875,
+   "founded": 1876,
    "exchange": "NYSE",
    "ticker": "LLY",
    "founders": [
@@ -19162,7 +19316,7 @@
    "employees_old": true,
    "sector_group": "Здоровье",
    "notes": [
-    "в Wikidata несколько годов основания (1875, 1901) — взят ранний"
+    "в Wikidata несколько годов (1875, 1901) — взят год из карточки Википедии: 1876"
    ],
    "sec": {
     "cik": "0000059478",
@@ -20558,7 +20712,7 @@
     "logistics",
     "postal and telecommunications services"
    ],
-   "founded": 1989,
+   "founded": 1995,
    "exchange": "Франкфурт",
    "ticker": "DHL",
    "founders": [],
@@ -20591,7 +20745,7 @@
    "employees_old": true,
    "sector_group": "Транспорт",
    "notes": [
-    "в Wikidata несколько годов основания (1989, 1995) — взят ранний"
+    "в Wikidata несколько годов (1989, 1995) — взят год из карточки Википедии: 1995"
    ]
   },
   {
@@ -23648,7 +23802,7 @@
    "industries": [
     "brewery"
    ],
-   "founded": 1895,
+   "founded": 1999,
    "exchange": "Лондон",
    "ticker": "SAB",
    "founders": [],
@@ -23676,7 +23830,7 @@
    "employees_old": true,
    "sector_group": "Потребительские товары",
    "notes": [
-    "в Wikidata несколько годов основания (1895, 2002) — взят ранний"
+    "в Wikidata несколько годов (1895, 2002) — взят год из карточки Википедии: 1999"
    ]
   },
   {
@@ -24849,7 +25003,7 @@
    "employees_old": true,
    "sector_group": "Финансы",
    "notes": [
-    "в Wikidata несколько годов основания (1911, 1991) — взят ранний"
+    "в Wikidata несколько годов (1911, 1991) — взят год из карточки Википедии: 1911"
    ]
   },
   {
@@ -25713,7 +25867,7 @@
    "industries": [
     "pharmaceutical industry"
    ],
-   "founded": 1901,
+   "founded": 1935,
    "exchange": "Тель-Авив",
    "ticker": "TEVA",
    "founders": [
@@ -25745,7 +25899,7 @@
    "employees_old": true,
    "sector_group": "Здоровье",
    "notes": [
-    "в Wikidata несколько годов основания (1901, 1944) — взят ранний"
+    "в Wikidata несколько годов (1901, 1944) — взят год из карточки Википедии: 1935"
    ]
   },
   {
@@ -26010,7 +26164,7 @@
    "employees_old": true,
    "sector_group": "Потребительские товары",
    "notes": [
-    "в Wikidata несколько годов основания (1918, 1930, 2007, 2016) — взят ранний"
+    "в Wikidata несколько годов (1918, 1930, 2007, 2016) — взят год из карточки Википедии: 1918"
    ]
   },
   {
@@ -26188,7 +26342,7 @@
     "manufacture of perfumes and toilet preparations",
     "manufacture of glues"
    ],
-   "founded": 1880,
+   "founded": 1882,
    "exchange": "Франкфурт",
    "ticker": "BEI",
    "founders": [
@@ -26218,7 +26372,7 @@
    "employees_old": true,
    "sector_group": "Потребительские товары",
    "notes": [
-    "в Wikidata несколько годов основания (1880, 1882, 1922) — взят ранний"
+    "в Wikidata несколько годов (1880, 1882, 1922) — взят год из карточки Википедии: 1882"
    ]
   },
   {
@@ -27674,7 +27828,7 @@
    "employees_old": true,
    "sector_group": "Энергетика и сырьё",
    "notes": [
-    "в Wikidata несколько годов основания (1888, 1907) — взят ранний"
+    "в Wikidata несколько годов (1888, 1907) — взят год из карточки Википедии: 1888"
    ],
    "sec": {
     "cik": "0001675149",
@@ -27899,7 +28053,7 @@
    "employees_old": true,
    "sector_group": "Энергетика и сырьё",
    "notes": [
-    "в Wikidata несколько годов основания (1956, 1995) — взят ранний"
+    "в Wikidata несколько годов (1956, 1995) — взят год из карточки Википедии: 1956"
    ]
   },
   {
@@ -28926,7 +29080,7 @@
    "industries": [
     "bookselling"
    ],
-   "founded": 1873,
+   "founded": 1886,
    "exchange": "NYSE",
    "ticker": "BKS",
    "founders": [
@@ -28951,7 +29105,7 @@
    "employees_old": true,
    "sector_group": "Торговля",
    "notes": [
-    "в Wikidata несколько годов основания (1873, 1917) — взят ранний"
+    "в Wikidata несколько годов (1873, 1917) — взят год из карточки Википедии: 1886"
    ]
   },
   {
@@ -29639,7 +29793,7 @@
    "sector_group": "Энергетика и сырьё",
    "notes": [
     "страна компании (Джерси) не совпадает со страной штаб-квартиры (Россия) — взята страна штаб-квартиры",
-    "в Wikidata несколько годов основания (2000, 2007) — взят ранний"
+    "в Wikidata несколько годов (2000, 2007) — взят год из карточки Википедии: 2000"
    ]
   },
   {
@@ -30681,7 +30835,7 @@
    "industries": [
     "telecommunications industry"
    ],
-   "founded": 1985,
+   "founded": 1994,
    "exchange": "NASDAQ",
    "ticker": null,
    "founders": [],
@@ -30699,7 +30853,7 @@
    "source": "https://www.wikidata.org/wiki/Q1056839",
    "sector_group": "Связь и медиа",
    "notes": [
-    "в Wikidata несколько годов основания (1985, 1990) — взят ранний"
+    "в Wikidata несколько годов (1985, 1990) — взят год из карточки Википедии: 1994"
    ]
   },
   {
@@ -31478,7 +31632,7 @@
    "source": "https://www.wikidata.org/wiki/Q518016",
    "sector_group": "Технологии",
    "notes": [
-    "в Wikidata несколько годов основания (1986, 1987) — взят ранний"
+    "в Wikidata несколько годов (1986, 1987) — взят год из карточки Википедии: 1986"
    ],
    "sec": {
     "cik": "0000746838",
@@ -32560,7 +32714,7 @@
     "financial services",
     "financial sector"
    ],
-   "founded": 1999,
+   "founded": 2000,
    "exchange": "Токио",
    "ticker": "8411",
    "founders": [],
@@ -32579,7 +32733,7 @@
    "source": "https://www.wikidata.org/wiki/Q166621",
    "sector_group": "Финансы",
    "notes": [
-    "в Wikidata несколько годов основания (1999, 2003) — взят ранний"
+    "в Wikidata несколько годов (1999, 2003) — взят год из карточки Википедии: 2000"
    ]
   },
   {
@@ -32715,7 +32869,7 @@
    "source": "https://www.wikidata.org/wiki/Q2389456",
    "sector_group": "Транспорт",
    "notes": [
-    "в Wikidata несколько годов основания (1963, 1997) — взят ранний"
+    "в Wikidata несколько годов (1963, 1997) — взят год из карточки Википедии: 1963"
    ]
   },
   {
@@ -33892,7 +34046,7 @@
    "employees_old": true,
    "sector_group": "Технологии",
    "notes": [
-    "в Wikidata несколько годов основания (2002, 2003, 2010) — взят ранний"
+    "в Wikidata несколько годов (2002, 2003, 2010) — взят год из карточки Википедии: 2002"
    ]
   },
   {
@@ -34632,7 +34786,7 @@
    "revenue_date": "2025-12-31",
    "sector_group": "Потребительские товары",
    "notes": [
-    "в Wikidata несколько годов основания (1872, 1928) — взят ранний"
+    "в Wikidata несколько годов (1872, 1928) — взят год из карточки Википедии: 1872"
    ],
    "sec": {
     "cik": "0000055785",
@@ -35305,7 +35459,7 @@
    "sector_group": "Финансы",
    "notes": [
     "сектор по таблице индекса (Financial Services) вместо Wikidata (Банки)",
-    "в Wikidata несколько годов основания (1832, 1997) — взят ранний"
+    "в Wikidata несколько годов (1832, 1997) — взят год из карточки Википедии: 1832"
    ]
   },
   {
@@ -35401,7 +35555,7 @@
    "sector_group": "Технологии",
    "notes": [
     "страна компании (США) не совпадает со страной штаб-квартиры (Германия) — взята страна штаб-квартиры",
-    "в Wikidata несколько годов основания (1884, 1974) — взят ранний"
+    "в Wikidata несколько годов (1884, 1974) — взят год из карточки Википедии: 1884"
    ],
    "sec": {
     "cik": "0000070866",
@@ -36402,7 +36556,7 @@
    "industries": [
     "energy industry"
    ],
-   "founded": 1972,
+   "founded": 2006,
    "exchange": "Копенгаген",
    "ticker": "DENERG",
    "founders": [],
@@ -36430,7 +36584,7 @@
    "employees_old": true,
    "sector_group": "Энергетика и сырьё",
    "notes": [
-    "в Wikidata несколько годов основания (1972, 2006) — взят ранний"
+    "в Wikidata несколько годов (1972, 2006) — взят год из карточки Википедии: 2006"
    ]
   },
   {
@@ -38072,7 +38226,7 @@
    "sector_group": "Здоровье",
    "notes": [
     "сектор по таблице индекса (Health Care Services) вместо Wikidata (Розничные сети)",
-    "в Wikidata несколько годов основания (1963, 1996) — взят ранний"
+    "в Wikidata несколько годов (1963, 1996) — взят год из карточки Википедии: 1963"
    ],
    "sec": {
     "cik": "0000064803",
@@ -38234,7 +38388,7 @@
    "employees_old": true,
    "sector_group": "Здоровье",
    "notes": [
-    "в Wikidata несколько годов основания (1912, 1981) — взят ранний"
+    "в Wikidata несколько годов (1912, 1981) — взят год из карточки Википедии: 1912"
    ]
   },
   {
@@ -38376,7 +38530,7 @@
    "market_cap_stale": true,
    "sector_group": "Финансы",
    "notes": [
-    "в Wikidata несколько годов основания (1835, 1970) — взят ранний"
+    "в Wikidata несколько годов (1835, 1970) — взят год из карточки Википедии: 1835"
    ]
   },
   {
@@ -40175,7 +40329,7 @@
    "industries": [
     "automotive industry"
    ],
-   "founded": 1978,
+   "founded": 1911,
    "exchange": "Мумбаи (NSE)",
    "ticker": "TVSMOTOR",
    "founders": [
@@ -40198,7 +40352,7 @@
    "employees_old": true,
    "sector_group": "Транспорт",
    "notes": [
-    "в Wikidata несколько годов основания (1978, 1979) — взят ранний"
+    "в Wikidata несколько годов (1978, 1979) — взят год из карточки Википедии: 1911"
    ]
   },
   {
@@ -40836,7 +40990,7 @@
    "sector_group": "Финансы",
    "notes": [
     "сектор по таблице индекса (Financial Exchanges & Data) вместо Wikidata (Банки)",
-    "год основания взят из таблицы индекса"
+    "год основания взят из карточки Википедии"
    ],
    "sec": {
     "cik": "0000064040",
@@ -42826,7 +42980,7 @@
    "employees_old": true,
    "sector_group": "Финансы",
    "notes": [
-    "в Wikidata несколько годов основания (1845, 1982) — взят ранний"
+    "в Wikidata несколько годов (1845, 1982) — взят год из карточки Википедии: 1845"
    ],
    "sec": {
     "cik": "0000713676",
@@ -43605,7 +43759,7 @@
    "employees_old": true,
    "sector_group": "Промышленность",
    "notes": [
-    "в Wikidata несколько годов основания (1748, 1836) — взят ранний"
+    "в Wikidata несколько годов (1748, 1836) — взят год из карточки Википедии: 1748"
    ]
   },
   {
@@ -44230,7 +44384,7 @@
    "employees_old": true,
    "sector_group": "Связь и медиа",
    "notes": [
-    "в Wikidata несколько годов основания (1924, 2006) — взят ранний"
+    "в Wikidata несколько годов (1924, 2006) — взят год из карточки Википедии: 1924"
    ]
   },
   {
@@ -44385,7 +44539,7 @@
     "financial services",
     "financial sector"
    ],
-   "founded": 1893,
+   "founded": 1981,
    "exchange": "Сидней",
    "ticker": "NAB",
    "founders": [],
@@ -44412,7 +44566,7 @@
    "employees_old": true,
    "sector_group": "Финансы",
    "notes": [
-    "в Wikidata несколько годов основания (1893, 1982) — взят ранний"
+    "в Wikidata несколько годов (1893, 1982) — взят год из карточки Википедии: 1981"
    ]
   },
   {
@@ -45453,7 +45607,7 @@
    "industries": [
     "construction"
    ],
-   "founded": 1923,
+   "founded": 1835,
    "exchange": "Вена",
    "ticker": "STR",
    "founders": [],
@@ -45481,7 +45635,7 @@
    "employees_old": true,
    "sector_group": "Промышленность",
    "notes": [
-    "в Wikidata несколько годов основания (1923, 1987) — взят ранний"
+    "в Wikidata несколько годов (1923, 1987) — взят год из карточки Википедии: 1835"
    ]
   },
   {
@@ -45526,7 +45680,7 @@
    "source": "https://www.wikidata.org/wiki/Q731912",
    "sector_group": "Промышленность",
    "notes": [
-    "в Wikidata несколько годов основания (1915, 1978) — взят ранний"
+    "в Wikidata несколько годов (1915, 1978) — взят год из карточки Википедии: 1915"
    ],
    "sec": {
     "cik": "0001783180",
@@ -45735,7 +45889,7 @@
    "employees_old": true,
    "sector_group": "Торговля",
    "notes": [
-    "в Wikidata несколько годов основания (1887, 2016) — взят ранний"
+    "в Wikidata несколько годов (1887, 2016) — взят год из карточки Википедии: 1887"
    ]
   },
   {
@@ -45827,7 +45981,7 @@
    "market_cap_stale": true,
    "sector_group": "Финансы",
    "notes": [
-    "в Wikidata несколько годов основания (1902, 1951) — взят ранний"
+    "в Wikidata несколько годов (1902, 1951) — взят год из карточки Википедии: 1902"
    ]
   },
   {
@@ -46608,7 +46762,7 @@
    "source": "https://www.wikidata.org/wiki/Q1337797",
    "sector_group": "Торговля",
    "notes": [
-    "в Wikidata несколько годов основания (1986, 1987) — взят ранний"
+    "в Wikidata несколько годов (1986, 1987) — взят год из карточки Википедии: 1986"
    ]
   },
   {
@@ -46663,7 +46817,7 @@
    "employees_old": true,
    "sector_group": "Промышленность",
    "notes": [
-    "в Wikidata несколько годов основания (1873, 1875) — взят ранний"
+    "в Wikidata несколько годов (1873, 1875) — взят год из карточки Википедии: 1873"
    ]
   },
   {
@@ -47983,6 +48137,51 @@
    "sector_group": "Энергетика и сырьё",
    "notes": [
     "в Wikidata есть только внебиржевой рынок США (OTC) — биржа взята по стране компании, проверить"
+   ]
+  },
+  {
+   "id": "Q474690",
+   "name": "Naturgy",
+   "name_ru": "Naturgy",
+   "aliases": [
+    "GASNF",
+    "Gas Natural"
+   ],
+   "country": "Испания",
+   "region": "Европа",
+   "sector": "Электроэнергетика",
+   "sectors": [
+    "Электроэнергетика"
+   ],
+   "industries": [
+    "public utility"
+   ],
+   "founded": 1991,
+   "exchange": "Мадрид",
+   "ticker": null,
+   "founders": [],
+   "ceo": [
+    "Франсиско Рейнес"
+   ],
+   "hq": [
+    "Мадрид"
+   ],
+   "popularity": 22,
+   "level": "сложный",
+   "idx": [],
+   "card": {
+    "hq_ru": "Мадрид",
+    "hq_en": "Madrid",
+    "ceo_ru": "Франсиско Рейнес",
+    "ceo_en": "Francisco Reynés"
+   },
+   "source": "https://www.wikidata.org/wiki/Q474690",
+   "employees": 6690,
+   "employees_date": null,
+   "employees_old": true,
+   "sector_group": "Энергетика и сырьё",
+   "notes": [
+    "год основания взят из карточки Википедии"
    ]
   },
   {
@@ -50094,7 +50293,7 @@
    "industries": [
     "retail"
    ],
-   "founded": 1758,
+   "founded": 1926,
    "exchange": "Токио",
    "ticker": "8267",
    "founders": [
@@ -50117,7 +50316,7 @@
    "employees_old": true,
    "sector_group": "Торговля",
    "notes": [
-    "в Wikidata несколько годов основания (1758, 1969) — взят ранний"
+    "в Wikidata несколько годов (1758, 1969) — взят год из карточки Википедии: 1926"
    ]
   },
   {
@@ -50872,7 +51071,7 @@
    "industries": [
     "retail"
    ],
-   "founded": 1974,
+   "founded": 1879,
    "exchange": "NYSE",
    "ticker": "FL",
    "founders": [],
@@ -50890,7 +51089,7 @@
    "source": "https://www.wikidata.org/wiki/Q63335",
    "sector_group": "Торговля",
    "notes": [
-    "в Wikidata несколько годов основания (1974, 1989) — взят ранний"
+    "в Wikidata несколько годов (1974, 1989) — взят год из карточки Википедии: 1879"
    ]
   },
   {
@@ -52382,7 +52581,7 @@
    "employees_old": true,
    "sector_group": "Энергетика и сырьё",
    "notes": [
-    "в Wikidata несколько годов основания (1949, 1991, 2005) — взят ранний"
+    "в Wikidata несколько годов (1949, 1991, 2005) — взят год из карточки Википедии: 1949"
    ]
   },
   {
@@ -52718,7 +52917,7 @@
    "sector_group": "Промышленность",
    "notes": [
     "сектор взят из таблицы индекса: Electrical Components & Equipment",
-    "в Wikidata несколько годов основания (1903, 2001) — взят ранний"
+    "в Wikidata несколько годов (1903, 2001) — взят год из карточки Википедии: 1903"
    ],
    "sec": {
     "cik": "0001024478",
@@ -53565,6 +53764,41 @@
    "sector_group": "Связь и медиа"
   },
   {
+   "id": "Q21161576",
+   "name": "FaZe Clan",
+   "name_ru": null,
+   "aliases": [
+    "FAZE",
+    "FaZe",
+    "FaZe Sniping",
+    "Фейз",
+    "Фейз Клан"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Видеоигры",
+   "sectors": [
+    "Видеоигры"
+   ],
+   "industries": [],
+   "founded": 2010,
+   "exchange": "NASDAQ",
+   "ticker": "FAZE",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 20,
+   "level": "сложный",
+   "idx": [],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q21161576",
+   "sector_group": "Связь и медиа",
+   "notes": [
+    "сектор определён по типу объекта в Wikidata: public company, clan, esports team",
+    "год основания взят из карточки Википедии"
+   ]
+  },
+  {
    "id": "Q2266483",
    "name": "AVG Technologies",
    "name_ru": "AVG Technologies",
@@ -53740,6 +53974,51 @@
     "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000875320"
    },
    "revenue_source": "SEC"
+  },
+  {
+   "id": "Q28228137",
+   "name": "Traton",
+   "name_ru": "Traton",
+   "aliases": [
+    "8TRA",
+    "Traton Group",
+    "Volkswagen Truck & Bus"
+   ],
+   "country": "Германия",
+   "region": "Европа",
+   "sector": "Автомобили и автодетали",
+   "sectors": [
+    "Автомобили и автодетали"
+   ],
+   "industries": [
+    "automotive industry"
+   ],
+   "founded": 2013,
+   "exchange": "Франкфурт",
+   "ticker": "8TRA",
+   "founders": [],
+   "ceo": [
+    "Christian Levin"
+   ],
+   "hq": [
+    "Мюнхен"
+   ],
+   "popularity": 20,
+   "level": "сложный",
+   "idx": [],
+   "card": {
+    "hq_ru": "Мюнхен",
+    "hq_en": "Munich",
+    "ceo_ru": "Christian Levin",
+    "ceo_en": "Christian Levin"
+   },
+   "source": "https://www.wikidata.org/wiki/Q28228137",
+   "employees": 105000,
+   "employees_date": "2024-12-31",
+   "sector_group": "Транспорт",
+   "notes": [
+    "год основания взят из карточки Википедии"
+   ]
   },
   {
    "id": "Q30291091",
@@ -54121,7 +54400,7 @@
    "revenue_date": "2025-12-31",
    "sector_group": "Энергетика и сырьё",
    "notes": [
-    "в Wikidata несколько годов основания (1883, 1968) — взят ранний"
+    "в Wikidata несколько годов (1883, 1968) — взят год из карточки Википедии: 1883"
    ],
    "sec": {
     "cik": "0000079879",
@@ -54515,7 +54794,7 @@
    "source": "https://www.wikidata.org/wiki/Q650745",
    "sector_group": "Торговля",
    "notes": [
-    "в Wikidata несколько годов основания (1918, 1954) — взят ранний"
+    "в Wikidata несколько годов (1918, 1954) — взят год из карточки Википедии: 1918"
    ]
   },
   {
@@ -55580,7 +55859,7 @@
    "source": "https://www.wikidata.org/wiki/Q1342350",
    "sector_group": "Потребительские товары",
    "notes": [
-    "в Wikidata несколько годов основания (1920, 1978) — взят ранний",
+    "в Wikidata несколько годов (1920, 1978) — взят год из карточки Википедии: 1920",
     "в Wikidata есть только внебиржевой рынок США (OTC) — биржа взята по стране компании, проверить"
    ]
   },
@@ -56676,7 +56955,7 @@
     "telecommunications industry",
     "infrastructure industry"
    ],
-   "founded": 1884,
+   "founded": 1856,
    "exchange": "Джакарта",
    "ticker": "TLKM",
    "founders": [],
@@ -56698,7 +56977,7 @@
    "source": "https://www.wikidata.org/wiki/Q2305438",
    "sector_group": "Связь и медиа",
    "notes": [
-    "в Wikidata несколько годов основания (1884, 1991) — взят ранний"
+    "в Wikidata несколько годов (1884, 1991) — взят год из карточки Википедии: 1856"
    ]
   },
   {
@@ -57654,7 +57933,7 @@
    "employees_old": true,
    "sector_group": "Энергетика и сырьё",
    "notes": [
-    "в Wikidata несколько годов основания (1898, 1961) — взят ранний"
+    "в Wikidata несколько годов (1898, 1961) — взят год из карточки Википедии: 1898"
    ]
   },
   {
@@ -59507,7 +59786,7 @@
    "industries": [
     "transport"
    ],
-   "founded": 1894,
+   "founded": 1980,
    "exchange": "NYSE",
    "ticker": "NSC",
    "founders": [],
@@ -59525,7 +59804,7 @@
    "source": "https://www.wikidata.org/wiki/Q1321054",
    "sector_group": "Транспорт",
    "notes": [
-    "в Wikidata несколько годов основания (1894, 1990) — взят ранний"
+    "в Wikidata несколько годов (1894, 1990) — взят год из карточки Википедии: 1980"
    ],
    "sec": {
     "cik": "0000702165",
@@ -59970,7 +60249,7 @@
    "employees_old": true,
    "sector_group": "Энергетика и сырьё",
    "notes": [
-    "в Wikidata несколько годов основания (1919, 2006) — взят ранний"
+    "в Wikidata несколько годов (1919, 2006) — взят год из карточки Википедии: 1919"
    ]
   },
   {
@@ -64565,7 +64844,7 @@
    "industries": [
     "petroleum industry"
    ],
-   "founded": 1977,
+   "founded": 1978,
    "exchange": "Бангкок",
    "ticker": "PTT",
    "founders": [],
@@ -64586,7 +64865,7 @@
    "employees_old": true,
    "sector_group": "Энергетика и сырьё",
    "notes": [
-    "в Wikidata несколько годов основания (1977, 2001) — взят ранний"
+    "в Wikidata несколько годов (1977, 2001) — взят год из карточки Википедии: 1978"
    ]
   },
   {
@@ -64945,7 +65224,7 @@
    "employees_old": true,
    "sector_group": "Связь и медиа",
    "notes": [
-    "в Wikidata несколько годов основания (1984, 2018) — взят ранний"
+    "в Wikidata несколько годов (1984, 2018) — взят год из карточки Википедии: 1984"
    ]
   },
   {
@@ -65247,7 +65526,7 @@
    "industries": [
     "media industry"
    ],
-   "founded": 1955,
+   "founded": 2004,
    "exchange": "Лондон",
    "ticker": "ITV",
    "founders": [],
@@ -65269,7 +65548,7 @@
    "source": "https://www.wikidata.org/wiki/Q3140604",
    "sector_group": "Связь и медиа",
    "notes": [
-    "в Wikidata несколько годов основания (1955, 2004) — взят ранний"
+    "в Wikidata несколько годов (1955, 2004) — взят год из карточки Википедии: 2004"
    ]
   },
   {
@@ -65352,7 +65631,7 @@
    "source": "https://www.wikidata.org/wiki/Q3268422",
    "sector_group": "Связь и медиа",
    "notes": [
-    "в Wikidata несколько годов основания (1990, 2023) — взят ранний"
+    "в Wikidata несколько годов (1990, 2023) — взят год из карточки Википедии: 1990"
    ]
   },
   {
@@ -66531,6 +66810,51 @@
    ]
   },
   {
+   "id": "Q67389109",
+   "name": "Prosus",
+   "name_ru": null,
+   "aliases": [
+    "PROSY",
+    "PRX",
+    "Prosus N.V."
+   ],
+   "country": "Нидерланды",
+   "region": "Европа",
+   "sector": "Инвестиции и биржи",
+   "sectors": [
+    "Инвестиции и биржи"
+   ],
+   "industries": [
+    "investment"
+   ],
+   "founded": 1997,
+   "exchange": "Амстердам",
+   "ticker": "PRX",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Амстердам"
+   ],
+   "popularity": 17,
+   "level": "эксперт",
+   "idx": [],
+   "card": {
+    "hq_ru": "Амстердам",
+    "hq_en": "Amsterdam"
+   },
+   "source": "https://www.wikidata.org/wiki/Q67389109",
+   "revenue_usd": 5467000000,
+   "revenue_date": "2024-03-31",
+   "revenue_old": true,
+   "employees": 21048,
+   "employees_date": "2024-03-31",
+   "employees_old": true,
+   "sector_group": "Финансы",
+   "notes": [
+    "год основания взят из карточки Википедии"
+   ]
+  },
+  {
    "id": "Q689750",
    "name": "Voestalpine",
    "name_ru": "Voestalpine",
@@ -67561,7 +67885,7 @@
    "source": "https://www.wikidata.org/wiki/Q1131463",
    "sector_group": "Промышленность",
    "notes": [
-    "в Wikidata несколько годов основания (1986, 1987) — взят ранний"
+    "в Wikidata несколько годов (1986, 1987) — взят год из карточки Википедии: 1986"
    ]
   },
   {
@@ -68095,7 +68419,7 @@
    "employees_old": true,
    "sector_group": "Промышленность",
    "notes": [
-    "в Wikidata несколько годов основания (1917, 1918) — взят ранний"
+    "в Wikidata несколько годов (1917, 1918) — взят год из карточки Википедии: 1917"
    ],
    "sec": {
     "cik": "0000076334",
@@ -68524,7 +68848,7 @@
    "employees_date": "2026-10-13",
    "sector_group": "Финансы",
    "notes": [
-    "в Wikidata несколько годов основания (1767, 1847) — взят ранний"
+    "в Wikidata несколько годов (1767, 1847) — взят год из карточки Википедии: 1767"
    ]
   },
   {
@@ -69007,7 +69331,7 @@
    "revenue_date": "2025-12-31",
    "sector_group": "Финансы",
    "notes": [
-    "в Wikidata несколько годов основания (1919, 2005, 2010) — взят ранний"
+    "в Wikidata несколько годов (1919, 2005, 2010) — взят год из карточки Википедии: 1919"
    ],
    "sec": {
     "cik": "0000040729",
@@ -69597,7 +69921,7 @@
    "sector_group": "Финансы",
    "notes": [
     "страна компании (ЮАР) не совпадает со страной штаб-квартиры (Великобритания) — взята страна штаб-квартиры",
-    "в Wikidata несколько годов основания (1845, 1885, 1999) — взят ранний"
+    "в Wikidata несколько годов (1845, 1885, 1999) — взят год из карточки Википедии: 1845"
    ]
   },
   {
@@ -71526,6 +71850,45 @@
    "sector_group": "Связь и медиа"
   },
   {
+   "id": "Q806653",
+   "name": "Erste Bank Polska",
+   "name_ru": "Erste Bank Polska",
+   "aliases": [
+    "Bank Zachodni WBK",
+    "SPL",
+    "Santander Bank Polska"
+   ],
+   "country": "Польша",
+   "region": "Европа",
+   "sector": "Банки",
+   "sectors": [
+    "Банки"
+   ],
+   "industries": [
+    "banking"
+   ],
+   "founded": 2001,
+   "exchange": "Варшава",
+   "ticker": "SPL",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Atrium 1"
+   ],
+   "popularity": 16,
+   "level": "эксперт",
+   "idx": [],
+   "card": {
+    "hq_ru": "Atrium 1",
+    "hq_en": "Atrium 1"
+   },
+   "source": "https://www.wikidata.org/wiki/Q806653",
+   "sector_group": "Финансы",
+   "notes": [
+    "год основания взят из карточки Википедии"
+   ]
+  },
+  {
    "id": "Q807964",
    "name": "Barco",
    "name_ru": "Barco",
@@ -72316,7 +72679,7 @@
    "employees_old": true,
    "sector_group": "Технологии",
    "notes": [
-    "в Wikidata несколько годов основания (1981, 1984) — взят ранний"
+    "в Wikidata несколько годов (1981, 1984) — взят год из карточки Википедии: 1981"
    ],
    "sec": {
     "cik": "0000772406",
@@ -72683,7 +73046,7 @@
    "industries": [
     "bank"
    ],
-   "founded": 2001,
+   "founded": 1918,
    "exchange": "Токио",
    "ticker": "8308",
    "founders": [],
@@ -72701,7 +73064,7 @@
    "source": "https://www.wikidata.org/wiki/Q1232514",
    "sector_group": "Финансы",
    "notes": [
-    "в Wikidata несколько годов основания (2001, 2003) — взят ранний"
+    "в Wikidata несколько годов (2001, 2003) — взят год из карточки Википедии: 1918"
    ]
   },
   {
@@ -73924,7 +74287,7 @@
    "industries": [
     "product packaging industry"
    ],
-   "founded": 1903,
+   "founded": 1929,
    "exchange": "NYSE",
    "ticker": "OI",
    "founders": [
@@ -73947,7 +74310,7 @@
    "source": "https://www.wikidata.org/wiki/Q180106",
    "sector_group": "Энергетика и сырьё",
    "notes": [
-    "в Wikidata несколько годов основания (1903, 1929) — взят ранний"
+    "в Wikidata несколько годов (1903, 1929) — взят год из карточки Википедии: 1929"
    ],
    "sec": {
     "cik": "0000812074",
@@ -74087,7 +74450,7 @@
    "source": "https://www.wikidata.org/wiki/Q1895661",
    "sector_group": "Торговля",
    "notes": [
-    "в Wikidata несколько годов основания (1990, 1996) — взят ранний"
+    "в Wikidata несколько годов (1990, 1996) — взят год из карточки Википедии: 1990"
    ]
   },
   {
@@ -74313,7 +74676,7 @@
    "source": "https://www.wikidata.org/wiki/Q2060769",
    "sector_group": "Потребительские товары",
    "notes": [
-    "в Wikidata несколько годов основания (1980, 1997) — взят ранний"
+    "в Wikidata несколько годов (1980, 1997) — взят год из карточки Википедии: 1980"
    ]
   },
   {
@@ -74513,7 +74876,7 @@
    "revenue_old": true,
    "sector_group": "Энергетика и сырьё",
    "notes": [
-    "в Wikidata несколько годов основания (1911, 1940) — взят ранний"
+    "в Wikidata несколько годов (1911, 1940) — взят год из карточки Википедии: 1911"
    ]
   },
   {
@@ -75490,7 +75853,8 @@
    "region": "Азия",
    "sector": "Авиация, космос и оборона",
    "sectors": [
-    "Авиация, космос и оборона"
+    "Авиация, космос и оборона",
+    "Программы и облачные сервисы"
    ],
    "industries": [
     "electronic warfare",
@@ -75520,9 +75884,10 @@
    "revenue_usd": 1460000000,
    "revenue_date": "2018-01-01",
    "revenue_old": true,
+   "edited": true,
    "sector_group": "Промышленность",
    "notes": [
-    "возможен второй сектор: Программы и облачные сервисы"
+    "комментарий автора: два сектора — решение автора 01.12"
    ]
   },
   {
@@ -75802,7 +76167,7 @@
    "source": "https://www.wikidata.org/wiki/Q464092",
    "sector_group": "Энергетика и сырьё",
    "notes": [
-    "в Wikidata несколько годов основания (1906, 1927, 1958) — взят ранний"
+    "в Wikidata несколько годов (1906, 1927, 1958) — взят год из карточки Википедии: 1906"
    ],
    "sec": {
     "cik": "0000004904",
@@ -76638,7 +77003,7 @@
    "industries": [
     "health insurance"
    ],
-   "founded": 1940,
+   "founded": 1946,
    "exchange": "NYSE",
    "ticker": "ELV",
    "founders": [],
@@ -76664,7 +77029,7 @@
    "revenue_date": "2025-12-31",
    "sector_group": "Здоровье",
    "notes": [
-    "в Wikidata несколько годов основания (1940, 2004) — взят ранний"
+    "в Wikidata несколько годов (1940, 2004) — взят год из карточки Википедии: 1946"
    ],
    "sec": {
     "cik": "0001156039",
@@ -77285,7 +77650,7 @@
    "employees_old": true,
    "sector_group": "Технологии",
    "notes": [
-    "в Wikidata несколько годов основания (2003, 2005) — взят ранний"
+    "в Wikidata несколько годов (2003, 2005) — взят год из карточки Википедии: 2003"
    ],
    "sec": {
     "cik": "0001511737",
@@ -77857,7 +78222,7 @@
    "employees_old": true,
    "sector_group": "Торговля",
    "notes": [
-    "в Wikidata несколько годов основания (1967, 1975) — взят ранний",
+    "в Wikidata несколько годов (1967, 1975) — взят год из карточки Википедии: 1967",
     "в Wikidata есть только внебиржевой рынок США (OTC) — биржа взята по стране компании, проверить"
    ]
   },
@@ -80415,7 +80780,7 @@
     "telecommunications industry",
     "mobile phone industry"
    ],
-   "founded": 1979,
+   "founded": 1990,
    "exchange": "NASDAQ",
    "ticker": "TIGO",
    "founders": [
@@ -80439,7 +80804,7 @@
    "sector_group": "Связь и медиа",
    "notes": [
     "страна компании (Швеция) не совпадает со страной штаб-квартиры (Люксембург) — взята страна штаб-квартиры",
-    "в Wikidata несколько годов основания (1979, 2004) — взят ранний"
+    "в Wikidata несколько годов (1979, 2004) — взят год из карточки Википедии: 1990"
    ],
    "sec": {
     "cik": "0000912958",
@@ -80749,7 +81114,7 @@
     "mining",
     "industrial chemistry"
    ],
-   "founded": 1926,
+   "founded": 1968,
    "exchange": "Сантьяго",
    "ticker": "SQM",
    "founders": [],
@@ -80769,7 +81134,7 @@
    "sector_group": "Энергетика и сырьё",
    "notes": [
     "страна компании (Чили) не совпадает со страной штаб-квартиры (Россия) — взята страна штаб-квартиры",
-    "в Wikidata несколько годов основания (1926, 1968) — взят ранний"
+    "в Wikidata несколько годов (1926, 1968) — взят год из карточки Википедии: 1968"
    ]
   },
   {
@@ -81133,7 +81498,7 @@
    "industries": [
     "fixed-base operator"
    ],
-   "founded": 1903,
+   "founded": 1979,
    "exchange": "Бангкок",
    "ticker": "AOT",
    "founders": [],
@@ -81151,7 +81516,7 @@
    "source": "https://www.wikidata.org/wiki/Q409075",
    "sector_group": "Транспорт",
    "notes": [
-    "в Wikidata несколько годов основания (1903, 1979) — взят ранний"
+    "в Wikidata несколько годов (1903, 1979) — взят год из карточки Википедии: 1979"
    ]
   },
   {
@@ -81534,7 +81899,7 @@
    "revenue_date": "2025-01-01",
    "sector_group": "Транспорт",
    "notes": [
-    "в Wikidata несколько годов основания (1988, 1995) — взят ранний"
+    "в Wikidata несколько годов (1988, 1995) — взят год из карточки Википедии: 1988"
    ]
   },
   {
@@ -81673,7 +82038,7 @@
    "source": "https://www.wikidata.org/wiki/Q55627388",
    "sector_group": "Технологии",
    "notes": [
-    "в Wikidata несколько годов основания (2009, 2010) — взят ранний"
+    "в Wikidata несколько годов (2009, 2010) — взят год из карточки Википедии: 2009"
    ],
    "sec": {
     "cik": "0001660134",
@@ -81852,7 +82217,7 @@
    "sector_group": "Потребительские товары",
    "notes": [
     "страна компании (Франция) не совпадает со страной штаб-квартиры (Сингапур) — взята страна штаб-квартиры",
-    "в Wikidata несколько годов основания (1989, 2018) — взят ранний"
+    "в Wikidata несколько годов (1989, 2018) — взят год из карточки Википедии: 1989"
    ]
   },
   {
@@ -83437,7 +83802,7 @@
    "sector_group": "Энергетика и сырьё",
    "notes": [
     "сектор по таблице индекса (Multi-Utilities) вместо Wikidata (Нефть и газ)",
-    "в Wikidata несколько годов основания (1823, 1936, 1998) — взят ранний"
+    "в Wikidata несколько годов (1823, 1936, 1998) — взят год из карточки Википедии: 1823"
    ],
    "sec": {
     "cik": "0001047862",
@@ -83447,6 +83812,47 @@
     "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001047862"
    },
    "revenue_source": "SEC"
+  },
+  {
+   "id": "Q1141162",
+   "name": "Swire",
+   "name_ru": "Swire Group",
+   "aliases": [
+    "0019",
+    "0087",
+    "Swire Group",
+    "Swire Pacific",
+    "Taikoo"
+   ],
+   "country": "Великобритания",
+   "region": "Европа",
+   "sector": "Промышленное оборудование",
+   "sectors": [
+    "Промышленное оборудование"
+   ],
+   "industries": [
+    "conglomerate"
+   ],
+   "founded": 1816,
+   "exchange": "Лондон",
+   "ticker": null,
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Лондон"
+   ],
+   "popularity": 13,
+   "level": "эксперт",
+   "idx": [],
+   "card": {
+    "hq_ru": "Лондон",
+    "hq_en": "London"
+   },
+   "source": "https://www.wikidata.org/wiki/Q1141162",
+   "sector_group": "Промышленность",
+   "notes": [
+    "год основания взят из карточки Википедии"
+   ]
   },
   {
    "id": "Q1154660",
@@ -83713,7 +84119,7 @@
     "manufacture of cement, lime and plaster",
     "Q112165315"
    ],
-   "founded": 1900,
+   "founded": 1853,
    "exchange": "Париж",
    "ticker": null,
    "founders": [],
@@ -83733,7 +84139,7 @@
    "source": "https://www.wikidata.org/wiki/Q1276709",
    "sector_group": "Промышленность",
    "notes": [
-    "в Wikidata несколько годов основания (1900, 1919, 1953) — взят ранний",
+    "в Wikidata несколько годов (1900, 1919, 1953) — взят год из карточки Википедии: 1853",
     "в Wikidata есть только внебиржевой рынок США (OTC) — биржа взята по стране компании, проверить"
    ]
   },
@@ -86141,7 +86547,7 @@
    "industries": [
     "manufacture of lifting and handling equipment"
    ],
-   "founded": 1953,
+   "founded": 1957,
    "exchange": "Париж",
    "ticker": "MTU",
    "founders": [
@@ -86165,7 +86571,7 @@
    "employees_old": true,
    "sector_group": "Промышленность",
    "notes": [
-    "в Wikidata несколько годов основания (1953, 1957) — взят ранний"
+    "в Wikidata несколько годов (1953, 1957) — взят год из карточки Википедии: 1957"
    ]
   },
   {
@@ -87147,7 +87553,7 @@
    "employees_old": true,
    "sector_group": "Энергетика и сырьё",
    "notes": [
-    "в Wikidata несколько годов основания (1874, 1928) — взят ранний"
+    "в Wikidata несколько годов (1874, 1928) — взят год из карточки Википедии: 1874"
    ]
   },
   {
@@ -87380,7 +87786,7 @@
    "source": "https://www.wikidata.org/wiki/Q917717",
    "sector_group": "Технологии",
    "notes": [
-    "в Wikidata несколько годов основания (1880, 1956) — взят ранний"
+    "в Wikidata несколько годов (1880, 1956) — взят год из карточки Википедии: 1880"
    ]
   },
   {
@@ -87514,7 +87920,7 @@
    "source": "https://www.wikidata.org/wiki/Q1001931",
    "sector_group": "Технологии",
    "notes": [
-    "в Wikidata несколько годов основания (1975, 1986) — взят ранний"
+    "в Wikidata несколько годов (1975, 1986) — взят год из карточки Википедии: 1975"
    ]
   },
   {
@@ -87991,7 +88397,7 @@
    "sector_group": "Технологии",
    "notes": [
     "сектор взят из таблицы индекса: Electronic Equipment & Instruments",
-    "в Wikidata несколько годов основания (1859, 2016) — взят ранний"
+    "в Wikidata несколько годов (1859, 2016) — взят год из карточки Википедии: 1859"
    ],
    "sec": {
     "cik": "0000028823",
@@ -90236,7 +90642,7 @@
    "employees_old": true,
    "sector_group": "Промышленность",
    "notes": [
-    "в Wikidata несколько годов основания (1909, 1937) — взят ранний"
+    "в Wikidata несколько годов (1909, 1937) — взят год из карточки Википедии: 1909"
    ]
   },
   {
@@ -91890,7 +92296,7 @@
    "source": "https://www.wikidata.org/wiki/Q4371256",
    "sector_group": "Энергетика и сырьё",
    "notes": [
-    "в Wikidata несколько годов основания (1766, 1994) — взят ранний"
+    "в Wikidata несколько годов (1766, 1994) — взят год из карточки Википедии: 1766"
    ]
   },
   {
@@ -92325,7 +92731,7 @@
     "perfumes industry",
     "cosmetics industry"
    ],
-   "founded": 1932,
+   "founded": 1945,
    "exchange": "Сеул",
    "ticker": "090430",
    "founders": [],
@@ -92343,7 +92749,7 @@
    "source": "https://www.wikidata.org/wiki/Q490142",
    "sector_group": "Потребительские товары",
    "notes": [
-    "в Wikidata несколько годов основания (1932, 1945, 2006) — взят ранний"
+    "в Wikidata несколько годов (1932, 1945, 2006) — взят год из карточки Википедии: 1945"
    ]
   },
   {
@@ -92558,7 +92964,7 @@
    "employees_date": "2025-01-01",
    "sector_group": "Финансы",
    "notes": [
-    "в Wikidata несколько годов основания (1828, 1871, 1954) — взят ранний"
+    "в Wikidata несколько годов (1828, 1871, 1954) — взят год из карточки Википедии: 1828"
    ],
    "sec": {
     "cik": "0000759944",
@@ -93152,7 +93558,7 @@
     "cinema of Japan",
     "video game industry"
    ],
-   "founded": 1987,
+   "founded": 1990,
    "exchange": "Токио",
    "ticker": "3791",
    "founders": [
@@ -93172,7 +93578,7 @@
    "source": "https://www.wikidata.org/wiki/Q5971072",
    "sector_group": "Связь и медиа",
    "notes": [
-    "в Wikidata несколько годов основания (1987, 1990) — взят ранний"
+    "в Wikidata несколько годов (1987, 1990) — взят год из карточки Википедии: 1990"
    ]
   },
   {
@@ -93429,7 +93835,7 @@
    "industries": [
     "construction"
    ],
-   "founded": 1890,
+   "founded": 1912,
    "exchange": "NYSE",
    "ticker": "FLR",
    "founders": [],
@@ -93454,7 +93860,7 @@
    "employees_old": true,
    "sector_group": "Промышленность",
    "notes": [
-    "в Wikidata несколько годов основания (1890, 1912) — взят ранний"
+    "в Wikidata несколько годов (1890, 1912) — взят год из карточки Википедии: 1912"
    ],
    "sec": {
     "cik": "0001124198",
@@ -94118,7 +94524,7 @@
    "source": "https://www.wikidata.org/wiki/Q782537",
    "sector_group": "Финансы",
    "notes": [
-    "в Wikidata несколько годов основания (1945, 1947) — взят ранний"
+    "в Wikidata несколько годов (1945, 1947) — взят год из карточки Википедии: 1945"
    ]
   },
   {
@@ -94433,8 +94839,8 @@
     "Интернет-сервисы"
    ],
    "industries": [
-    "computer security",
-    "internet security"
+    "internet security",
+    "computer security"
    ],
    "founded": 2008,
    "exchange": "NASDAQ",
@@ -95302,6 +95708,56 @@
    "sector_group": "Финансы"
   },
   {
+   "id": "Q106581385",
+   "name": "Kyndryl",
+   "name_ru": null,
+   "aliases": [
+    "KD",
+    "KYNDRYL, INC. (New York, NY)",
+    "kyndryl.com"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Программы и облачные сервисы",
+   "sectors": [
+    "Программы и облачные сервисы"
+   ],
+   "industries": [],
+   "founded": 2021,
+   "exchange": "NYSE",
+   "ticker": "KD",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Нью-Йорк"
+   ],
+   "popularity": 11,
+   "level": "эксперт",
+   "idx": [
+    "SP400"
+   ],
+   "card": {
+    "hq_ru": "Нью-Йорк",
+    "hq_en": "New York City"
+   },
+   "source": "https://www.wikidata.org/wiki/Q106581385",
+   "sector_group": "Технологии",
+   "notes": [
+    "сектор взят из таблицы индекса: IT Consulting & Other Services",
+    "год основания взят из карточки Википедии"
+   ],
+   "sec": {
+    "cik": "0001867072",
+    "revenue_usd": 15092000000,
+    "net_income_usd": null,
+    "fiscal_year": 2026,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001867072"
+   },
+   "revenue_usd": 15092000000,
+   "revenue_date": "2026-03-31",
+   "revenue_source": "SEC"
+  },
+  {
    "id": "Q10873167",
    "name": "China Everbright Bank",
    "name_ru": "China Everbright Bank",
@@ -95496,6 +95952,45 @@
    ]
   },
   {
+   "id": "Q112860932",
+   "name": "Haleon",
+   "name_ru": "Haleon",
+   "aliases": [
+    "HLN",
+    "Haleon plc"
+   ],
+   "country": "Великобритания",
+   "region": "Европа",
+   "sector": "Фармацевтика",
+   "sectors": [
+    "Фармацевтика"
+   ],
+   "industries": [],
+   "founded": 2022,
+   "exchange": "Лондон",
+   "ticker": "HLN",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Уэйбридж"
+   ],
+   "popularity": 11,
+   "level": "эксперт",
+   "idx": [
+    "FTSE100"
+   ],
+   "card": {
+    "hq_ru": "Уэйбридж",
+    "hq_en": "Weybridge"
+   },
+   "source": "https://www.wikidata.org/wiki/Q112860932",
+   "sector_group": "Здоровье",
+   "notes": [
+    "сектор взят из таблицы индекса: Pharmaceuticals, Biotechnology and Marijuana Producers",
+    "год основания взят из карточки Википедии"
+   ]
+  },
+  {
    "id": "Q1129847",
    "name": "Cooper Tire & Rubber",
    "name_ru": "Cooper Tire & Rubber Company",
@@ -95532,7 +96027,7 @@
    "source": "https://www.wikidata.org/wiki/Q1129847",
    "sector_group": "Транспорт",
    "notes": [
-    "в Wikidata несколько годов основания (1914, 1926) — взят ранний"
+    "в Wikidata несколько годов (1914, 1926) — взят год из карточки Википедии: 1914"
    ]
   },
   {
@@ -95570,7 +96065,7 @@
    "source": "https://www.wikidata.org/wiki/Q11656239",
    "sector_group": "Энергетика и сырьё",
    "notes": [
-    "в Wikidata несколько годов основания (1918, 1987) — взят ранний"
+    "в Wikidata несколько годов (1918, 1987) — взят год из карточки Википедии: 1918"
    ]
   },
   {
@@ -95932,6 +96427,46 @@
    "sector_group": "Связь и медиа"
   },
   {
+   "id": "Q136341037",
+   "name": "Magnum Ice Cream",
+   "name_ru": null,
+   "aliases": [
+    "Heartbrand",
+    "MICC",
+    "TMICC",
+    "The Magnum Ice Cream Company"
+   ],
+   "country": "Нидерланды",
+   "region": "Европа",
+   "sector": "Продукты питания",
+   "sectors": [
+    "Продукты питания"
+   ],
+   "industries": [
+    "ice cream manufacturer"
+   ],
+   "founded": 2025,
+   "exchange": "Амстердам",
+   "ticker": "MICC",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Амстердам"
+   ],
+   "popularity": 11,
+   "level": "эксперт",
+   "idx": [],
+   "card": {
+    "hq_ru": "Амстердам",
+    "hq_en": "Amsterdam"
+   },
+   "source": "https://www.wikidata.org/wiki/Q136341037",
+   "sector_group": "Потребительские товары",
+   "notes": [
+    "год основания взят из карточки Википедии"
+   ]
+  },
+  {
    "id": "Q1384324",
    "name": "Expeditors International",
    "name_ru": null,
@@ -96211,7 +96746,7 @@
    "employees_old": true,
    "sector_group": "Промышленность",
    "notes": [
-    "в Wikidata несколько годов основания (1917, 1957) — взят ранний"
+    "в Wikidata несколько годов (1917, 1957) — взят год из карточки Википедии: 1917"
    ]
   },
   {
@@ -96488,7 +97023,7 @@
    "industries": [
     "insurance industry"
    ],
-   "founded": 1911,
+   "founded": 2002,
    "exchange": "Копенгаген",
    "ticker": "TRYG",
    "founders": [],
@@ -96512,7 +97047,7 @@
    "employees_old": true,
    "sector_group": "Финансы",
    "notes": [
-    "в Wikidata несколько годов основания (1911, 2002) — взят ранний"
+    "в Wikidata несколько годов (1911, 2002) — взят год из карточки Википедии: 2002"
    ]
   },
   {
@@ -97774,7 +98309,7 @@
    "source": "https://www.wikidata.org/wiki/Q2892812",
    "sector_group": "Потребительские товары",
    "notes": [
-    "в Wikidata несколько годов основания (2011, 2014) — взят ранний"
+    "в Wikidata несколько годов (2011, 2014) — взят год из карточки Википедии: 2011"
    ]
   },
   {
@@ -99047,6 +99582,49 @@
     "fiscal_year": null,
     "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001725964"
    }
+  },
+  {
+   "id": "Q4900880",
+   "name": "MNC",
+   "name_ru": "MNC Group",
+   "aliases": [
+    "BHIT",
+    "Bhakti Investama",
+    "MNC Asia Holding",
+    "MNC Corporation",
+    "MNC Group",
+    "PT MNC Asia Holding Tbk"
+   ],
+   "country": "Индонезия",
+   "region": "Азия",
+   "sector": "Медиа и стриминг",
+   "sectors": [
+    "Медиа и стриминг"
+   ],
+   "industries": [],
+   "founded": 1989,
+   "exchange": "Джакарта",
+   "ticker": "BHIT",
+   "founders": [
+    "Hary Tanoesoedibjo"
+   ],
+   "ceo": [],
+   "hq": [
+    "Джакарта"
+   ],
+   "popularity": 11,
+   "level": "эксперт",
+   "idx": [],
+   "card": {
+    "hq_ru": "Джакарта",
+    "hq_en": "Jakarta"
+   },
+   "source": "https://www.wikidata.org/wiki/Q4900880",
+   "sector_group": "Связь и медиа",
+   "notes": [
+    "сектор определён по типу объекта в Wikidata: conglomerate, media company, business",
+    "год основания взят из карточки Википедии"
+   ]
   },
   {
    "id": "Q4969284",
@@ -100331,7 +100909,7 @@
    "source": "https://www.wikidata.org/wiki/Q6805531",
    "sector_group": "Связь и медиа",
    "notes": [
-    "в Wikidata несколько годов основания (2000, 2002) — взят ранний"
+    "в Wikidata несколько годов (2000, 2002) — взят год из карточки Википедии: 2000"
    ]
   },
   {
@@ -101529,6 +102107,62 @@
    "revenue_source": "SEC"
   },
   {
+   "id": "Q93520415",
+   "name": "Sea",
+   "name_ru": null,
+   "aliases": [
+    "931",
+    "Garena",
+    "Garena Interactive Holding Limited",
+    "SE",
+    "Sea Group",
+    "Sea Limited",
+    "Sea Ltd"
+   ],
+   "country": "Сингапур",
+   "region": "Азия",
+   "sector": "Электронная торговля",
+   "sectors": [
+    "Электронная торговля"
+   ],
+   "industries": [
+    "e-commerce"
+   ],
+   "founded": 2009,
+   "exchange": "NYSE",
+   "ticker": "SE",
+   "founders": [
+    "Форрест Ли"
+   ],
+   "ceo": [
+    "Форрест Ли"
+   ],
+   "hq": [
+    "Сингапур"
+   ],
+   "popularity": 11,
+   "level": "эксперт",
+   "idx": [],
+   "card": {
+    "hq_ru": "Сингапур",
+    "hq_en": "Singapore",
+    "ceo_ru": "Форрест Ли",
+    "ceo_en": "Forrest Li"
+   },
+   "source": "https://www.wikidata.org/wiki/Q93520415",
+   "sector_group": "Торговля",
+   "notes": [
+    "год основания взят из карточки Википедии"
+   ],
+   "sec": {
+    "cik": "0001703399",
+    "revenue_usd": null,
+    "net_income_usd": null,
+    "fiscal_year": null,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001703399"
+   }
+  },
+  {
    "id": "Q941392",
    "name": "Informatica",
    "name_ru": "Informatica",
@@ -101753,7 +102387,7 @@
    "industries": [
     "conglomerate"
    ],
-   "founded": 1985,
+   "founded": 1990,
    "exchange": "Гонконг",
    "ticker": "0267",
    "founders": [],
@@ -101781,7 +102415,7 @@
    "sector_group": "Промышленность",
    "notes": [
     "страна компании (Гонконг) не совпадает со страной штаб-квартиры (Китай) — взята страна штаб-квартиры",
-    "в Wikidata несколько годов основания (1985, 1990) — взят ранний"
+    "в Wikidata несколько годов (1985, 1990) — взят год из карточки Википедии: 1990"
    ]
   },
   {
@@ -102085,7 +102719,7 @@
    "employees_old": true,
    "sector_group": "Технологии",
    "notes": [
-    "в Wikidata несколько годов основания (1967, 1999) — взят ранний"
+    "в Wikidata несколько годов (1967, 1999) — взят год из карточки Википедии: 1967"
    ]
   },
   {
@@ -102147,7 +102781,7 @@
    "industries": [
     "coal industry"
    ],
-   "founded": 1999,
+   "founded": 2006,
    "exchange": "Гонконг",
    "ticker": "1898",
    "founders": [],
@@ -102165,7 +102799,7 @@
    "source": "https://www.wikidata.org/wiki/Q1073240",
    "sector_group": "Энергетика и сырьё",
    "notes": [
-    "в Wikidata несколько годов основания (1999, 2006) — взят ранний"
+    "в Wikidata несколько годов (1999, 2006) — взят год из карточки Википедии: 2006"
    ]
   },
   {
@@ -102245,6 +102879,43 @@
    },
    "source": "https://www.wikidata.org/wiki/Q10860246",
    "sector_group": "Финансы"
+  },
+  {
+   "id": "Q109464416",
+   "name": "LG Energy Solution",
+   "name_ru": null,
+   "aliases": [
+    "373220"
+   ],
+   "country": "Республика Корея",
+   "region": "Азия",
+   "sector": "Электроника и компьютеры",
+   "sectors": [
+    "Электроника и компьютеры"
+   ],
+   "industries": [
+    "battery industry"
+   ],
+   "founded": 2020,
+   "exchange": "Сеул",
+   "ticker": "373220",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Сеул"
+   ],
+   "popularity": 10,
+   "level": "эксперт",
+   "idx": [],
+   "card": {
+    "hq_ru": "Сеул",
+    "hq_en": "Seoul"
+   },
+   "source": "https://www.wikidata.org/wiki/Q109464416",
+   "sector_group": "Технологии",
+   "notes": [
+    "год основания взят из карточки Википедии"
+   ]
   },
   {
    "id": "Q10948835",
@@ -102371,6 +103042,38 @@
    "employees": 29956,
    "employees_date": "2026-03-31",
    "sector_group": "Потребительские товары"
+  },
+  {
+   "id": "Q1117943",
+   "name": "TRW Automotive",
+   "name_ru": "TRW Automotive",
+   "aliases": [
+    "TRW"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Автомобили и автодетали",
+   "sectors": [
+    "Автомобили и автодетали"
+   ],
+   "industries": [
+    "automotive industry"
+   ],
+   "founded": 2002,
+   "exchange": "NYSE",
+   "ticker": "TRW",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 10,
+   "level": "эксперт",
+   "idx": [],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q1117943",
+   "sector_group": "Транспорт",
+   "notes": [
+    "год основания взят из карточки Википедии"
+   ]
   },
   {
    "id": "Q1118657",
@@ -102954,7 +103657,7 @@
    "source": "https://www.wikidata.org/wiki/Q1313123",
    "sector_group": "Потребительские товары",
    "notes": [
-    "в Wikidata несколько годов основания (1888, 1889) — взят ранний"
+    "в Wikidata несколько годов (1888, 1889) — взят год из карточки Википедии: 1888"
    ]
   },
   {
@@ -103476,7 +104179,7 @@
    "source": "https://www.wikidata.org/wiki/Q15903799",
    "sector_group": "Связь и медиа",
    "notes": [
-    "в Wikidata несколько годов основания (1994, 2000, 2018) — взят ранний"
+    "в Wikidata несколько годов (1994, 2000, 2018) — взят год из карточки Википедии: 1994"
    ]
   },
   {
@@ -105221,7 +105924,7 @@
    "source": "https://www.wikidata.org/wiki/Q2876788",
    "sector_group": "Финансы",
    "notes": [
-    "в Wikidata несколько годов основания (1886, 1996) — взят ранний"
+    "в Wikidata несколько годов (1886, 1996) — взят год из карточки Википедии: 1886"
    ]
   },
   {
@@ -105849,7 +106552,7 @@
    "employees_old": true,
    "sector_group": "Транспорт",
    "notes": [
-    "в Wikidata несколько годов основания (1885, 1935, 1939, 2005) — взят ранний"
+    "в Wikidata несколько годов (1885, 1935, 1939, 2005) — взят год из карточки Википедии: 1885"
    ]
   },
   {
@@ -107980,7 +108683,7 @@
    "industries": [
     "financial services"
    ],
-   "founded": 1960,
+   "founded": 1985,
    "exchange": "NYSE",
    "ticker": "DFS",
    "founders": [
@@ -108004,7 +108707,7 @@
    "revenue_old": true,
    "sector_group": "Финансы",
    "notes": [
-    "в Wikidata несколько годов основания (1960, 1985) — взят ранний"
+    "в Wikidata несколько годов (1960, 1985) — взят год из карточки Википедии: 1985"
    ]
   },
   {
@@ -108832,7 +109535,7 @@
    "industries": [
     "finance"
    ],
-   "founded": 1965,
+   "founded": 1992,
    "exchange": "Мехико",
    "ticker": null,
    "founders": [],
@@ -108850,7 +109553,7 @@
    "source": "https://www.wikidata.org/wiki/Q731123",
    "sector_group": "Финансы",
    "notes": [
-    "в Wikidata несколько годов основания (1965, 1992) — взят ранний",
+    "в Wikidata несколько годов (1965, 1992) — взят год из карточки Википедии: 1992",
     "в Wikidata есть только внебиржевой рынок США (OTC) — биржа взята по стране компании, проверить"
    ]
   },
@@ -109091,7 +109794,7 @@
    "source": "https://www.wikidata.org/wiki/Q7709167",
    "sector_group": "Потребительские товары",
    "notes": [
-    "в Wikidata несколько годов основания (1977, 1988) — взят ранний"
+    "в Wikidata несколько годов (1977, 1988) — взят год из карточки Википедии: 1977"
    ]
   },
   {
@@ -110305,6 +111008,61 @@
    "revenue_source": "SEC"
   },
   {
+   "id": "Q135832869",
+   "name": "Versant",
+   "name_ru": null,
+   "aliases": [
+    "VSNT",
+    "Versant Media Group",
+    "Versant Media Group Inc."
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Медиа и стриминг",
+   "sectors": [
+    "Медиа и стриминг"
+   ],
+   "industries": [
+    "cable television",
+    "digital terrestrial television"
+   ],
+   "founded": 2026,
+   "exchange": "NASDAQ",
+   "ticker": "VSNT",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Нью-Йорк",
+    "Мидтаун"
+   ],
+   "popularity": 9,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {
+    "hq_ru": "Нью-Йорк",
+    "hq_en": "New York City"
+   },
+   "source": "https://www.wikidata.org/wiki/Q135832869",
+   "sector_group": "Связь и медиа",
+   "notes": [
+    "сектор по таблице индекса (Cable & Satellite) вместо Wikidata (Телеком)",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP600)"
+   ],
+   "sec": {
+    "cik": "0002067876",
+    "revenue_usd": 6688000000,
+    "net_income_usd": 930000000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002067876"
+   },
+   "revenue_usd": 6688000000,
+   "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
+  },
+  {
    "id": "Q136374867",
    "name": "Ovintiv",
    "name_ru": "Ovintiv",
@@ -110659,7 +111417,7 @@
    "employees_old": true,
    "sector_group": "Торговля",
    "notes": [
-    "год основания взят из таблицы индекса",
+    "год основания взят из карточки Википедии",
     "добавлена из индекса (SP500)"
    ],
    "sec": {
@@ -112050,7 +112808,7 @@
    "industries": [
     "fast-moving consumer goods"
    ],
-   "founded": 1846,
+   "founded": 1847,
    "exchange": "NYSE",
    "ticker": "CHD",
    "founders": [],
@@ -112070,7 +112828,7 @@
    "source": "https://www.wikidata.org/wiki/Q5116536",
    "sector_group": "Потребительские товары",
    "notes": [
-    "в Wikidata несколько годов основания (1846, 1847) — взят ранний",
+    "в Wikidata несколько годов (1846, 1847) — взят год из карточки Википедии: 1847",
     "добавлена из индекса (SP500)"
    ],
    "sec": {
@@ -113447,7 +114205,7 @@
    "industries": [
     "conglomerate"
    ],
-   "founded": 1800,
+   "founded": 1890,
    "exchange": "NYSE",
    "ticker": "ROP",
    "founders": [],
@@ -113471,7 +114229,7 @@
    "sector_group": "Технологии",
    "notes": [
     "сектор по таблице индекса (Electronic Equipment & Instruments) вместо Wikidata (Промышленное оборудование)",
-    "в Wikidata несколько годов основания (1800, 1808) — взят ранний",
+    "в Wikidata несколько годов (1800, 1808) — взят год из карточки Википедии: 1890",
     "добавлена из индекса (SP500)"
    ],
    "sec": {
@@ -113500,7 +114258,7 @@
    "industries": [
     "medical device"
    ],
-   "founded": 1956,
+   "founded": 1958,
    "exchange": "NYSE",
    "ticker": "EW",
    "founders": [],
@@ -113523,7 +114281,7 @@
    "employees_old": true,
    "sector_group": "Здоровье",
    "notes": [
-    "в Wikidata несколько годов основания (1956, 1958) — взят ранний",
+    "в Wikidata несколько годов (1956, 1958) — взят год из карточки Википедии: 1958",
     "добавлена из индекса (SP500)"
    ],
    "sec": {
@@ -115879,7 +116637,7 @@
     "manufacture of pulp, paper and paperboard",
     "paper and publishing industry"
    ],
-   "founded": 1940,
+   "founded": 1854,
    "exchange": "Лондон",
    "ticker": "BNZL",
    "founders": [],
@@ -115904,7 +116662,7 @@
    "sector_group": "Промышленность",
    "notes": [
     "сектор по таблице индекса (General Industrials) вместо Wikidata (Медиа и стриминг)",
-    "в Wikidata несколько годов основания (1940, 1952, 1957) — взят ранний",
+    "в Wikidata несколько годов (1940, 1952, 1957) — взят год из карточки Википедии: 1854",
     "добавлена из индекса (FTSE100)"
    ]
   },
@@ -116091,7 +116849,7 @@
    "sector_group": "Промышленность",
    "notes": [
     "сектор по таблице индекса (Construction Machinery & Heavy Transportation Equipment) вместо Wikidata (Перевозки и логистика)",
-    "в Wikidata несколько годов основания (1898, 1902, 1916, 1933) — взят ранний",
+    "в Wikidata несколько годов (1898, 1902, 1916, 1933) — взят год из карточки Википедии: 1898",
     "добавлена из индекса (SP400)"
    ],
    "sec": {
@@ -116143,7 +116901,7 @@
    "sector_group": "Энергетика и сырьё",
    "notes": [
     "сектор по таблице индекса (Coal & Consumable Fuels) вместо Wikidata (Нефть и газ)",
-    "в Wikidata несколько годов основания (1864, 1991) — взят ранний",
+    "в Wikidata несколько годов (1864, 1991) — взят год из карточки Википедии: 1864",
     "добавлена из индекса (SP600)"
    ]
   },
@@ -116456,6 +117214,60 @@
     "fiscal_year": 2025,
     "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000065984"
    },
+   "revenue_source": "SEC"
+  },
+  {
+   "id": "Q13636126",
+   "name": "Hilton Grand Vacations",
+   "name_ru": null,
+   "aliases": [
+    "HGV",
+    "Hilton Grand Vacations Company"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Туризм и отели",
+   "sectors": [
+    "Туризм и отели"
+   ],
+   "industries": [
+    "timeshare"
+   ],
+   "founded": 1992,
+   "exchange": "NYSE",
+   "ticker": "HGV",
+   "founders": [
+    "Hilton Inc."
+   ],
+   "ceo": [],
+   "hq": [
+    "Орландо"
+   ],
+   "popularity": 7,
+   "level": "эксперт",
+   "idx": [
+    "SP400"
+   ],
+   "card": {
+    "hq_ru": "Орландо",
+    "hq_en": "Orlando"
+   },
+   "source": "https://www.wikidata.org/wiki/Q13636126",
+   "sector_group": "Транспорт",
+   "notes": [
+    "сектор определён по типу объекта в Wikidata: hotel chain, business",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP400)"
+   ],
+   "sec": {
+    "cik": "0001674168",
+    "revenue_usd": 5047000000,
+    "net_income_usd": 81000000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001674168"
+   },
+   "revenue_usd": 5047000000,
+   "revenue_date": "2025-12-31",
    "revenue_source": "SEC"
   },
   {
@@ -118707,6 +119519,50 @@
    ]
   },
   {
+   "id": "Q5375992",
+   "name": "Endeavour Mining",
+   "name_ru": null,
+   "aliases": [],
+   "country": "Канада",
+   "region": "Северная Америка",
+   "sector": "Металлы и добыча",
+   "sectors": [
+    "Металлы и добыча"
+   ],
+   "industries": [
+    "gold",
+    "mining"
+   ],
+   "founded": 1988,
+   "exchange": "Торонто",
+   "ticker": null,
+   "founders": [],
+   "ceo": [
+    "Sébastien de Montessus",
+    "Иян Давид Кокерилл"
+   ],
+   "hq": [
+    "Ванкувер"
+   ],
+   "popularity": 7,
+   "level": "эксперт",
+   "idx": [
+    "FTSE100"
+   ],
+   "card": {
+    "hq_ru": "Ванкувер",
+    "hq_en": "Vancouver",
+    "ceo_ru": "Иян Давид Кокерилл",
+    "ceo_en": "Ian Cockerill"
+   },
+   "source": "https://www.wikidata.org/wiki/Q5375992",
+   "sector_group": "Энергетика и сырьё",
+   "notes": [
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (FTSE100)"
+   ]
+  },
+  {
    "id": "Q5455836",
    "name": "Five Below",
    "name_ru": null,
@@ -118977,7 +119833,7 @@
    "sector_group": "Технологии",
    "notes": [
     "сектор взят из таблицы индекса: Semiconductor Materials & Equipment",
-    "в Wikidata несколько годов основания (1991, 1992) — взят ранний",
+    "в Wikidata несколько годов (1991, 1992) — взят год из карточки Википедии: 1991",
     "добавлена из индекса (SP600)"
    ],
    "sec": {
@@ -119496,7 +120352,7 @@
    "sector_group": "Потребительские товары",
    "notes": [
     "сектор по таблице индекса (Agricultural Products & Services) вместо Wikidata (Упаковка и бумага)",
-    "в Wikidata несколько годов основания (1906, 1959, 1969, 1997) — взят ранний",
+    "в Wikidata несколько годов (1906, 1959, 1969, 1997) — взят год из карточки Википедии: 1906",
     "добавлена из индекса (SP400)"
    ],
    "sec": {
@@ -120521,7 +121377,7 @@
    "sector_group": "Энергетика и сырьё",
    "notes": [
     "сектор взят из таблицы индекса: Commodity Chemicals",
-    "в Wikidata несколько годов основания (1912, 1988) — взят ранний",
+    "в Wikidata несколько годов (1912, 1988) — взят год из карточки Википедии: 1912",
     "добавлена из индекса (SP600)"
    ],
    "sec": {
@@ -121195,9 +122051,10 @@
    ],
    "country": "США",
    "region": "Северная Америка",
-   "sector": "Авиация, космос и оборона",
+   "sector": "Программы и облачные сервисы",
    "sectors": [
-    "Авиация, космос и оборона"
+    "Программы и облачные сервисы",
+    "Промышленное оборудование"
    ],
    "industries": [
     "information technology",
@@ -121230,10 +122087,12 @@
     "hq_en": "Chantilly"
    },
    "source": "https://www.wikidata.org/wiki/Q3896512",
-   "sector_group": "Промышленность",
+   "edited": true,
+   "sector_group": "Технологии",
    "notes": [
     "сектор по таблице индекса (Aerospace & Defense) вместо Wikidata (Программы и облачные сервисы)",
-    "добавлена из индекса (SP400)"
+    "добавлена из индекса (SP400)",
+    "комментарий автора: два сектора — решение автора 01.12"
    ],
    "sec": {
     "cik": "0000275880",
@@ -121331,7 +122190,7 @@
    "source": "https://www.wikidata.org/wiki/Q467238",
    "sector_group": "Энергетика и сырьё",
    "notes": [
-    "в Wikidata несколько годов основания (1886, 1914, 1947) — взят ранний",
+    "в Wikidata несколько годов (1886, 1914, 1947) — взят год из карточки Википедии: 1886",
     "добавлена из индекса (SP500)"
    ],
    "sec": {
@@ -121601,6 +122460,55 @@
    "revenue_source": "SEC"
   },
   {
+   "id": "Q4836852",
+   "name": "BWX Technologies",
+   "name_ru": "BWX Technologies",
+   "aliases": [
+    "BWXT"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Авиация, космос и оборона",
+   "sectors": [
+    "Авиация, космос и оборона"
+   ],
+   "industries": [],
+   "founded": 1867,
+   "exchange": "NYSE",
+   "ticker": "BWXT",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Линчберг"
+   ],
+   "popularity": 6,
+   "level": "эксперт",
+   "idx": [
+    "SP400"
+   ],
+   "card": {
+    "hq_ru": "Линчберг",
+    "hq_en": "Lynchburg"
+   },
+   "source": "https://www.wikidata.org/wiki/Q4836852",
+   "revenue_usd": 3198425000,
+   "revenue_date": "2025-12-31",
+   "sector_group": "Промышленность",
+   "notes": [
+    "сектор взят из таблицы индекса: Aerospace & Defense",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP400)"
+   ],
+   "sec": {
+    "cik": "0001486957",
+    "revenue_usd": 3198425000,
+    "net_income_usd": 328945000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001486957"
+   },
+   "revenue_source": "SEC"
+  },
+  {
    "id": "Q4856124",
    "name": "Bank of Hawaii",
    "name_ru": null,
@@ -121700,6 +122608,47 @@
    "revenue_usd": 7863422000,
    "revenue_date": "2026-05-31",
    "revenue_source": "SEC"
+  },
+  {
+   "id": "Q48801091",
+   "name": "Constellation Software",
+   "name_ru": null,
+   "aliases": [
+    "CNSWF",
+    "CSU"
+   ],
+   "country": "Канада",
+   "region": "Северная Америка",
+   "sector": "Программы и облачные сервисы",
+   "sectors": [
+    "Программы и облачные сервисы"
+   ],
+   "industries": [
+    "IT service management"
+   ],
+   "founded": 1995,
+   "exchange": "Торонто",
+   "ticker": "CSU",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Торонто"
+   ],
+   "popularity": 6,
+   "level": "эксперт",
+   "idx": [
+    "TSX60"
+   ],
+   "card": {
+    "hq_ru": "Торонто",
+    "hq_en": "Toronto"
+   },
+   "source": "https://www.wikidata.org/wiki/Q48801091",
+   "sector_group": "Технологии",
+   "notes": [
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (TSX60)"
+   ]
   },
   {
    "id": "Q5082076",
@@ -122865,7 +123814,54 @@
    "market_cap_stale": true,
    "sector_group": "Здоровье",
    "notes": [
-    "в Wikidata несколько годов основания (1975, 1997) — взят ранний",
+    "в Wikidata несколько годов (1975, 1997) — взят год из карточки Википедии: 1975",
+    "добавлена из индекса (ASX200)"
+   ]
+  },
+  {
+   "id": "Q6819305",
+   "name": "Meridian Energy",
+   "name_ru": null,
+   "aliases": [
+    "MERIDIAN ENERGY LIMITED",
+    "MEZ",
+    "Meridian Energy Limited"
+   ],
+   "country": "Новая Зеландия",
+   "region": "Австралия и Океания",
+   "sector": "Электроэнергетика",
+   "sectors": [
+    "Электроэнергетика"
+   ],
+   "industries": [
+    "electric power industry",
+    "trade of electricity"
+   ],
+   "founded": 1998,
+   "exchange": "Сидней",
+   "ticker": "MEZ",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Веллингтон"
+   ],
+   "popularity": 6,
+   "level": "эксперт",
+   "idx": [
+    "ASX200"
+   ],
+   "card": {
+    "hq_ru": "Веллингтон",
+    "hq_en": "Wellington"
+   },
+   "source": "https://www.wikidata.org/wiki/Q6819305",
+   "market_cap_usd": 7655146602,
+   "market_cap_date": "2021-11-18",
+   "market_cap_currency": "AUD",
+   "market_cap_stale": true,
+   "sector_group": "Энергетика и сырьё",
+   "notes": [
+    "год основания взят из карточки Википедии",
     "добавлена из индекса (ASX200)"
    ]
   },
@@ -124103,6 +125099,51 @@
    "revenue_source": "SEC"
   },
   {
+   "id": "Q104842834",
+   "name": "Avantor",
+   "name_ru": "Avantor",
+   "aliases": [
+    "AVTR"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Биотехнологии",
+   "sectors": [
+    "Биотехнологии"
+   ],
+   "industries": [],
+   "founded": 1904,
+   "exchange": "NYSE",
+   "ticker": "AVTR",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 5,
+   "level": "эксперт",
+   "idx": [
+    "SP400"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q104842834",
+   "sector_group": "Здоровье",
+   "notes": [
+    "страны в Wikidata нет — взята страна индекса",
+    "сектор взят из таблицы индекса: Life Sciences Tools & Services",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP400)"
+   ],
+   "sec": {
+    "cik": "0001722482",
+    "revenue_usd": 6552200000,
+    "net_income_usd": -530200000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001722482"
+   },
+   "revenue_usd": 6552200000,
+   "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
+  },
+  {
    "id": "Q105222736",
    "name": "Shift4 Payments",
    "name_ru": "Shift4 Payments",
@@ -124154,6 +125195,57 @@
    },
    "revenue_usd": 4180000000,
    "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
+  },
+  {
+   "id": "Q109539474",
+   "name": "TD SYNNEX",
+   "name_ru": null,
+   "aliases": [
+    "SNX"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Электроника и компьютеры",
+   "sectors": [
+    "Электроника и компьютеры"
+   ],
+   "industries": [
+    "IT service management"
+   ],
+   "founded": 2021,
+   "exchange": "NYSE",
+   "ticker": "SNX",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Фримонт"
+   ],
+   "popularity": 5,
+   "level": "эксперт",
+   "idx": [
+    "SP400"
+   ],
+   "card": {
+    "hq_ru": "Фримонт",
+    "hq_en": "Fremont"
+   },
+   "source": "https://www.wikidata.org/wiki/Q109539474",
+   "sector_group": "Технологии",
+   "notes": [
+    "сектор по таблице индекса (Technology Distributors) вместо Wikidata (Программы и облачные сервисы)",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP400)"
+   ],
+   "sec": {
+    "cik": "0001177394",
+    "revenue_usd": 62508086000,
+    "net_income_usd": 827660000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001177394"
+   },
+   "revenue_usd": 62508086000,
+   "revenue_date": "2025-11-30",
    "revenue_source": "SEC"
   },
   {
@@ -124292,6 +125384,48 @@
    "notes": [
     "сектор взят из таблицы индекса: Application Software",
     "добавлена из индекса (SP600)"
+   ]
+  },
+  {
+   "id": "Q133824445",
+   "name": "Brookfield Asset Management",
+   "name_ru": null,
+   "aliases": [],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Инвестиции и биржи",
+   "sectors": [
+    "Инвестиции и биржи"
+   ],
+   "industries": [],
+   "founded": 2022,
+   "exchange": "Торонто",
+   "ticker": "BAM",
+   "founders": [],
+   "ceo": [
+    "Connor Teskey"
+   ],
+   "hq": [
+    "Нью-Йорк"
+   ],
+   "popularity": 5,
+   "level": "эксперт",
+   "idx": [
+    "TSX60"
+   ],
+   "card": {
+    "hq_ru": "Нью-Йорк",
+    "hq_en": "New York",
+    "ceo_ru": "Connor Teskey",
+    "ceo_en": "Connor Teskey"
+   },
+   "source": "https://www.wikidata.org/wiki/Q133824445",
+   "sector_group": "Финансы",
+   "notes": [
+    "сектор взят из таблицы индекса: Financial Services",
+    "год основания взят из карточки Википедии",
+    "биржа — основная биржа страны индекса",
+    "добавлена из индекса (TSX60)"
    ]
   },
   {
@@ -124782,6 +125916,51 @@
    },
    "revenue_usd": 1327623000,
    "revenue_date": "2026-10-02",
+   "revenue_source": "SEC"
+  },
+  {
+   "id": "Q17152633",
+   "name": "Life360",
+   "name_ru": null,
+   "aliases": [],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Программы и облачные сервисы",
+   "sectors": [
+    "Программы и облачные сервисы"
+   ],
+   "industries": [],
+   "founded": 2007,
+   "exchange": "NASDAQ",
+   "ticker": "LIF",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 5,
+   "level": "эксперт",
+   "idx": [
+    "ASX200",
+    "SP600"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q17152633",
+   "sector_group": "Технологии",
+   "notes": [
+    "страны в Wikidata нет — взята страна индекса",
+    "сектор определён по типу объекта в Wikidata: software, Wikipedia overview article, Wikidata item that needs to be split",
+    "год основания взят из карточки Википедии",
+    "биржа взята из SEC по тикеру индекса",
+    "добавлена из индекса (ASX200, SP600)"
+   ],
+   "sec": {
+    "cik": "0001581760",
+    "revenue_usd": 489481000,
+    "net_income_usd": 150832000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001581760"
+   },
+   "revenue_usd": 489481000,
+   "revenue_date": "2025-12-31",
    "revenue_source": "SEC"
   },
   {
@@ -125860,6 +127039,54 @@
    "revenue_source": "SEC"
   },
   {
+   "id": "Q29025524",
+   "name": "Reece",
+   "name_ru": null,
+   "aliases": [
+    "REECE LIMITED",
+    "REH",
+    "Reece Group",
+    "Reece LTD",
+    "Reece Limited"
+   ],
+   "country": "Австралия",
+   "region": "Австралия и Океания",
+   "sector": "Розничные сети",
+   "sectors": [
+    "Розничные сети"
+   ],
+   "industries": [
+    "retail"
+   ],
+   "founded": 1920,
+   "exchange": "Сидней",
+   "ticker": "REH",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Мельбурн"
+   ],
+   "popularity": 5,
+   "level": "эксперт",
+   "idx": [
+    "ASX200"
+   ],
+   "card": {
+    "hq_ru": "Мельбурн",
+    "hq_en": "Melbourne"
+   },
+   "source": "https://www.wikidata.org/wiki/Q29025524",
+   "market_cap_usd": 9514317539,
+   "market_cap_date": "2021-11-18",
+   "market_cap_currency": "AUD",
+   "market_cap_stale": true,
+   "sector_group": "Торговля",
+   "notes": [
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (ASX200)"
+   ]
+  },
+  {
    "id": "Q2909088",
    "name": "Boise Cascade",
    "name_ru": null,
@@ -125942,7 +127169,7 @@
    "sector_group": "Технологии",
    "notes": [
     "сектор взят из таблицы индекса: Semiconductors",
-    "в Wikidata несколько годов основания (1988, 1998) — взят ранний",
+    "в Wikidata несколько годов (1988, 1998) — взят год из карточки Википедии: 1988",
     "биржа взята из SEC по тикеру индекса",
     "добавлена из индекса (SP600)"
    ],
@@ -125954,6 +127181,54 @@
     "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000833640"
    },
    "revenue_usd": 443504000,
+   "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
+  },
+  {
+   "id": "Q30283915",
+   "name": "MKS Instruments",
+   "name_ru": "MKS Instruments",
+   "aliases": [],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Полупроводники",
+   "sectors": [
+    "Полупроводники"
+   ],
+   "industries": [],
+   "founded": 1961,
+   "exchange": "NASDAQ",
+   "ticker": "MKSI",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Андовер"
+   ],
+   "popularity": 5,
+   "level": "эксперт",
+   "idx": [
+    "SP400"
+   ],
+   "card": {
+    "hq_ru": "Андовер",
+    "hq_en": "Andover"
+   },
+   "source": "https://www.wikidata.org/wiki/Q30283915",
+   "sector_group": "Технологии",
+   "notes": [
+    "сектор взят из таблицы индекса: Semiconductor Materials & Equipment",
+    "год основания взят из карточки Википедии",
+    "биржа взята из SEC по тикеру индекса",
+    "добавлена из индекса (SP400)"
+   ],
+   "sec": {
+    "cik": "0001049502",
+    "revenue_usd": 3931000000,
+    "net_income_usd": 295000000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001049502"
+   },
+   "revenue_usd": 3931000000,
    "revenue_date": "2025-12-31",
    "revenue_source": "SEC"
   },
@@ -129738,6 +131013,51 @@
    "revenue_source": "SEC"
   },
   {
+   "id": "Q106238038",
+   "name": "Western Alliance Bancorporation",
+   "name_ru": null,
+   "aliases": [
+    "WAL"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Банки",
+   "sectors": [
+    "Банки"
+   ],
+   "industries": [
+    "bank"
+   ],
+   "founded": 1994,
+   "exchange": "NYSE",
+   "ticker": "WAL",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 4,
+   "level": "эксперт",
+   "idx": [
+    "SP400"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q106238038",
+   "sector_group": "Финансы",
+   "notes": [
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP400)"
+   ],
+   "sec": {
+    "cik": "0001212545",
+    "revenue_usd": 135800000,
+    "net_income_usd": 969000000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001212545"
+   },
+   "revenue_usd": 135800000,
+   "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
+  },
+  {
    "id": "Q1128439",
    "name": "Contact Energy",
    "name_ru": null,
@@ -129781,6 +131101,58 @@
    "notes": [
     "добавлена из индекса (ASX200)"
    ]
+  },
+  {
+   "id": "Q125030348",
+   "name": "Celsius",
+   "name_ru": null,
+   "aliases": [
+    "Celsius Holdings",
+    "Celsius Holdings, Inc."
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Напитки",
+   "sectors": [
+    "Напитки"
+   ],
+   "industries": [
+    "beverage industry"
+   ],
+   "founded": 2004,
+   "exchange": "NASDAQ",
+   "ticker": "CELH",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Бока-Ратон"
+   ],
+   "popularity": 4,
+   "level": "эксперт",
+   "idx": [
+    "SP400"
+   ],
+   "card": {
+    "hq_ru": "Бока-Ратон",
+    "hq_en": "Boca Raton"
+   },
+   "source": "https://www.wikidata.org/wiki/Q125030348",
+   "sector_group": "Потребительские товары",
+   "notes": [
+    "год основания взят из карточки Википедии",
+    "биржа взята из SEC по тикеру индекса",
+    "добавлена из индекса (SP400)"
+   ],
+   "sec": {
+    "cik": "0001341766",
+    "revenue_usd": 2515269000,
+    "net_income_usd": 107999000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001341766"
+   },
+   "revenue_usd": 2515269000,
+   "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
   },
   {
    "id": "Q1369955",
@@ -131124,7 +132496,7 @@
    "sector_group": "Промышленность",
    "notes": [
     "сектор по таблице индекса (Industrial Machinery & Supplies & Components) вместо Wikidata (Электроника и компьютеры)",
-    "в Wikidata несколько годов основания (1888, 1905) — взят ранний",
+    "в Wikidata несколько годов (1888, 1905) — взят год из карточки Википедии: 1888",
     "добавлена из индекса (SP500)"
    ],
    "sec": {
@@ -131443,6 +132815,48 @@
    "revenue_usd": 1518300000,
    "revenue_date": "2026-06-27",
    "revenue_source": "SEC"
+  },
+  {
+   "id": "Q30693638",
+   "name": "Medical Properties Trust",
+   "name_ru": null,
+   "aliases": [
+    "MPW",
+    "Medical Properties Trust, Inc"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Недвижимость",
+   "sectors": [
+    "Недвижимость"
+   ],
+   "industries": [
+    "real estate investment trust"
+   ],
+   "founded": 2003,
+   "exchange": "NYSE",
+   "ticker": "MPW",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Бирмингем"
+   ],
+   "popularity": 4,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {
+    "hq_ru": "Бирмингем",
+    "hq_en": "Birmingham"
+   },
+   "source": "https://www.wikidata.org/wiki/Q30693638",
+   "sector_group": "Финансы",
+   "notes": [
+    "сектор по таблице индекса (Health Care REITs) вместо Wikidata (Инвестиции и биржи)",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP600)"
+   ]
   },
   {
    "id": "Q4041316",
@@ -132503,6 +133917,50 @@
    "revenue_source": "SEC"
   },
   {
+   "id": "Q5329659",
+   "name": "East West Bancorp",
+   "name_ru": null,
+   "aliases": [
+    "EWBC"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Банки",
+   "sectors": [
+    "Банки"
+   ],
+   "industries": [],
+   "founded": 1998,
+   "exchange": "NASDAQ",
+   "ticker": "EWBC",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 4,
+   "level": "эксперт",
+   "idx": [
+    "SP400"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q5329659",
+   "sector_group": "Финансы",
+   "notes": [
+    "сектор взят из таблицы индекса: Regional Banks",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP400)"
+   ],
+   "sec": {
+    "cik": "0001069157",
+    "revenue_usd": 55316000,
+    "net_income_usd": 1325188000,
+    "fiscal_year": 2019,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001069157"
+   },
+   "revenue_usd": 55316000,
+   "revenue_date": "2019-12-31",
+   "revenue_source": "SEC"
+  },
+  {
    "id": "Q5370289",
    "name": "EMCOR",
    "name_ru": null,
@@ -133146,7 +134604,7 @@
     "Электроника и компьютеры"
    ],
    "industries": [],
-   "founded": 1972,
+   "founded": 1977,
    "exchange": "NASDAQ",
    "ticker": "ITRI",
    "founders": [],
@@ -133167,7 +134625,7 @@
    "sector_group": "Технологии",
    "notes": [
     "сектор взят из таблицы индекса: Electronic Equipment & Instruments",
-    "в Wikidata несколько годов основания (1972, 1977) — взят ранний",
+    "в Wikidata несколько годов (1972, 1977) — взят год из карточки Википедии: 1977",
     "добавлена из индекса (SP600)"
    ],
    "sec": {
@@ -133228,6 +134686,108 @@
     "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000932696"
    },
    "revenue_usd": 8247180000,
+   "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
+  },
+  {
+   "id": "Q6545004",
+   "name": "Life Time",
+   "name_ru": null,
+   "aliases": [
+    "LTM",
+    "Life Time Athletic",
+    "Life Time Fitness",
+    "Lifetime Fitness"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Туризм и отели",
+   "sectors": [
+    "Туризм и отели"
+   ],
+   "industries": [],
+   "founded": 1990,
+   "exchange": "NYSE",
+   "ticker": "LTM",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Иден-Прери",
+    "Шанхассен"
+   ],
+   "popularity": 4,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {
+    "hq_ru": "Иден-Прери",
+    "hq_en": "Eden Prairie"
+   },
+   "source": "https://www.wikidata.org/wiki/Q6545004",
+   "sector_group": "Транспорт",
+   "notes": [
+    "сектор определён по типу объекта в Wikidata: public company, health club, business",
+    "сектор по таблице индекса (Leisure Facilities) вместо Wikidata (Медтехника и клиники)",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP600)"
+   ],
+   "sec": {
+    "cik": "0001047716",
+    "revenue_usd": null,
+    "net_income_usd": null,
+    "fiscal_year": null,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001047716"
+   }
+  },
+  {
+   "id": "Q6715200",
+   "name": "MDU Resources",
+   "name_ru": null,
+   "aliases": [
+    "MDU",
+    "Montana-Dakota Utilities"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Строительство и материалы",
+   "sectors": [
+    "Строительство и материалы"
+   ],
+   "industries": [],
+   "founded": 1924,
+   "exchange": "NYSE",
+   "ticker": "MDU",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Бисмарк"
+   ],
+   "popularity": 4,
+   "level": "эксперт",
+   "idx": [
+    "SP400",
+    "SP600"
+   ],
+   "card": {
+    "hq_ru": "Бисмарк",
+    "hq_en": "Bismarck"
+   },
+   "source": "https://www.wikidata.org/wiki/Q6715200",
+   "sector_group": "Промышленность",
+   "notes": [
+    "сектор взят из таблицы индекса: Construction Materials",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP400, SP600)"
+   ],
+   "sec": {
+    "cik": "0000067716",
+    "revenue_usd": 1875066000,
+    "net_income_usd": 190395000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000067716"
+   },
+   "revenue_usd": 1875066000,
    "revenue_date": "2025-12-31",
    "revenue_source": "SEC"
   },
@@ -134350,7 +135910,7 @@
    "sector_group": "Энергетика и сырьё",
    "notes": [
     "сектор взят из таблицы индекса: Oil & Gas Storage & Transportation",
-    "год основания взят из таблицы индекса",
+    "год основания взят из карточки Википедии",
     "добавлена из индекса (SP500)"
    ],
    "sec": {
@@ -134469,6 +136029,60 @@
    },
    "revenue_usd": 7143258000,
    "revenue_date": "2018-10-31",
+   "revenue_source": "SEC"
+  },
+  {
+   "id": "Q7945867",
+   "name": "W. P. Carey",
+   "name_ru": null,
+   "aliases": [
+    "W. P. Carey & Co.",
+    "WPC"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Недвижимость",
+   "sectors": [
+    "Недвижимость"
+   ],
+   "industries": [
+    "real estate investment trust"
+   ],
+   "founded": 1973,
+   "exchange": "NYSE",
+   "ticker": "WPC",
+   "founders": [
+    "William P. Carey"
+   ],
+   "ceo": [],
+   "hq": [
+    "Нью-Йорк"
+   ],
+   "popularity": 4,
+   "level": "эксперт",
+   "idx": [
+    "SP400"
+   ],
+   "card": {
+    "hq_ru": "Нью-Йорк",
+    "hq_en": "New York City"
+   },
+   "source": "https://www.wikidata.org/wiki/Q7945867",
+   "sector_group": "Финансы",
+   "notes": [
+    "сектор по таблице индекса (Diversified REITs) вместо Wikidata (Инвестиции и биржи)",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP400)"
+   ],
+   "sec": {
+    "cik": "0001025378",
+    "revenue_usd": 1716485000,
+    "net_income_usd": 466359000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001025378"
+   },
+   "revenue_usd": 1716485000,
+   "revenue_date": "2025-12-31",
    "revenue_source": "SEC"
   },
   {
@@ -134664,6 +136278,165 @@
    "revenue_usd": 17738000000,
    "revenue_date": "2025-12-31",
    "revenue_source": "SEC"
+  },
+  {
+   "id": "Q106238955",
+   "name": "Northern Star Resources",
+   "name_ru": "Northern Star Resources",
+   "aliases": [
+    "NST",
+    "Northern Star Resources LTD",
+    "Northern Star Resources Limited"
+   ],
+   "country": "Австралия",
+   "region": "Австралия и Океания",
+   "sector": "Металлы и добыча",
+   "sectors": [
+    "Металлы и добыча"
+   ],
+   "industries": [
+    "mining"
+   ],
+   "founded": 2003,
+   "exchange": "Сидней",
+   "ticker": "NST",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 3,
+   "level": "эксперт",
+   "idx": [
+    "ASX200"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q106238955",
+   "market_cap_usd": 7999508639,
+   "market_cap_date": "2021-11-18",
+   "market_cap_currency": "AUD",
+   "market_cap_stale": true,
+   "sector_group": "Энергетика и сырьё",
+   "notes": [
+    "страны в Wikidata нет — взята страна индекса",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (ASX200)"
+   ]
+  },
+  {
+   "id": "Q106298409",
+   "name": "Lovisa",
+   "name_ru": null,
+   "aliases": [
+    "LOV",
+    "LOVISA HOLDINGS LIMITED",
+    "Lovisa Holdings Limited"
+   ],
+   "country": "Австралия",
+   "region": "Австралия и Океания",
+   "sector": "Розничные сети",
+   "sectors": [
+    "Розничные сети"
+   ],
+   "industries": [
+    "retail"
+   ],
+   "founded": 2010,
+   "exchange": "Сидней",
+   "ticker": "LOV",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 3,
+   "level": "эксперт",
+   "idx": [
+    "ASX200"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q106298409",
+   "market_cap_usd": 1596285625,
+   "market_cap_date": "2021-11-18",
+   "market_cap_currency": "AUD",
+   "market_cap_stale": true,
+   "sector_group": "Торговля",
+   "notes": [
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (ASX200)"
+   ]
+  },
+  {
+   "id": "Q108541568",
+   "name": "Mineral Resources",
+   "name_ru": null,
+   "aliases": [
+    "MIN",
+    "Mineral Resources Limited"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Металлы и добыча",
+   "sectors": [
+    "Металлы и добыча"
+   ],
+   "industries": [
+    "mining"
+   ],
+   "founded": 2006,
+   "exchange": "Сидней",
+   "ticker": "MIN",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 3,
+   "level": "эксперт",
+   "idx": [
+    "ASX200"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q108541568",
+   "market_cap_usd": 5135973931,
+   "market_cap_date": "2021-11-18",
+   "market_cap_currency": "AUD",
+   "market_cap_stale": true,
+   "sector_group": "Энергетика и сырьё",
+   "notes": [
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (ASX200)"
+   ]
+  },
+  {
+   "id": "Q109743452",
+   "name": "Zip Co",
+   "name_ru": null,
+   "aliases": [
+    "ZIP",
+    "Zip Co Limited"
+   ],
+   "country": "Австралия",
+   "region": "Австралия и Океания",
+   "sector": "Платежи и финтех",
+   "sectors": [
+    "Платежи и финтех"
+   ],
+   "industries": [
+    "fintech"
+   ],
+   "founded": 2013,
+   "exchange": "Сидней",
+   "ticker": "ZIP",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 3,
+   "level": "эксперт",
+   "idx": [
+    "ASX200"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q109743452",
+   "sector_group": "Финансы",
+   "notes": [
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (ASX200)"
+   ]
   },
   {
    "id": "Q110394068",
@@ -134995,7 +136768,7 @@
    "sector_group": "Промышленность",
    "notes": [
     "сектор взят из таблицы индекса: Electrical Components & Equipment",
-    "в Wikidata несколько годов основания (1999, 2000) — взят ранний",
+    "в Wikidata несколько годов (1999, 2000) — взят год из карточки Википедии: 1999",
     "добавлена из индекса (SP400)"
    ],
    "sec": {
@@ -135869,6 +137642,58 @@
    "revenue_source": "SEC"
   },
   {
+   "id": "Q28407181",
+   "name": "Acadia Healthcare",
+   "name_ru": null,
+   "aliases": [
+    "ACHC",
+    "Acadia Healthcare Company",
+    "Acadia Healthcare Company, Inc."
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Медтехника и клиники",
+   "sectors": [
+    "Медтехника и клиники"
+   ],
+   "industries": [
+    "health care"
+   ],
+   "founded": 2005,
+   "exchange": "NASDAQ",
+   "ticker": "ACHC",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Франклин"
+   ],
+   "popularity": 3,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {
+    "hq_ru": "Франклин",
+    "hq_en": "Franklin"
+   },
+   "source": "https://www.wikidata.org/wiki/Q28407181",
+   "sector_group": "Здоровье",
+   "notes": [
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP600)"
+   ],
+   "sec": {
+    "cik": "0001520697",
+    "revenue_usd": 3312769000,
+    "net_income_usd": -1102772000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001520697"
+   },
+   "revenue_usd": 3312769000,
+   "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
+  },
+  {
    "id": "Q28446528",
    "name": "Renasant Bank",
    "name_ru": null,
@@ -136246,6 +138071,97 @@
    "revenue_source": "SEC"
   },
   {
+   "id": "Q39052929",
+   "name": "Brighthouse Financial",
+   "name_ru": "Brighthouse Financial",
+   "aliases": [
+    "BHF"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Страхование",
+   "sectors": [
+    "Страхование"
+   ],
+   "industries": [
+    "insurance"
+   ],
+   "founded": 2017,
+   "exchange": "NASDAQ",
+   "ticker": "BHF",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 3,
+   "level": "эксперт",
+   "idx": [
+    "SP400"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q39052929",
+   "sector_group": "Финансы",
+   "notes": [
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP400)"
+   ],
+   "sec": {
+    "cik": "0001685040",
+    "revenue_usd": 6766000000,
+    "net_income_usd": 433000000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001685040"
+   },
+   "revenue_usd": 6766000000,
+   "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
+  },
+  {
+   "id": "Q39052992",
+   "name": "Liquidity Services",
+   "name_ru": null,
+   "aliases": [],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Бизнес-услуги",
+   "sectors": [
+    "Бизнес-услуги"
+   ],
+   "industries": [],
+   "founded": 1999,
+   "exchange": "NASDAQ",
+   "ticker": "LQDT",
+   "founders": [
+    "Bill Angrick"
+   ],
+   "ceo": [],
+   "hq": [],
+   "popularity": 3,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q39052992",
+   "sector_group": "Промышленность",
+   "notes": [
+    "страны в Wikidata нет — взята страна индекса",
+    "сектор взят из таблицы индекса: Diversified Support Services",
+    "год основания взят из карточки Википедии",
+    "биржа взята из SEC по тикеру индекса",
+    "добавлена из индекса (SP600)"
+   ],
+   "sec": {
+    "cik": "0001235468",
+    "revenue_usd": 477914000,
+    "net_income_usd": 37298000,
+    "fiscal_year": 2026,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001235468"
+   },
+   "revenue_usd": 477914000,
+   "revenue_date": "2026-09-30",
+   "revenue_source": "SEC"
+  },
+  {
    "id": "Q41590812",
    "name": "Artisan Partners",
    "name_ru": null,
@@ -136489,6 +138405,105 @@
     "fiscal_year": 2025,
     "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001035443"
    }
+  },
+  {
+   "id": "Q4875704",
+   "name": "Beach Energy",
+   "name_ru": null,
+   "aliases": [
+    "BEACH ENERGY LIMITED",
+    "BEPTF",
+    "BPT"
+   ],
+   "country": "Австралия",
+   "region": "Австралия и Океания",
+   "sector": "Нефть и газ",
+   "sectors": [
+    "Нефть и газ"
+   ],
+   "industries": [
+    "petroleum industry"
+   ],
+   "founded": 1961,
+   "exchange": "Сидней",
+   "ticker": "BPT",
+   "founders": [
+    "Реджинальд Клауд Спригг"
+   ],
+   "ceo": [],
+   "hq": [],
+   "popularity": 3,
+   "level": "эксперт",
+   "idx": [
+    "ASX200"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q4875704",
+   "market_cap_usd": 1896185620,
+   "market_cap_date": "2021-11-18",
+   "market_cap_currency": "AUD",
+   "market_cap_stale": true,
+   "sector_group": "Энергетика и сырьё",
+   "notes": [
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (ASX200)"
+   ]
+  },
+  {
+   "id": "Q4967421",
+   "name": "Bright Horizons",
+   "name_ru": null,
+   "aliases": [
+    "BFAM",
+    "Bright Horizons Family Solutions",
+    "Bright Horizons, LLC"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Розничные сети",
+   "sectors": [
+    "Розничные сети"
+   ],
+   "industries": [
+    "child care"
+   ],
+   "founded": 1986,
+   "exchange": "NYSE",
+   "ticker": "BFAM",
+   "founders": [
+    "Linda A. Mason",
+    "Roger H. Brown"
+   ],
+   "ceo": [],
+   "hq": [
+    "Уотертаун"
+   ],
+   "popularity": 3,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {
+    "hq_ru": "Уотертаун",
+    "hq_en": "Watertown"
+   },
+   "source": "https://www.wikidata.org/wiki/Q4967421",
+   "sector_group": "Торговля",
+   "notes": [
+    "сектор определён по типу объекта в Wikidata: retail chain, public company, enterprise",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP600)"
+   ],
+   "sec": {
+    "cik": "0001437578",
+    "revenue_usd": 2933607000,
+    "net_income_usd": 193116000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001437578"
+   },
+   "revenue_usd": 2933607000,
+   "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
   },
   {
    "id": "Q4972280",
@@ -136987,6 +139002,53 @@
    ]
   },
   {
+   "id": "Q55075186",
+   "name": "Park Hotels & Resorts",
+   "name_ru": null,
+   "aliases": [
+    "PK"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Недвижимость",
+   "sectors": [
+    "Недвижимость"
+   ],
+   "industries": [
+    "hospitality industry"
+   ],
+   "founded": 2017,
+   "exchange": "NYSE",
+   "ticker": "PK",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 3,
+   "level": "эксперт",
+   "idx": [
+    "SP400"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q55075186",
+   "sector_group": "Финансы",
+   "notes": [
+    "тип объекта в Wikidata странный (real estate investment trust), но компания входит в индекс",
+    "сектор по таблице индекса (Hotel & Resort REITs) вместо Wikidata (Туризм и отели)",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP400)"
+   ],
+   "sec": {
+    "cik": "0001617406",
+    "revenue_usd": 2541000000,
+    "net_income_usd": -283000000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001617406"
+   },
+   "revenue_usd": 2541000000,
+   "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
+  },
+  {
    "id": "Q55622230",
    "name": "MarketAxess",
    "name_ru": null,
@@ -137036,6 +139098,93 @@
    },
    "revenue_usd": 846268000,
    "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
+  },
+  {
+   "id": "Q56064089",
+   "name": "Pilbara Minerals",
+   "name_ru": "Pilbara Minerals",
+   "aliases": [
+    "PILBARA MINERALS LIMITED",
+    "PLS"
+   ],
+   "country": "Австралия",
+   "region": "Австралия и Океания",
+   "sector": "Металлы и добыча",
+   "sectors": [
+    "Металлы и добыча"
+   ],
+   "industries": [
+    "mining"
+   ],
+   "founded": 2013,
+   "exchange": "Сидней",
+   "ticker": "PLS",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 3,
+   "level": "эксперт",
+   "idx": [
+    "ASX200"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q56064089",
+   "market_cap_usd": 4745283502,
+   "market_cap_date": "2021-11-18",
+   "market_cap_currency": "AUD",
+   "market_cap_stale": true,
+   "sector_group": "Энергетика и сырьё",
+   "notes": [
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (ASX200)"
+   ]
+  },
+  {
+   "id": "Q56280964",
+   "name": "Floor & Decor",
+   "name_ru": null,
+   "aliases": [
+    "FND",
+    "Floor and Decor"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Розничные сети",
+   "sectors": [
+    "Розничные сети"
+   ],
+   "industries": [
+    "retail"
+   ],
+   "founded": 2000,
+   "exchange": "NYSE",
+   "ticker": "FND",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 3,
+   "level": "эксперт",
+   "idx": [
+    "SP400"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q56280964",
+   "sector_group": "Торговля",
+   "notes": [
+    "страны в Wikidata нет — взята страна индекса",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP400)"
+   ],
+   "sec": {
+    "cik": "0001507079",
+    "revenue_usd": 4684088000,
+    "net_income_usd": 208647000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001507079"
+   },
+   "revenue_usd": 4684088000,
+   "revenue_date": "2025-12-25",
    "revenue_source": "SEC"
   },
   {
@@ -137137,6 +139286,100 @@
     "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000785161"
    },
    "revenue_usd": 5935200000,
+   "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
+  },
+  {
+   "id": "Q5696498",
+   "name": "Hecla Mining",
+   "name_ru": null,
+   "aliases": [
+    "HL"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Металлы и добыча",
+   "sectors": [
+    "Металлы и добыча"
+   ],
+   "industries": [
+    "mining"
+   ],
+   "founded": 1891,
+   "exchange": "NYSE",
+   "ticker": "HL",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Кёр-д’Ален"
+   ],
+   "popularity": 3,
+   "level": "эксперт",
+   "idx": [
+    "SP400"
+   ],
+   "card": {
+    "hq_ru": "Кёр-д’Ален",
+    "hq_en": "Coeur d'Alene"
+   },
+   "source": "https://www.wikidata.org/wiki/Q5696498",
+   "sector_group": "Энергетика и сырьё",
+   "notes": [
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP400)"
+   ],
+   "sec": {
+    "cik": "0000719413",
+    "revenue_usd": 645957000,
+    "net_income_usd": 321712000,
+    "fiscal_year": 2016,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000719413"
+   },
+   "revenue_usd": 645957000,
+   "revenue_date": "2016-12-31",
+   "revenue_source": "SEC"
+  },
+  {
+   "id": "Q5748967",
+   "name": "Hexcel",
+   "name_ru": null,
+   "aliases": [
+    "HXL"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Авиация, космос и оборона",
+   "sectors": [
+    "Авиация, космос и оборона"
+   ],
+   "industries": [],
+   "founded": 1948,
+   "exchange": "NYSE",
+   "ticker": "HXL",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 3,
+   "level": "эксперт",
+   "idx": [
+    "SP400"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q5748967",
+   "sector_group": "Промышленность",
+   "notes": [
+    "сектор взят из таблицы индекса: Aerospace & Defense",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP400)"
+   ],
+   "sec": {
+    "cik": "0000717605",
+    "revenue_usd": 1893900000,
+    "net_income_usd": 109400000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000717605"
+   },
+   "revenue_usd": 1893900000,
    "revenue_date": "2025-12-31",
    "revenue_source": "SEC"
   },
@@ -138792,6 +141035,57 @@
    "revenue_source": "SEC"
   },
   {
+   "id": "Q7974766",
+   "name": "Watsco",
+   "name_ru": null,
+   "aliases": [
+    "WSO"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Промышленное оборудование",
+   "sectors": [
+    "Промышленное оборудование"
+   ],
+   "industries": [
+    "heating, ventilation, and air conditioning"
+   ],
+   "founded": 1956,
+   "exchange": "NYSE",
+   "ticker": "WSO",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Майами"
+   ],
+   "popularity": 3,
+   "level": "эксперт",
+   "idx": [
+    "SP400"
+   ],
+   "card": {
+    "hq_ru": "Майами",
+    "hq_en": "Miami"
+   },
+   "source": "https://www.wikidata.org/wiki/Q7974766",
+   "sector_group": "Промышленность",
+   "notes": [
+    "сектор взят из таблицы индекса: Trading Companies & Distributors",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP400)"
+   ],
+   "sec": {
+    "cik": "0000105016",
+    "revenue_usd": 7239290000,
+    "net_income_usd": 496994000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000105016"
+   },
+   "revenue_usd": 7239290000,
+   "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
+  },
+  {
    "id": "Q7987107",
    "name": "Evergy",
    "name_ru": null,
@@ -138974,7 +141268,7 @@
    "notes": [
     "тип объекта в Wikidata странный (real estate investment trust), но компания входит в индекс",
     "сектор по таблице индекса (Single-Family Residential REITs) вместо Wikidata (Инвестиции и биржи)",
-    "год основания взят из таблицы индекса",
+    "год основания взят из карточки Википедии",
     "добавлена из индекса (SP500)"
    ],
    "sec": {
@@ -139171,6 +141465,55 @@
    "revenue_source": "SEC"
   },
   {
+   "id": "Q105563992",
+   "name": "MP Materials",
+   "name_ru": null,
+   "aliases": [
+    "MP"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Металлы и добыча",
+   "sectors": [
+    "Металлы и добыча"
+   ],
+   "industries": [],
+   "founded": 2017,
+   "exchange": "NYSE",
+   "ticker": "MP",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Лас-Вегас"
+   ],
+   "popularity": 2,
+   "level": "эксперт",
+   "idx": [
+    "SP400"
+   ],
+   "card": {
+    "hq_ru": "Лас-Вегас",
+    "hq_en": "Las Vegas"
+   },
+   "source": "https://www.wikidata.org/wiki/Q105563992",
+   "sector_group": "Энергетика и сырьё",
+   "notes": [
+    "сектор взят из таблицы индекса: Diversified Metals & Mining",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP400)"
+   ],
+   "sec": {
+    "cik": "0001801368",
+    "revenue_usd": 224441000,
+    "net_income_usd": -85874000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001801368"
+   },
+   "revenue_usd": 224441000,
+   "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
+  },
+  {
    "id": "Q106301368",
    "name": "Magellan Financial",
    "name_ru": null,
@@ -139261,6 +141604,131 @@
    "revenue_usd": 13825000000,
    "revenue_date": "2026-10-02",
    "revenue_source": "SEC"
+  },
+  {
+   "id": "Q107348258",
+   "name": "Endeavour",
+   "name_ru": null,
+   "aliases": [
+    "EDV",
+    "ENDEAVOUR GROUP LIMITED",
+    "Endeavour Group"
+   ],
+   "country": "Австралия",
+   "region": "Австралия и Океания",
+   "sector": "Розничные сети",
+   "sectors": [
+    "Розничные сети"
+   ],
+   "industries": [
+    "retail"
+   ],
+   "founded": 2019,
+   "exchange": "Сидней",
+   "ticker": "EDV",
+   "founders": [
+    "Woolworths Group"
+   ],
+   "ceo": [],
+   "hq": [],
+   "popularity": 2,
+   "level": "эксперт",
+   "idx": [
+    "ASX200"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q107348258",
+   "market_cap_usd": 8502976527,
+   "market_cap_date": "2021-11-18",
+   "market_cap_currency": "AUD",
+   "market_cap_stale": true,
+   "sector_group": "Торговля",
+   "notes": [
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (ASX200)"
+   ]
+  },
+  {
+   "id": "Q109298364",
+   "name": "ArcBest",
+   "name_ru": null,
+   "aliases": [],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Перевозки и логистика",
+   "sectors": [
+    "Перевозки и логистика"
+   ],
+   "industries": [],
+   "founded": 1966,
+   "exchange": "NASDAQ",
+   "ticker": "ARCB",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 2,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q109298364",
+   "sector_group": "Транспорт",
+   "notes": [
+    "страны в Wikidata нет — взята страна индекса",
+    "сектор взят из таблицы индекса: Cargo Ground Transportation",
+    "год основания взят из карточки Википедии",
+    "биржа взята из SEC по тикеру индекса",
+    "добавлена из индекса (SP600)"
+   ],
+   "sec": {
+    "cik": "0000894405",
+    "revenue_usd": 4010158000,
+    "net_income_usd": 60098000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000894405"
+   },
+   "revenue_usd": 4010158000,
+   "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
+  },
+  {
+   "id": "Q109625725",
+   "name": "EBOS GROUP LIMITED",
+   "name_ru": null,
+   "aliases": [
+    "EBO"
+   ],
+   "country": "Новая Зеландия",
+   "region": "Австралия и Океания",
+   "sector": "Медтехника и клиники",
+   "sectors": [
+    "Медтехника и клиники"
+   ],
+   "industries": [],
+   "founded": 1922,
+   "exchange": "Сидней",
+   "ticker": "EBO",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 2,
+   "level": "эксперт",
+   "idx": [
+    "ASX200"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q109625725",
+   "market_cap_usd": 3818910352,
+   "market_cap_date": "2021-11-18",
+   "market_cap_currency": "AUD",
+   "market_cap_stale": true,
+   "sector_group": "Здоровье",
+   "notes": [
+    "сектор взят из таблицы индекса: Healthcare",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (ASX200)"
+   ]
   },
   {
    "id": "Q109825187",
@@ -139354,6 +141822,86 @@
    }
   },
   {
+   "id": "Q112061872",
+   "name": "Tourmaline Oil",
+   "name_ru": null,
+   "aliases": [],
+   "country": "Канада",
+   "region": "Северная Америка",
+   "sector": "Нефть и газ",
+   "sectors": [
+    "Нефть и газ"
+   ],
+   "industries": [
+    "petroleum industry"
+   ],
+   "founded": 2008,
+   "exchange": "Торонто",
+   "ticker": "TOU",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 2,
+   "level": "эксперт",
+   "idx": [
+    "TSX60"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q112061872",
+   "sector_group": "Энергетика и сырьё",
+   "notes": [
+    "год основания взят из карточки Википедии",
+    "биржа — основная биржа страны индекса",
+    "добавлена из индекса (TSX60)"
+   ]
+  },
+  {
+   "id": "Q115803672",
+   "name": "Corebridge Financial",
+   "name_ru": null,
+   "aliases": [
+    "CRBG"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Банки",
+   "sectors": [
+    "Банки"
+   ],
+   "industries": [
+    "financial services"
+   ],
+   "founded": 1926,
+   "exchange": "NYSE",
+   "ticker": "CRBG",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 2,
+   "level": "эксперт",
+   "idx": [
+    "SP400"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q115803672",
+   "revenue_usd": 18481000000,
+   "revenue_date": "2025-12-31",
+   "sector_group": "Финансы",
+   "notes": [
+    "страны в Wikidata нет — взята страна индекса",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP400)"
+   ],
+   "sec": {
+    "cik": "0001889539",
+    "revenue_usd": 18481000000,
+    "net_income_usd": -366000000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001889539"
+   },
+   "revenue_source": "SEC"
+  },
+  {
    "id": "Q116233355",
    "name": "ADI Global Distribution",
    "name_ru": null,
@@ -139398,6 +141946,52 @@
     "fiscal_year": null,
     "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002105139"
    }
+  },
+  {
+   "id": "Q119844805",
+   "name": "Hamilton Lane",
+   "name_ru": null,
+   "aliases": [
+    "HLNE",
+    "Hamilton Lane Inc."
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Банки",
+   "sectors": [
+    "Банки"
+   ],
+   "industries": [],
+   "founded": 1991,
+   "exchange": "NASDAQ",
+   "ticker": "HLNE",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 2,
+   "level": "эксперт",
+   "idx": [
+    "SP400"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q119844805",
+   "sector_group": "Финансы",
+   "notes": [
+    "страны в Wikidata нет — взята страна индекса",
+    "сектор взят из таблицы индекса: Asset Management & Custody Banks",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP400)"
+   ],
+   "sec": {
+    "cik": "0001433642",
+    "revenue_usd": 758993000,
+    "net_income_usd": 249180000,
+    "fiscal_year": 2026,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001433642"
+   },
+   "revenue_usd": 758993000,
+   "revenue_date": "2026-03-31",
+   "revenue_source": "SEC"
   },
   {
    "id": "Q123269714",
@@ -139454,6 +142048,50 @@
    "revenue_source": "SEC"
   },
   {
+   "id": "Q125936376",
+   "name": "ACM Research",
+   "name_ru": null,
+   "aliases": [],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Полупроводники",
+   "sectors": [
+    "Полупроводники"
+   ],
+   "industries": [],
+   "founded": 1998,
+   "exchange": "NASDAQ",
+   "ticker": "ACMR",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 2,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q125936376",
+   "sector_group": "Технологии",
+   "notes": [
+    "страны в Wikidata нет — взята страна индекса",
+    "сектор взят из таблицы индекса: Semiconductor Materials & Equipment",
+    "год основания взят из карточки Википедии",
+    "биржа взята из SEC по тикеру индекса",
+    "добавлена из индекса (SP600)"
+   ],
+   "sec": {
+    "cik": "0001680062",
+    "revenue_usd": 901309000,
+    "net_income_usd": 94078000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001680062"
+   },
+   "revenue_usd": 901309000,
+   "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
+  },
+  {
    "id": "Q126166453",
    "name": "ARB 4×4 Accessories",
    "name_ru": null,
@@ -139488,6 +142126,182 @@
     "биржа — основная биржа страны индекса",
     "добавлена из индекса (ASX200)"
    ]
+  },
+  {
+   "id": "Q131686073",
+   "name": "Worthington Steel",
+   "name_ru": null,
+   "aliases": [],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Металлы и добыча",
+   "sectors": [
+    "Металлы и добыча"
+   ],
+   "industries": [],
+   "founded": 1955,
+   "exchange": "NYSE",
+   "ticker": "WS",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 2,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q131686073",
+   "sector_group": "Энергетика и сырьё",
+   "notes": [
+    "страны в Wikidata нет — взята страна индекса",
+    "сектор взят из таблицы индекса: Steel",
+    "год основания взят из карточки Википедии",
+    "биржа взята из SEC по тикеру индекса",
+    "добавлена из индекса (SP600)"
+   ],
+   "sec": {
+    "cik": "0001968487",
+    "revenue_usd": 3443800000,
+    "net_income_usd": 8500000,
+    "fiscal_year": 2026,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001968487"
+   },
+   "revenue_usd": 3443800000,
+   "revenue_date": "2026-05-31",
+   "revenue_source": "SEC"
+  },
+  {
+   "id": "Q136815592",
+   "name": "Heartland Express",
+   "name_ru": null,
+   "aliases": [
+    "HTDL",
+    "Heartland Express, Inc."
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Перевозки и логистика",
+   "sectors": [
+    "Перевозки и логистика"
+   ],
+   "industries": [],
+   "founded": 1978,
+   "exchange": "NASDAQ",
+   "ticker": "HTDL",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Норт-Либерти"
+   ],
+   "popularity": 2,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {
+    "hq_ru": "Норт-Либерти",
+    "hq_en": "North Liberty"
+   },
+   "source": "https://www.wikidata.org/wiki/Q136815592",
+   "sector_group": "Транспорт",
+   "notes": [
+    "сектор взят из таблицы индекса: Cargo Ground Transportation",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP600)"
+   ]
+  },
+  {
+   "id": "Q137009694",
+   "name": "Marten Transport",
+   "name_ru": null,
+   "aliases": [
+    "MRTN"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Перевозки и логистика",
+   "sectors": [
+    "Перевозки и логистика"
+   ],
+   "industries": [],
+   "founded": 1946,
+   "exchange": "NASDAQ",
+   "ticker": "MRTN",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Mondovi"
+   ],
+   "popularity": 2,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {
+    "hq_ru": "Mondovi",
+    "hq_en": "Mondovi"
+   },
+   "source": "https://www.wikidata.org/wiki/Q137009694",
+   "sector_group": "Транспорт",
+   "notes": [
+    "сектор взят из таблицы индекса: Cargo Ground Transportation",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP600)"
+   ],
+   "sec": {
+    "cik": "0000799167",
+    "revenue_usd": 1131455000,
+    "net_income_usd": 17444000,
+    "fiscal_year": 2023,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000799167"
+   },
+   "revenue_usd": 1131455000,
+   "revenue_date": "2023-12-31",
+   "revenue_source": "SEC"
+  },
+  {
+   "id": "Q137115400",
+   "name": "Solstice Advanced Materials",
+   "name_ru": null,
+   "aliases": [],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Химия и удобрения",
+   "sectors": [
+    "Химия и удобрения"
+   ],
+   "industries": [],
+   "founded": 2025,
+   "exchange": "NASDAQ",
+   "ticker": "SOLS",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 2,
+   "level": "эксперт",
+   "idx": [
+    "SP400"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q137115400",
+   "sector_group": "Энергетика и сырьё",
+   "notes": [
+    "сектор взят из таблицы индекса: Specialty Chemicals",
+    "год основания взят из карточки Википедии",
+    "биржа взята из SEC по тикеру индекса",
+    "добавлена из индекса (SP400)"
+   ],
+   "sec": {
+    "cik": "0002064953",
+    "revenue_usd": 3886000000,
+    "net_income_usd": 237000000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002064953"
+   },
+   "revenue_usd": 3886000000,
+   "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
   },
   {
    "id": "Q15109910",
@@ -141246,6 +144060,102 @@
    "revenue_source": "SEC"
   },
   {
+   "id": "Q4727688",
+   "name": "Alkermes",
+   "name_ru": null,
+   "aliases": [
+    "ALKS"
+   ],
+   "country": "Ирландия",
+   "region": "Европа",
+   "sector": "Фармацевтика",
+   "sectors": [
+    "Фармацевтика"
+   ],
+   "industries": [
+    "pharmaceutical industry"
+   ],
+   "founded": 1987,
+   "exchange": "NASDAQ",
+   "ticker": "ALKS",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Дублин"
+   ],
+   "popularity": 2,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {
+    "hq_ru": "Дублин",
+    "hq_en": "Dublin"
+   },
+   "source": "https://www.wikidata.org/wiki/Q4727688",
+   "sector_group": "Здоровье",
+   "notes": [
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP600)"
+   ],
+   "sec": {
+    "cik": "0001520262",
+    "revenue_usd": 1475899000,
+    "net_income_usd": 241664000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001520262"
+   },
+   "revenue_usd": 1475899000,
+   "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
+  },
+  {
+   "id": "Q4789628",
+   "name": "Argo Investments",
+   "name_ru": null,
+   "aliases": [
+    "ARG",
+    "ARGO INVESTMENTS LIMITED",
+    "Argo Investments Limited"
+   ],
+   "country": "Австралия",
+   "region": "Австралия и Океания",
+   "sector": "Инвестиции и биржи",
+   "sectors": [
+    "Инвестиции и биржи"
+   ],
+   "industries": [
+    "investment"
+   ],
+   "founded": 1946,
+   "exchange": "Сидней",
+   "ticker": "ARG",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Аделаида"
+   ],
+   "popularity": 2,
+   "level": "эксперт",
+   "idx": [
+    "ASX200"
+   ],
+   "card": {
+    "hq_ru": "Аделаида",
+    "hq_en": "Adelaide"
+   },
+   "source": "https://www.wikidata.org/wiki/Q4789628",
+   "market_cap_usd": 4545061414,
+   "market_cap_date": "2021-11-18",
+   "market_cap_currency": "AUD",
+   "market_cap_stale": true,
+   "sector_group": "Финансы",
+   "notes": [
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (ASX200)"
+   ]
+  },
+  {
    "id": "Q4854030",
    "name": "BancFirst",
    "name_ru": "BancFirst",
@@ -141338,6 +144248,47 @@
    }
   },
   {
+   "id": "Q4865759",
+   "name": "Yancoal Australia",
+   "name_ru": null,
+   "aliases": [
+    "YAL",
+    "Yancoal Australia Limited",
+    "Yancoal Australia Ltd"
+   ],
+   "country": "Австралия",
+   "region": "Австралия и Океания",
+   "sector": "Металлы и добыча",
+   "sectors": [
+    "Металлы и добыча"
+   ],
+   "industries": [
+    "mining"
+   ],
+   "founded": 2004,
+   "exchange": "Сидней",
+   "ticker": "YAL",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 2,
+   "level": "эксперт",
+   "idx": [
+    "ASX200"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q4865759",
+   "market_cap_usd": 2335512261,
+   "market_cap_date": "2021-11-18",
+   "market_cap_currency": "AUD",
+   "market_cap_stale": true,
+   "sector_group": "Энергетика и сырьё",
+   "notes": [
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (ASX200)"
+   ]
+  },
+  {
    "id": "Q48803019",
    "name": "Super Retail",
    "name_ru": null,
@@ -141376,6 +144327,46 @@
    "notes": [
     "страны в Wikidata нет — взята страна индекса",
     "добавлена из индекса (ASX200)"
+   ]
+  },
+  {
+   "id": "Q48976878",
+   "name": "Berkshire Bank",
+   "name_ru": null,
+   "aliases": [
+    "BHLB"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Банки",
+   "sectors": [
+    "Банки"
+   ],
+   "industries": [
+    "bank"
+   ],
+   "founded": 1846,
+   "exchange": "NYSE",
+   "ticker": "BHLB",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Бостон"
+   ],
+   "popularity": 2,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {
+    "hq_ru": "Бостон",
+    "hq_en": "Boston"
+   },
+   "source": "https://www.wikidata.org/wiki/Q48976878",
+   "sector_group": "Финансы",
+   "notes": [
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP600)"
    ]
   },
   {
@@ -141736,6 +144727,57 @@
    "revenue_source": "SEC"
   },
   {
+   "id": "Q5172422",
+   "name": "Corporate Office Properties Trust",
+   "name_ru": null,
+   "aliases": [
+    "CDP"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Недвижимость",
+   "sectors": [
+    "Недвижимость"
+   ],
+   "industries": [
+    "real estate investment trust"
+   ],
+   "founded": 1988,
+   "exchange": "NYSE",
+   "ticker": "CDP",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Колумбия"
+   ],
+   "popularity": 2,
+   "level": "эксперт",
+   "idx": [
+    "SP400"
+   ],
+   "card": {
+    "hq_ru": "Колумбия",
+    "hq_en": "Columbia"
+   },
+   "source": "https://www.wikidata.org/wiki/Q5172422",
+   "sector_group": "Финансы",
+   "notes": [
+    "сектор по таблице индекса (Office REITs) вместо Wikidata (Инвестиции и биржи)",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP400)"
+   ],
+   "sec": {
+    "cik": "0000860546",
+    "revenue_usd": 763923000,
+    "net_income_usd": 13708000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000860546"
+   },
+   "revenue_usd": 763923000,
+   "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
+  },
+  {
    "id": "Q5279891",
    "name": "Diploma",
    "name_ru": null,
@@ -141908,6 +144950,58 @@
     "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000811589"
    },
    "revenue_usd": 67623000,
+   "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
+  },
+  {
+   "id": "Q5452333",
+   "name": "First BanCorp",
+   "name_ru": null,
+   "aliases": [
+    "FBP",
+    "First Bank",
+    "FirstBank"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Банки",
+   "sectors": [
+    "Банки"
+   ],
+   "industries": [
+    "bank"
+   ],
+   "founded": 1948,
+   "exchange": "NYSE",
+   "ticker": "FBP",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Сан-Хуан"
+   ],
+   "popularity": 2,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {
+    "hq_ru": "Сан-Хуан",
+    "hq_en": "San Juan"
+   },
+   "source": "https://www.wikidata.org/wiki/Q5452333",
+   "sector_group": "Финансы",
+   "notes": [
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP600)"
+   ],
+   "sec": {
+    "cik": "0001057706",
+    "revenue_usd": 1255034000,
+    "net_income_usd": 344866000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001057706"
+   },
+   "revenue_usd": 1255034000,
    "revenue_date": "2025-12-31",
    "revenue_source": "SEC"
   },
@@ -142431,6 +145525,57 @@
    "revenue_source": "SEC"
   },
   {
+   "id": "Q6042841",
+   "name": "Integrated Electrical Services",
+   "name_ru": null,
+   "aliases": [
+    "IES Holdings Incorporated",
+    "IESC"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Строительство и материалы",
+   "sectors": [
+    "Строительство и материалы"
+   ],
+   "industries": [
+    "construction"
+   ],
+   "founded": 1997,
+   "exchange": "NASDAQ",
+   "ticker": "IESC",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Хьюстон"
+   ],
+   "popularity": 2,
+   "level": "эксперт",
+   "idx": [
+    "SP400"
+   ],
+   "card": {
+    "hq_ru": "Хьюстон",
+    "hq_en": "Houston"
+   },
+   "source": "https://www.wikidata.org/wiki/Q6042841",
+   "sector_group": "Промышленность",
+   "notes": [
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP400)"
+   ],
+   "sec": {
+    "cik": "0001048268",
+    "revenue_usd": 4477915000,
+    "net_income_usd": 536604000,
+    "fiscal_year": 2026,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001048268"
+   },
+   "revenue_usd": 4477915000,
+   "revenue_date": "2026-09-30",
+   "revenue_source": "SEC"
+  },
+  {
    "id": "Q6048697",
    "name": "International Bank of Commerce",
    "name_ru": null,
@@ -142477,6 +145622,56 @@
     "fiscal_year": 2025,
     "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000315709"
    }
+  },
+  {
+   "id": "Q60745531",
+   "name": "Advanced Drainage Systems",
+   "name_ru": null,
+   "aliases": [
+    "ADS",
+    "WMS"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Строительство и материалы",
+   "sectors": [
+    "Строительство и материалы"
+   ],
+   "industries": [],
+   "founded": 1966,
+   "exchange": "NYSE",
+   "ticker": "WMS",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Хиллиард"
+   ],
+   "popularity": 2,
+   "level": "эксперт",
+   "idx": [
+    "SP400"
+   ],
+   "card": {
+    "hq_ru": "Хиллиард",
+    "hq_en": "Hilliard"
+   },
+   "source": "https://www.wikidata.org/wiki/Q60745531",
+   "sector_group": "Промышленность",
+   "notes": [
+    "сектор взят из таблицы индекса: Building Products",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP400)"
+   ],
+   "sec": {
+    "cik": "0001604028",
+    "revenue_usd": 3050376000,
+    "net_income_usd": 426465000,
+    "fiscal_year": 2026,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001604028"
+   },
+   "revenue_usd": 3050376000,
+   "revenue_date": "2026-03-31",
+   "revenue_source": "SEC"
   },
   {
    "id": "Q64363662",
@@ -142767,6 +145962,51 @@
    "revenue_source": "SEC"
   },
   {
+   "id": "Q7009312",
+   "name": "New Jersey Resources",
+   "name_ru": null,
+   "aliases": [
+    "NJR"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Электроэнергетика",
+   "sectors": [
+    "Электроэнергетика"
+   ],
+   "industries": [],
+   "founded": 1981,
+   "exchange": "NYSE",
+   "ticker": "NJR",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 2,
+   "level": "эксперт",
+   "idx": [
+    "SP400"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q7009312",
+   "sector_group": "Энергетика и сырьё",
+   "notes": [
+    "страны в Wikidata нет — взята страна индекса",
+    "сектор взят из таблицы индекса: Gas Utilities",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP400)"
+   ],
+   "sec": {
+    "cik": "0000356309",
+    "revenue_usd": 1559973000,
+    "net_income_usd": 368355000,
+    "fiscal_year": 2026,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000356309"
+   },
+   "revenue_usd": 1559973000,
+   "revenue_date": "2026-09-30",
+   "revenue_source": "SEC"
+  },
+  {
    "id": "Q7073021",
    "name": "OSI Systems",
    "name_ru": null,
@@ -142813,6 +146053,56 @@
    },
    "revenue_usd": 1089286000,
    "revenue_date": "2018-06-30",
+   "revenue_source": "SEC"
+  },
+  {
+   "id": "Q7084833",
+   "name": "Old Republic International",
+   "name_ru": null,
+   "aliases": [
+    "ORI"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Страхование",
+   "sectors": [
+    "Страхование"
+   ],
+   "industries": [
+    "insurance"
+   ],
+   "founded": 1923,
+   "exchange": "NYSE",
+   "ticker": "ORI",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Чикаго"
+   ],
+   "popularity": 2,
+   "level": "эксперт",
+   "idx": [
+    "SP400"
+   ],
+   "card": {
+    "hq_ru": "Чикаго",
+    "hq_en": "Chicago"
+   },
+   "source": "https://www.wikidata.org/wiki/Q7084833",
+   "sector_group": "Финансы",
+   "notes": [
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP400)"
+   ],
+   "sec": {
+    "cik": "0000074260",
+    "revenue_usd": 9136300000,
+    "net_income_usd": 935400000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000074260"
+   },
+   "revenue_usd": 9136300000,
+   "revenue_date": "2025-12-31",
    "revenue_source": "SEC"
   },
   {
@@ -142909,6 +146199,55 @@
     "fiscal_year": 2025,
     "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002082866"
    }
+  },
+  {
+   "id": "Q7236078",
+   "name": "Powell Industries",
+   "name_ru": null,
+   "aliases": [
+    "POWL"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Промышленное оборудование",
+   "sectors": [
+    "Промышленное оборудование"
+   ],
+   "industries": [],
+   "founded": 1947,
+   "exchange": "NASDAQ",
+   "ticker": "POWL",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Хьюстон"
+   ],
+   "popularity": 2,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {
+    "hq_ru": "Хьюстон",
+    "hq_en": "Houston"
+   },
+   "source": "https://www.wikidata.org/wiki/Q7236078",
+   "sector_group": "Промышленность",
+   "notes": [
+    "сектор взят из таблицы индекса: Electrical Components & Equipment",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP600)"
+   ],
+   "sec": {
+    "cik": "0000080420",
+    "revenue_usd": 1256246000,
+    "net_income_usd": 220985000,
+    "fiscal_year": 2026,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000080420"
+   },
+   "revenue_usd": 1256246000,
+   "revenue_date": "2026-09-30",
+   "revenue_source": "SEC"
   },
   {
    "id": "Q7276947",
@@ -143678,6 +147017,296 @@
    "revenue_source": "SEC"
   },
   {
+   "id": "Q107481791",
+   "name": "Whitehaven Coal",
+   "name_ru": null,
+   "aliases": [
+    "WHC",
+    "WHITEHAVEN COAL LIMITED"
+   ],
+   "country": "Австралия",
+   "region": "Австралия и Океания",
+   "sector": "Нефть и газ",
+   "sectors": [
+    "Нефть и газ"
+   ],
+   "industries": [
+    "mining of coal"
+   ],
+   "founded": 1999,
+   "exchange": "Сидней",
+   "ticker": "WHC",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 1,
+   "level": "эксперт",
+   "idx": [
+    "ASX200"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q107481791",
+   "market_cap_usd": 1689148605,
+   "market_cap_date": "2021-11-18",
+   "market_cap_currency": "AUD",
+   "market_cap_stale": true,
+   "sector_group": "Энергетика и сырьё",
+   "notes": [
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (ASX200)"
+   ]
+  },
+  {
+   "id": "Q109626898",
+   "name": "4DMEDICAL LIMITED",
+   "name_ru": null,
+   "aliases": [
+    "4DX"
+   ],
+   "country": "Австралия",
+   "region": "Австралия и Океания",
+   "sector": "Медтехника и клиники",
+   "sectors": [
+    "Медтехника и клиники"
+   ],
+   "industries": [],
+   "founded": 2013,
+   "exchange": "Сидней",
+   "ticker": "4DX",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 1,
+   "level": "эксперт",
+   "idx": [
+    "ASX200"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q109626898",
+   "market_cap_usd": 242815818,
+   "market_cap_date": "2021-11-18",
+   "market_cap_currency": "AUD",
+   "market_cap_stale": true,
+   "sector_group": "Здоровье",
+   "notes": [
+    "страны в Wikidata нет — взята страна индекса",
+    "сектор взят из таблицы индекса: Healthcare",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (ASX200)"
+   ]
+  },
+  {
+   "id": "Q109627066",
+   "name": "NRW",
+   "name_ru": null,
+   "aliases": [
+    "NRW HOLDINGS LIMITED",
+    "NRW Holdings",
+    "NWH"
+   ],
+   "country": "Австралия",
+   "region": "Австралия и Океания",
+   "sector": "Строительство и материалы",
+   "sectors": [
+    "Строительство и материалы"
+   ],
+   "industries": [
+    "construction"
+   ],
+   "founded": 1994,
+   "exchange": "Сидней",
+   "ticker": "NWH",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 1,
+   "level": "эксперт",
+   "idx": [
+    "ASX200"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q109627066",
+   "market_cap_usd": 511325690,
+   "market_cap_date": "2021-11-18",
+   "market_cap_currency": "AUD",
+   "market_cap_stale": true,
+   "sector_group": "Промышленность",
+   "notes": [
+    "страны в Wikidata нет — взята страна индекса",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (ASX200)"
+   ]
+  },
+  {
+   "id": "Q110443096",
+   "name": "Resideo",
+   "name_ru": null,
+   "aliases": [
+    "REZI",
+    "Resideo Technologies",
+    "Resideo Technologies, Inc."
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Промышленное оборудование",
+   "sectors": [
+    "Промышленное оборудование"
+   ],
+   "industries": [],
+   "founded": 2018,
+   "exchange": "NYSE",
+   "ticker": "REZI",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 1,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q110443096",
+   "sector_group": "Промышленность",
+   "notes": [
+    "сектор взят из таблицы индекса: Trading Companies & Distributors",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP600)"
+   ],
+   "sec": {
+    "cik": "0001740332",
+    "revenue_usd": 7472000000,
+    "net_income_usd": -527000000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001740332"
+   },
+   "revenue_usd": 7472000000,
+   "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
+  },
+  {
+   "id": "Q113560927",
+   "name": "Dorman products",
+   "name_ru": null,
+   "aliases": [],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Автомобили и автодетали",
+   "sectors": [
+    "Автомобили и автодетали"
+   ],
+   "industries": [],
+   "founded": 1918,
+   "exchange": "NASDAQ",
+   "ticker": "DORM",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 1,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q113560927",
+   "sector_group": "Транспорт",
+   "notes": [
+    "сектор взят из таблицы индекса: Automotive Parts & Equipment",
+    "год основания взят из карточки Википедии",
+    "биржа взята из SEC по тикеру индекса",
+    "добавлена из индекса (SP600)"
+   ],
+   "sec": {
+    "cik": "0000868780",
+    "revenue_usd": 2130319000,
+    "net_income_usd": 204194000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000868780"
+   },
+   "revenue_usd": 2130319000,
+   "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
+  },
+  {
+   "id": "Q115056594",
+   "name": "Cohen & Steers",
+   "name_ru": null,
+   "aliases": [
+    "CNS"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Банки",
+   "sectors": [
+    "Банки"
+   ],
+   "industries": [],
+   "founded": 1986,
+   "exchange": "NYSE",
+   "ticker": "CNS",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 1,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q115056594",
+   "sector_group": "Финансы",
+   "notes": [
+    "сектор взят из таблицы индекса: Asset Management & Custody Banks",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP600)"
+   ],
+   "sec": {
+    "cik": "0001284812",
+    "revenue_usd": 427536000,
+    "net_income_usd": 153217000,
+    "fiscal_year": 2020,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001284812"
+   },
+   "revenue_usd": 427536000,
+   "revenue_date": "2020-12-31",
+   "revenue_source": "SEC"
+  },
+  {
+   "id": "Q115056602",
+   "name": "Charter Hall",
+   "name_ru": null,
+   "aliases": [
+    "Charter Hall Group"
+   ],
+   "country": "Австралия",
+   "region": "Австралия и Океания",
+   "sector": "Недвижимость",
+   "sectors": [
+    "Недвижимость"
+   ],
+   "industries": [],
+   "founded": 1991,
+   "exchange": "Сидней",
+   "ticker": "CHC",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 1,
+   "level": "эксперт",
+   "idx": [
+    "ASX200"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q115056602",
+   "sector_group": "Финансы",
+   "notes": [
+    "страны в Wikidata нет — взята страна индекса",
+    "сектор взят из таблицы индекса: Real Estate",
+    "год основания взят из карточки Википедии",
+    "биржа — основная биржа страны индекса",
+    "добавлена из индекса (ASX200)"
+   ]
+  },
+  {
    "id": "Q115773966",
    "name": "HomeCo Daily Needs REIT",
    "name_ru": null,
@@ -143710,6 +147339,109 @@
     "биржа — основная биржа страны индекса",
     "добавлена из индекса (ASX200)"
    ]
+  },
+  {
+   "id": "Q117169721",
+   "name": "Azenta Life Sciences",
+   "name_ru": null,
+   "aliases": [
+    "AZTA"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Биотехнологии",
+   "sectors": [
+    "Биотехнологии"
+   ],
+   "industries": [
+    "biotechnology"
+   ],
+   "founded": 1978,
+   "exchange": "NASDAQ",
+   "ticker": "AZTA",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Берлингтон"
+   ],
+   "popularity": 1,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {
+    "hq_ru": "Берлингтон",
+    "hq_en": "Burlington"
+   },
+   "source": "https://www.wikidata.org/wiki/Q117169721",
+   "revenue_usd": 621703000,
+   "revenue_date": "2026-09-30",
+   "employees": 1176,
+   "employees_date": "2023-03-16",
+   "employees_old": true,
+   "sector_group": "Здоровье",
+   "notes": [
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP600)"
+   ],
+   "sec": {
+    "cik": "0000933974",
+    "revenue_usd": 621703000,
+    "net_income_usd": -166985000,
+    "fiscal_year": 2026,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000933974"
+   },
+   "revenue_source": "SEC"
+  },
+  {
+   "id": "Q118905009",
+   "name": "CONMED",
+   "name_ru": null,
+   "aliases": [
+    "CNMD",
+    "CONMED Corporation"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Медтехника и клиники",
+   "sectors": [
+    "Медтехника и клиники"
+   ],
+   "industries": [],
+   "founded": 1970,
+   "exchange": "NASDAQ",
+   "ticker": "CNMD",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Ларго"
+   ],
+   "popularity": 1,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {
+    "hq_ru": "Ларго",
+    "hq_en": "Largo"
+   },
+   "source": "https://www.wikidata.org/wiki/Q118905009",
+   "sector_group": "Здоровье",
+   "notes": [
+    "сектор взят из таблицы индекса: Health Care Equipment",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP600)"
+   ],
+   "sec": {
+    "cik": "0000816956",
+    "revenue_usd": 1374724000,
+    "net_income_usd": 47055000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000816956"
+   },
+   "revenue_usd": 1374724000,
+   "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
   },
   {
    "id": "Q119140995",
@@ -143752,6 +147484,41 @@
    "revenue_usd": 2163989000,
    "revenue_date": "2026-09-30",
    "revenue_source": "SEC"
+  },
+  {
+   "id": "Q121096624",
+   "name": "Vita Coco",
+   "name_ru": null,
+   "aliases": [
+    "The Vita Coco Company"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Напитки",
+   "sectors": [
+    "Напитки"
+   ],
+   "industries": [],
+   "founded": 2004,
+   "exchange": "NASDAQ",
+   "ticker": null,
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 1,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q121096624",
+   "sector_group": "Потребительские товары",
+   "notes": [
+    "страны в Wikidata нет — взята страна индекса",
+    "сектор определён по типу объекта в Wikidata: drink",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP600)"
+   ]
   },
   {
    "id": "Q121144715",
@@ -143800,6 +147567,150 @@
     "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001725255"
    },
    "revenue_usd": 3244857000,
+   "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
+  },
+  {
+   "id": "Q121144741",
+   "name": "ADDUS",
+   "name_ru": null,
+   "aliases": [
+    "ADDUS HOMECARE",
+    "Addus HomeCare"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Медтехника и клиники",
+   "sectors": [
+    "Медтехника и клиники"
+   ],
+   "industries": [],
+   "founded": 1979,
+   "exchange": "NASDAQ",
+   "ticker": "ADUS",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 1,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q121144741",
+   "sector_group": "Здоровье",
+   "notes": [
+    "сектор взят из таблицы индекса: Health Care Services",
+    "год основания взят из карточки Википедии",
+    "биржа взята из SEC по тикеру индекса",
+    "добавлена из индекса (SP600)"
+   ],
+   "sec": {
+    "cik": "0001468328",
+    "revenue_usd": 1422530000,
+    "net_income_usd": 95910000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001468328"
+   },
+   "revenue_usd": 1422530000,
+   "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
+  },
+  {
+   "id": "Q123677416",
+   "name": "FormFactor",
+   "name_ru": null,
+   "aliases": [
+    "FormFactor, Inc."
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Полупроводники",
+   "sectors": [
+    "Полупроводники"
+   ],
+   "industries": [],
+   "founded": 1993,
+   "exchange": "NASDAQ",
+   "ticker": "FORM",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 1,
+   "level": "эксперт",
+   "idx": [
+    "SP400"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q123677416",
+   "sector_group": "Технологии",
+   "notes": [
+    "страны в Wikidata нет — взята страна индекса",
+    "сектор взят из таблицы индекса: Semiconductor Materials & Equipment",
+    "год основания взят из карточки Википедии",
+    "биржа взята из SEC по тикеру индекса",
+    "добавлена из индекса (SP400)"
+   ],
+   "sec": {
+    "cik": "0001039399",
+    "revenue_usd": 784993000,
+    "net_income_usd": 54361000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001039399"
+   },
+   "revenue_usd": 784993000,
+   "revenue_date": "2025-12-27",
+   "revenue_source": "SEC"
+  },
+  {
+   "id": "Q124054377",
+   "name": "Rithm Capital",
+   "name_ru": null,
+   "aliases": [
+    "RITM",
+    "Rithm Capital Corp."
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Недвижимость",
+   "sectors": [
+    "Недвижимость"
+   ],
+   "industries": [
+    "financial services"
+   ],
+   "founded": 2013,
+   "exchange": "NYSE",
+   "ticker": "RITM",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Нью-Йорк"
+   ],
+   "popularity": 1,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {
+    "hq_ru": "Нью-Йорк",
+    "hq_en": "New York City"
+   },
+   "source": "https://www.wikidata.org/wiki/Q124054377",
+   "sector_group": "Финансы",
+   "notes": [
+    "сектор по таблице индекса (Mortgage REITs) вместо Wikidata (Банки)",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP600)"
+   ],
+   "sec": {
+    "cik": "0001556593",
+    "revenue_usd": 4590228000,
+    "net_income_usd": 697057000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001556593"
+   },
+   "revenue_usd": 4590228000,
    "revenue_date": "2025-12-31",
    "revenue_source": "SEC"
   },
@@ -143853,6 +147764,367 @@
    "revenue_source": "SEC"
   },
   {
+   "id": "Q125862778",
+   "name": "Progyny",
+   "name_ru": null,
+   "aliases": [
+    "PGNY",
+    "Progyny, Inc."
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Медтехника и клиники",
+   "sectors": [
+    "Медтехника и клиники"
+   ],
+   "industries": [],
+   "founded": 2008,
+   "exchange": "NASDAQ",
+   "ticker": "PGNY",
+   "founders": [
+    "Gina Bartasi"
+   ],
+   "ceo": [],
+   "hq": [],
+   "popularity": 1,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q125862778",
+   "sector_group": "Здоровье",
+   "notes": [
+    "сектор взят из таблицы индекса: Health Care Services",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP600)"
+   ],
+   "sec": {
+    "cik": "0001551306",
+    "revenue_usd": 1288661000,
+    "net_income_usd": 58520000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001551306"
+   },
+   "revenue_usd": 1288661000,
+   "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
+  },
+  {
+   "id": "Q127433244",
+   "name": "NCR Atleos",
+   "name_ru": null,
+   "aliases": [
+    "NCR",
+    "NCR Pay360"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Платежи и финтех",
+   "sectors": [
+    "Платежи и финтех"
+   ],
+   "industries": [],
+   "founded": 2023,
+   "exchange": "NYSE",
+   "ticker": "NATL",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 1,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q127433244",
+   "sector_group": "Финансы",
+   "notes": [
+    "сектор взят из таблицы индекса: Transaction & Payment Processing Services",
+    "год основания взят из карточки Википедии",
+    "биржа взята из SEC по тикеру индекса",
+    "добавлена из индекса (SP600)"
+   ],
+   "sec": {
+    "cik": "0001974138",
+    "revenue_usd": 4354000000,
+    "net_income_usd": 162000000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001974138"
+   },
+   "revenue_usd": 4354000000,
+   "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
+  },
+  {
+   "id": "Q128811923",
+   "name": "Sphere Entertainment",
+   "name_ru": null,
+   "aliases": [],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Медиа и стриминг",
+   "sectors": [
+    "Медиа и стриминг"
+   ],
+   "industries": [],
+   "founded": 2020,
+   "exchange": "NYSE",
+   "ticker": "SPHR",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 1,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q128811923",
+   "sector_group": "Связь и медиа",
+   "notes": [
+    "страны в Wikidata нет — взята страна индекса",
+    "сектор взят из таблицы индекса: Movies & Entertainment",
+    "год основания взят из карточки Википедии",
+    "биржа взята из SEC по тикеру индекса",
+    "добавлена из индекса (SP600)"
+   ],
+   "sec": {
+    "cik": "0001795250",
+    "revenue_usd": 1220045000,
+    "net_income_usd": 33405000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001795250"
+   },
+   "revenue_usd": 1220045000,
+   "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
+  },
+  {
+   "id": "Q131538133",
+   "name": "Nextracker",
+   "name_ru": null,
+   "aliases": [],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Промышленное оборудование",
+   "sectors": [
+    "Промышленное оборудование"
+   ],
+   "industries": [],
+   "founded": 2013,
+   "exchange": "NASDAQ",
+   "ticker": "NXT",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 1,
+   "level": "эксперт",
+   "idx": [
+    "SP400"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q131538133",
+   "sector_group": "Промышленность",
+   "notes": [
+    "страны в Wikidata нет — взята страна индекса",
+    "сектор взят из таблицы индекса: Electrical Components & Equipment",
+    "год основания взят из карточки Википедии",
+    "биржа взята из SEC по тикеру индекса",
+    "добавлена из индекса (SP400)"
+   ],
+   "sec": {
+    "cik": "0001852131",
+    "revenue_usd": 3559390000,
+    "net_income_usd": 585883000,
+    "fiscal_year": 2026,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001852131"
+   },
+   "revenue_usd": 3559390000,
+   "revenue_date": "2026-03-31",
+   "revenue_source": "SEC"
+  },
+  {
+   "id": "Q131806492",
+   "name": "Watts Water Technologies",
+   "name_ru": null,
+   "aliases": [],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Строительство и материалы",
+   "sectors": [
+    "Строительство и материалы"
+   ],
+   "industries": [],
+   "founded": 1874,
+   "exchange": "NYSE",
+   "ticker": "WTS",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 1,
+   "level": "эксперт",
+   "idx": [
+    "SP400"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q131806492",
+   "sector_group": "Промышленность",
+   "notes": [
+    "сектор взят из таблицы индекса: Building Products",
+    "год основания взят из карточки Википедии",
+    "биржа взята из SEC по тикеру индекса",
+    "добавлена из индекса (SP400)"
+   ],
+   "sec": {
+    "cik": "0000795403",
+    "revenue_usd": 2438500000,
+    "net_income_usd": 340800000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000795403"
+   },
+   "revenue_usd": 2438500000,
+   "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
+  },
+  {
+   "id": "Q133456236",
+   "name": "LifeStance Health",
+   "name_ru": null,
+   "aliases": [],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Медтехника и клиники",
+   "sectors": [
+    "Медтехника и клиники"
+   ],
+   "industries": [
+    "psychotherapy"
+   ],
+   "founded": 2015,
+   "exchange": "NASDAQ",
+   "ticker": "LFST",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 1,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q133456236",
+   "sector_group": "Здоровье",
+   "notes": [
+    "страны в Wikidata нет — взята страна индекса",
+    "сектор взят из таблицы индекса: Health Care Services",
+    "год основания взят из карточки Википедии",
+    "биржа взята из SEC по тикеру индекса",
+    "добавлена из индекса (SP600)"
+   ],
+   "sec": {
+    "cik": "0001845257",
+    "revenue_usd": 1424285000,
+    "net_income_usd": 9663000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001845257"
+   },
+   "revenue_usd": 1424285000,
+   "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
+  },
+  {
+   "id": "Q136541403",
+   "name": "NVent Electric",
+   "name_ru": null,
+   "aliases": [],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Промышленное оборудование",
+   "sectors": [
+    "Промышленное оборудование"
+   ],
+   "industries": [],
+   "founded": 2018,
+   "exchange": "NYSE",
+   "ticker": "NVT",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 1,
+   "level": "эксперт",
+   "idx": [
+    "SP400"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q136541403",
+   "sector_group": "Промышленность",
+   "notes": [
+    "сектор взят из таблицы индекса: Electrical Components & Equipment",
+    "год основания взят из карточки Википедии",
+    "биржа взята из SEC по тикеру индекса",
+    "добавлена из индекса (SP400)"
+   ],
+   "sec": {
+    "cik": "0001720635",
+    "revenue_usd": 3893100000,
+    "net_income_usd": 710200000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001720635"
+   },
+   "revenue_usd": 3893100000,
+   "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
+  },
+  {
+   "id": "Q137884623",
+   "name": "Cavco Industries",
+   "name_ru": null,
+   "aliases": [],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Строительство и материалы",
+   "sectors": [
+    "Строительство и материалы"
+   ],
+   "industries": [],
+   "founded": 1965,
+   "exchange": "NASDAQ",
+   "ticker": "CVCO",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Финикс"
+   ],
+   "popularity": 1,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {
+    "hq_ru": "Финикс",
+    "hq_en": "Phoenix"
+   },
+   "source": "https://www.wikidata.org/wiki/Q137884623",
+   "sector_group": "Промышленность",
+   "notes": [
+    "сектор взят из таблицы индекса: Homebuilding",
+    "год основания взят из карточки Википедии",
+    "биржа взята из SEC по тикеру индекса",
+    "добавлена из индекса (SP600)"
+   ],
+   "sec": {
+    "cik": "0000278166",
+    "revenue_usd": 2244505000,
+    "net_income_usd": 190551000,
+    "fiscal_year": 2026,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000278166"
+   },
+   "revenue_usd": 2244505000,
+   "revenue_date": "2026-03-28",
+   "revenue_source": "SEC"
+  },
+  {
    "id": "Q138685636",
    "name": "Qnity",
    "name_ru": null,
@@ -143891,7 +148163,7 @@
    "notes": [
     "страна компании (Китайская Республика) не совпадает со страной штаб-квартиры (США) — взята страна штаб-квартиры",
     "сектор взят из таблицы индекса: Semiconductor Materials & Equipment",
-    "год основания взят из таблицы индекса",
+    "год основания взят из карточки Википедии",
     "добавлена из индекса (SP500)"
    ],
    "sec": {
@@ -144044,6 +148316,50 @@
    "notes": [
     "добавлена из индекса (SP600)"
    ]
+  },
+  {
+   "id": "Q16885315",
+   "name": "Mueller Industries",
+   "name_ru": null,
+   "aliases": [
+    "MLI"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Промышленное оборудование",
+   "sectors": [
+    "Промышленное оборудование"
+   ],
+   "industries": [],
+   "founded": 1917,
+   "exchange": "NYSE",
+   "ticker": "MLI",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 1,
+   "level": "эксперт",
+   "idx": [
+    "SP400"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q16885315",
+   "sector_group": "Промышленность",
+   "notes": [
+    "сектор взят из таблицы индекса: Industrial Machinery & Supplies & Components",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP400)"
+   ],
+   "sec": {
+    "cik": "0000089439",
+    "revenue_usd": 4178547000,
+    "net_income_usd": 765191000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000089439"
+   },
+   "revenue_usd": 4178547000,
+   "revenue_date": "2025-12-27",
+   "revenue_source": "SEC"
   },
   {
    "id": "Q16920636",
@@ -144393,6 +148709,59 @@
    },
    "revenue_usd": 2442549000,
    "revenue_date": "2026-03-31",
+   "revenue_source": "SEC"
+  },
+  {
+   "id": "Q16996714",
+   "name": "Amneal Pharmaceuticals",
+   "name_ru": null,
+   "aliases": [
+    "AMRX",
+    "Amneal Pharmaceuticals, Inc.",
+    "Impax Laboratories"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Фармацевтика",
+   "sectors": [
+    "Фармацевтика"
+   ],
+   "industries": [
+    "pharmaceutical industry"
+   ],
+   "founded": 2002,
+   "exchange": "NYSE",
+   "ticker": "AMRX",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Бриджуотер (Нью-Джерси)",
+    "Хейвард"
+   ],
+   "popularity": 1,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {
+    "hq_ru": "Бриджуотер (Нью-Джерси)",
+    "hq_en": "Bridgewater Township"
+   },
+   "source": "https://www.wikidata.org/wiki/Q16996714",
+   "sector_group": "Здоровье",
+   "notes": [
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP600)"
+   ],
+   "sec": {
+    "cik": "0001723128",
+    "revenue_usd": 3018760000,
+    "net_income_usd": 72057000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001723128"
+   },
+   "revenue_usd": 3018760000,
+   "revenue_date": "2025-12-31",
    "revenue_source": "SEC"
   },
   {
@@ -145598,6 +149967,46 @@
    "revenue_source": "SEC"
   },
   {
+   "id": "Q25326524",
+   "name": "Mesoblast",
+   "name_ru": null,
+   "aliases": [
+    "MESO",
+    "MESOBLAST LIMITED",
+    "MSB"
+   ],
+   "country": "Австралия",
+   "region": "Австралия и Океания",
+   "sector": "Медтехника и клиники",
+   "sectors": [
+    "Медтехника и клиники"
+   ],
+   "industries": [],
+   "founded": 2004,
+   "exchange": "Сидней",
+   "ticker": "MSB",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 1,
+   "level": "эксперт",
+   "idx": [
+    "ASX200"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q25326524",
+   "market_cap_usd": 776418366,
+   "market_cap_date": "2021-11-18",
+   "market_cap_currency": "AUD",
+   "market_cap_stale": true,
+   "sector_group": "Здоровье",
+   "notes": [
+    "сектор взят из таблицы индекса: Healthcare",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (ASX200)"
+   ]
+  },
+  {
    "id": "Q25831370",
    "name": "AppFolio",
    "name_ru": null,
@@ -146270,6 +150679,51 @@
    "revenue_source": "SEC"
   },
   {
+   "id": "Q48743554",
+   "name": "Standex International",
+   "name_ru": null,
+   "aliases": [
+    "SXI"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Промышленное оборудование",
+   "sectors": [
+    "Промышленное оборудование"
+   ],
+   "industries": [],
+   "founded": 1955,
+   "exchange": "NYSE",
+   "ticker": "SXI",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 1,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q48743554",
+   "sector_group": "Промышленность",
+   "notes": [
+    "страны в Wikidata нет — взята страна индекса",
+    "сектор взят из таблицы индекса: Industrial Machinery & Supplies & Components",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP600)"
+   ],
+   "sec": {
+    "cik": "0000310354",
+    "revenue_usd": 604535000,
+    "net_income_usd": 104632000,
+    "fiscal_year": 2020,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000310354"
+   },
+   "revenue_usd": 604535000,
+   "revenue_date": "2020-06-30",
+   "revenue_source": "SEC"
+  },
+  {
    "id": "Q4886950",
    "name": "Benchmark Electronics",
    "name_ru": null,
@@ -146608,6 +151062,57 @@
    },
    "revenue_usd": 958527000,
    "revenue_date": "2026-03-31",
+   "revenue_source": "SEC"
+  },
+  {
+   "id": "Q5178840",
+   "name": "Cousins Properties",
+   "name_ru": null,
+   "aliases": [
+    "CUZ"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Недвижимость",
+   "sectors": [
+    "Недвижимость"
+   ],
+   "industries": [],
+   "founded": 1958,
+   "exchange": "NYSE",
+   "ticker": "CUZ",
+   "founders": [
+    "Tom Cousins"
+   ],
+   "ceo": [],
+   "hq": [
+    "Атланта"
+   ],
+   "popularity": 1,
+   "level": "эксперт",
+   "idx": [
+    "SP400"
+   ],
+   "card": {
+    "hq_ru": "Атланта",
+    "hq_en": "Atlanta"
+   },
+   "source": "https://www.wikidata.org/wiki/Q5178840",
+   "sector_group": "Финансы",
+   "notes": [
+    "сектор взят из таблицы индекса: Office REITs",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP400)"
+   ],
+   "sec": {
+    "cik": "0000025232",
+    "revenue_usd": 993816000,
+    "net_income_usd": 40503000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000025232"
+   },
+   "revenue_usd": 993816000,
+   "revenue_date": "2025-12-31",
    "revenue_source": "SEC"
   },
   {
@@ -147085,6 +151590,49 @@
    ]
   },
   {
+   "id": "Q55631029",
+   "name": "RadNet",
+   "name_ru": null,
+   "aliases": [],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Медтехника и клиники",
+   "sectors": [
+    "Медтехника и клиники"
+   ],
+   "industries": [],
+   "founded": 1981,
+   "exchange": "NASDAQ",
+   "ticker": "RDNT",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 1,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q55631029",
+   "sector_group": "Здоровье",
+   "notes": [
+    "сектор взят из таблицы индекса: Health Care Services",
+    "год основания взят из карточки Википедии",
+    "биржа взята из SEC по тикеру индекса",
+    "добавлена из индекса (SP600)"
+   ],
+   "sec": {
+    "cik": "0000790526",
+    "revenue_usd": 2040210000,
+    "net_income_usd": -18652000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000790526"
+   },
+   "revenue_usd": 2040210000,
+   "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
+  },
+  {
    "id": "Q55696290",
    "name": "NextDC",
    "name_ru": null,
@@ -147276,6 +151824,57 @@
    "revenue_source": "SEC"
   },
   {
+   "id": "Q60742531",
+   "name": "California Resources",
+   "name_ru": null,
+   "aliases": [
+    "CRC",
+    "California Resources Corporation"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Нефть и газ",
+   "sectors": [
+    "Нефть и газ"
+   ],
+   "industries": [
+    "petroleum industry"
+   ],
+   "founded": 2014,
+   "exchange": "NYSE",
+   "ticker": "CRC",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Лос-Анджелес"
+   ],
+   "popularity": 1,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {
+    "hq_ru": "Лос-Анджелес",
+    "hq_en": "Los Angeles"
+   },
+   "source": "https://www.wikidata.org/wiki/Q60742531",
+   "sector_group": "Энергетика и сырьё",
+   "notes": [
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP600)"
+   ],
+   "sec": {
+    "cik": "0001609253",
+    "revenue_usd": 3669000000,
+    "net_income_usd": 363000000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001609253"
+   },
+   "revenue_usd": 3669000000,
+   "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
+  },
+  {
    "id": "Q60764327",
    "name": "Walker & Dunlop",
    "name_ru": null,
@@ -147325,6 +151924,46 @@
    "revenue_usd": 1234306000,
    "revenue_date": "2025-12-31",
    "revenue_source": "SEC"
+  },
+  {
+   "id": "Q60775789",
+   "name": "Regis Healthcare",
+   "name_ru": null,
+   "aliases": [
+    "REG",
+    "REGIS HEALTHCARE LIMITED"
+   ],
+   "country": "Австралия",
+   "region": "Австралия и Океания",
+   "sector": "Медтехника и клиники",
+   "sectors": [
+    "Медтехника и клиники"
+   ],
+   "industries": [],
+   "founded": 1994,
+   "exchange": "Сидней",
+   "ticker": "REG",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 1,
+   "level": "эксперт",
+   "idx": [
+    "ASX200"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q60775789",
+   "market_cap_usd": 387070057,
+   "market_cap_date": "2021-11-18",
+   "market_cap_currency": "AUD",
+   "market_cap_stale": true,
+   "sector_group": "Здоровье",
+   "notes": [
+    "страны в Wikidata нет — взята страна индекса",
+    "сектор взят из таблицы индекса: Healthcare",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (ASX200)"
+   ]
   },
   {
    "id": "Q6324302",
@@ -147532,6 +152171,50 @@
    },
    "revenue_usd": 7647000000,
    "revenue_date": "2026-02-01",
+   "revenue_source": "SEC"
+  },
+  {
+   "id": "Q65086808",
+   "name": "Donnelley Financial Solutions",
+   "name_ru": null,
+   "aliases": [
+    "DFIN"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Инвестиции и биржи",
+   "sectors": [
+    "Инвестиции и биржи"
+   ],
+   "industries": [],
+   "founded": 1983,
+   "exchange": "NYSE",
+   "ticker": "DFIN",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 1,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q65086808",
+   "sector_group": "Финансы",
+   "notes": [
+    "сектор взят из таблицы индекса: Financial Exchanges & Data",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP600)"
+   ],
+   "sec": {
+    "cik": "0001669811",
+    "revenue_usd": 767000000,
+    "net_income_usd": 32400000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001669811"
+   },
+   "revenue_usd": 767000000,
+   "revenue_date": "2025-12-31",
    "revenue_source": "SEC"
   },
   {
@@ -148475,7 +153158,7 @@
    "sector_group": "Энергетика и сырьё",
    "notes": [
     "сектор взят из таблицы индекса: Oil & Gas Exploration & Production",
-    "год основания взят из таблицы индекса",
+    "год основания взят из карточки Википедии",
     "добавлена из индекса (SP500)"
    ],
    "sec": {
@@ -148486,6 +153169,57 @@
     "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001811074"
    },
    "revenue_usd": 798190000,
+   "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
+  },
+  {
+   "id": "Q7713699",
+   "name": "The Andersons",
+   "name_ru": null,
+   "aliases": [
+    "ANDE"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Продукты питания",
+   "sectors": [
+    "Продукты питания"
+   ],
+   "industries": [
+    "conglomerate"
+   ],
+   "founded": 1947,
+   "exchange": "NASDAQ",
+   "ticker": "ANDE",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Моми"
+   ],
+   "popularity": 1,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {
+    "hq_ru": "Моми",
+    "hq_en": "Maumee"
+   },
+   "source": "https://www.wikidata.org/wiki/Q7713699",
+   "sector_group": "Потребительские товары",
+   "notes": [
+    "сектор по таблице индекса (Food Distributors) вместо Wikidata (Промышленное оборудование)",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP600)"
+   ],
+   "sec": {
+    "cik": "0000821026",
+    "revenue_usd": 11008928000,
+    "net_income_usd": 95713000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000821026"
+   },
+   "revenue_usd": 11008928000,
    "revenue_date": "2025-12-31",
    "revenue_source": "SEC"
   },
@@ -148679,6 +153413,52 @@
     "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001662991"
    },
    "revenue_usd": 450279000,
+   "revenue_date": "2025-12-31",
+   "revenue_source": "SEC"
+  },
+  {
+   "id": "Q96375437",
+   "name": "Contura Energy",
+   "name_ru": null,
+   "aliases": [
+    "AMR",
+    "Alpha Metallurgical Resources"
+   ],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Металлы и добыча",
+   "sectors": [
+    "Металлы и добыча"
+   ],
+   "industries": [],
+   "founded": 2016,
+   "exchange": "NYSE",
+   "ticker": "AMR",
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 1,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q96375437",
+   "sector_group": "Энергетика и сырьё",
+   "notes": [
+    "страны в Wikidata нет — взята страна индекса",
+    "сектор взят из таблицы индекса: Steel",
+    "год основания взят из карточки Википедии",
+    "добавлена из индекса (SP600)"
+   ],
+   "sec": {
+    "cik": "0001704715",
+    "revenue_usd": 2129481000,
+    "net_income_usd": -61687000,
+    "fiscal_year": 2025,
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001704715"
+   },
+   "revenue_usd": 2129481000,
    "revenue_date": "2025-12-31",
    "revenue_source": "SEC"
   },

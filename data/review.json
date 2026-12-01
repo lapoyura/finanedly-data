@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-01",
- "count": 532,
+ "count": 427,
  "companies": [
   {
    "id": "Q131723",
@@ -151,48 +151,6 @@
    "problems": [
     "возможно, не компания: association football club",
     "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q2918660",
-   "name": "Duolingo",
-   "name_ru": null,
-   "aliases": [
-    "duolingo.com",
-    "Дуолинго"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Программы и облачные сервисы",
-   "sectors": [
-    "Программы и облачные сервисы"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NASDAQ",
-   "ticker": "DUOL",
-   "founders": [
-    "Луис фон Ан",
-    "Северин Хакер"
-   ],
-   "ceo": [],
-   "hq": [],
-   "popularity": 102,
-   "level": "лёгкий",
-   "idx": [
-    "SP400"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q2918660",
-   "sector_group": "Технологии",
-   "notes": [
-    "страны в Wikidata нет — взята страна индекса",
-    "сектор определён по типу объекта в Wikidata: website, educational technology, computer-assisted language learning, educational video game, Esperanto learning tool",
-    "биржа взята из SEC по тикеру индекса",
-    "добавлена из индекса (SP400)"
-   ],
-   "problems": [
-    "нет года основания"
    ]
   },
   {
@@ -506,65 +464,6 @@
    ]
   },
   {
-   "id": "Q27074",
-   "name": "Aston Martin Lagonda",
-   "name_ru": "Aston Martin",
-   "aliases": [
-    "ARGGY",
-    "Aston Martin",
-    "Aston Martin Holdings",
-    "Aston Martin Lagonda Global Holdings",
-    "Aston Martin Lagonda Holdings",
-    "Aston Martin Lagonda Holdings plc",
-    "Aston Martin Lagonda Limited"
-   ],
-   "country": "Великобритания",
-   "region": "Европа",
-   "sector": "Автомобили и автодетали",
-   "sectors": [
-    "Автомобили и автодетали"
-   ],
-   "industries": [
-    "automotive industry"
-   ],
-   "founded": null,
-   "exchange": "Лондон",
-   "ticker": null,
-   "founders": [
-    "Лайонел Мартин",
-    "Роберт Бэмфорд"
-   ],
-   "ceo": [
-    "Amedeo Felisa"
-   ],
-   "hq": [
-    "Гэйдон"
-   ],
-   "popularity": 68,
-   "level": "средний",
-   "idx": [],
-   "card": {
-    "hq_ru": "Гэйдон",
-    "hq_en": "Gaydon",
-    "ceo_ru": "Amedeo Felisa",
-    "ceo_en": "Amedeo Felisa"
-   },
-   "source": "https://www.wikidata.org/wiki/Q27074",
-   "revenue_usd": 1803624541,
-   "revenue_date": "2022-01-01",
-   "revenue_old": true,
-   "employees": 3000,
-   "employees_date": "2022-01-01",
-   "employees_old": true,
-   "sector_group": "Транспорт",
-   "notes": [
-    "в Wikidata есть только внебиржевой рынок США (OTC) — биржа взята по стране компании, проверить"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
    "id": "Q180816",
    "name": "Dow Jones Industrial Average",
    "name_ru": "Промышленный индекс Доу-Джонса",
@@ -760,7 +659,7 @@
    "source": "https://www.wikidata.org/wiki/Q542767",
    "sector_group": null,
    "notes": [
-    "в Wikidata несколько годов основания (1946, 1958) — взят ранний"
+    "в Wikidata несколько годов (1946, 1958) — взят год из карточки Википедии: 1946"
    ],
    "problems": [
     "сектор не определён: holding company activities"
@@ -897,7 +796,7 @@
    "industries": [
     "activities of head offices"
    ],
-   "founded": 1981,
+   "founded": 1853,
    "exchange": "Париж",
    "ticker": "VIV",
    "founders": [
@@ -928,7 +827,7 @@
    "employees_old": true,
    "sector_group": null,
    "notes": [
-    "в Wikidata несколько годов основания (1981, 1987) — взят ранний"
+    "в Wikidata несколько годов (1981, 1987) — взят год из карточки Википедии: 1853"
    ],
    "problems": [
     "сектор не определён: activities of head offices"
@@ -1275,7 +1174,7 @@
    "industries": [
     "activities of head offices"
    ],
-   "founded": 1955,
+   "founded": 1962,
    "exchange": "Париж",
    "ticker": "KER",
    "founders": [
@@ -1305,53 +1204,10 @@
    "employees_old": true,
    "sector_group": null,
    "notes": [
-    "в Wikidata несколько годов основания (1955, 1962) — взят ранний"
+    "в Wikidata несколько годов (1955, 1962) — взят год из карточки Википедии: 1962"
    ],
    "problems": [
     "сектор не определён: activities of head offices"
-   ]
-  },
-  {
-   "id": "Q568642",
-   "name": "Bloomsbury Publishing",
-   "name_ru": null,
-   "aliases": [
-    "BMY",
-    "Bloomsbury",
-    "Bloomsbury Press",
-    "Bloomsbury Publishing plc",
-    "Bloomsbury UK"
-   ],
-   "country": "Великобритания",
-   "region": "Европа",
-   "sector": "Медиа и стриминг",
-   "sectors": [
-    "Медиа и стриминг"
-   ],
-   "industries": [
-    "publishing"
-   ],
-   "founded": null,
-   "exchange": "Лондон",
-   "ticker": "BMY",
-   "founders": [
-    "Nigel Newton"
-   ],
-   "ceo": [],
-   "hq": [
-    "Лондон"
-   ],
-   "popularity": 42,
-   "level": "средний",
-   "idx": [],
-   "card": {
-    "hq_ru": "Лондон",
-    "hq_en": "London"
-   },
-   "source": "https://www.wikidata.org/wiki/Q568642",
-   "sector_group": "Связь и медиа",
-   "problems": [
-    "нет года основания"
    ]
   },
   {
@@ -1581,7 +1437,7 @@
    "industries": [
     "Q112165405"
    ],
-   "founded": 1904,
+   "founded": 1865,
    "exchange": "Париж",
    "ticker": "LR",
    "founders": [],
@@ -1613,7 +1469,7 @@
    "employees_old": true,
    "sector_group": null,
    "notes": [
-    "в Wikidata несколько годов основания (1904, 1953) — взят ранний"
+    "в Wikidata несколько годов (1904, 1953) — взят год из карточки Википедии: 1865"
    ],
    "problems": [
     "сектор не определён: Q112165405"
@@ -2246,7 +2102,7 @@
    "employees_old": true,
    "sector_group": "Энергетика и сырьё",
    "notes": [
-    "год основания взят из таблицы индекса"
+    "год основания взят из карточки Википедии"
    ],
    "problems": [
     "несколько стран: Ирландия, Великобритания"
@@ -2568,7 +2424,7 @@
    "sector": null,
    "sectors": [],
    "industries": [],
-   "founded": 1979,
+   "founded": 1988,
    "exchange": "Йоханнесбург",
    "ticker": null,
    "founders": [
@@ -2592,7 +2448,7 @@
    "employees_old": true,
    "sector_group": null,
    "notes": [
-    "в Wikidata несколько годов основания (1979, 1987, 1988) — взят ранний"
+    "в Wikidata несколько годов (1979, 1987, 1988) — взят год из карточки Википедии: 1988"
    ],
    "problems": [
     "сектор не определён: отрасль не указана"
@@ -3339,51 +3195,6 @@
    ]
   },
   {
-   "id": "Q474690",
-   "name": "Naturgy",
-   "name_ru": "Naturgy",
-   "aliases": [
-    "GASNF",
-    "Gas Natural"
-   ],
-   "country": "Испания",
-   "region": "Европа",
-   "sector": "Электроэнергетика",
-   "sectors": [
-    "Электроэнергетика"
-   ],
-   "industries": [
-    "public utility"
-   ],
-   "founded": null,
-   "exchange": "Мадрид",
-   "ticker": null,
-   "founders": [],
-   "ceo": [
-    "Франсиско Рейнес"
-   ],
-   "hq": [
-    "Мадрид"
-   ],
-   "popularity": 22,
-   "level": "сложный",
-   "idx": [],
-   "card": {
-    "hq_ru": "Мадрид",
-    "hq_en": "Madrid",
-    "ceo_ru": "Франсиско Рейнес",
-    "ceo_en": "Francisco Reynés"
-   },
-   "source": "https://www.wikidata.org/wiki/Q474690",
-   "employees": 6690,
-   "employees_date": null,
-   "employees_old": true,
-   "sector_group": "Энергетика и сырьё",
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
    "id": "Q1120899",
    "name": "Krasnoyarsk Dam",
    "name_ru": "Красноярская ГЭС",
@@ -3563,88 +3374,6 @@
    "sector_group": null,
    "problems": [
     "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q21161576",
-   "name": "FaZe Clan",
-   "name_ru": null,
-   "aliases": [
-    "FAZE",
-    "FaZe",
-    "FaZe Sniping",
-    "Фейз",
-    "Фейз Клан"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Видеоигры",
-   "sectors": [
-    "Видеоигры"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NASDAQ",
-   "ticker": "FAZE",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 20,
-   "level": "сложный",
-   "idx": [],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q21161576",
-   "sector_group": "Связь и медиа",
-   "notes": [
-    "сектор определён по типу объекта в Wikidata: public company, clan, esports team"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q28228137",
-   "name": "Traton",
-   "name_ru": "Traton",
-   "aliases": [
-    "8TRA",
-    "Traton Group",
-    "Volkswagen Truck & Bus"
-   ],
-   "country": "Германия",
-   "region": "Европа",
-   "sector": "Автомобили и автодетали",
-   "sectors": [
-    "Автомобили и автодетали"
-   ],
-   "industries": [
-    "automotive industry"
-   ],
-   "founded": null,
-   "exchange": "Франкфурт",
-   "ticker": "8TRA",
-   "founders": [],
-   "ceo": [
-    "Christian Levin"
-   ],
-   "hq": [
-    "Мюнхен"
-   ],
-   "popularity": 20,
-   "level": "сложный",
-   "idx": [],
-   "card": {
-    "hq_ru": "Мюнхен",
-    "hq_en": "Munich",
-    "ceo_ru": "Christian Levin",
-    "ceo_en": "Christian Levin"
-   },
-   "source": "https://www.wikidata.org/wiki/Q28228137",
-   "employees": 105000,
-   "employees_date": "2024-12-31",
-   "sector_group": "Транспорт",
-   "problems": [
-    "нет года основания"
    ]
   },
   {
@@ -4522,7 +4251,7 @@
    "sector": null,
    "sectors": [],
    "industries": [],
-   "founded": null,
+   "founded": 1992,
    "exchange": "Лондон",
    "ticker": null,
    "founders": [],
@@ -4534,10 +4263,12 @@
    "card": {},
    "source": "https://www.wikidata.org/wiki/Q1389790",
    "sector_group": null,
+   "notes": [
+    "год основания взят из карточки Википедии"
+   ],
    "problems": [
     "возможно, не компания: stock market index",
-    "сектор не определён: отрасль не указана",
-    "нет года основания"
+    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -4715,7 +4446,7 @@
    "sector": null,
    "sectors": [],
    "industries": [],
-   "founded": null,
+   "founded": 1990,
    "exchange": "Брюссель",
    "ticker": "BEL20",
    "founders": [],
@@ -4727,10 +4458,12 @@
    "card": {},
    "source": "https://www.wikidata.org/wiki/Q795831",
    "sector_group": null,
+   "notes": [
+    "год основания взят из карточки Википедии"
+   ],
    "problems": [
     "возможно, не компания: stock market index",
-    "сектор не определён: отрасль не указана",
-    "нет года основания"
+    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -4997,51 +4730,6 @@
    "problems": [
     "возможно, не компания: stock market index",
     "сектор не определён: отрасль не указана",
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q67389109",
-   "name": "Prosus",
-   "name_ru": null,
-   "aliases": [
-    "PROSY",
-    "PRX",
-    "Prosus N.V."
-   ],
-   "country": "Нидерланды",
-   "region": "Европа",
-   "sector": "Инвестиции и биржи",
-   "sectors": [
-    "Инвестиции и биржи"
-   ],
-   "industries": [
-    "investment"
-   ],
-   "founded": null,
-   "exchange": "Амстердам",
-   "ticker": "PRX",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Амстердам"
-   ],
-   "popularity": 17,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Амстердам",
-    "hq_en": "Amsterdam"
-   },
-   "source": "https://www.wikidata.org/wiki/Q67389109",
-   "revenue_usd": 5467000000,
-   "revenue_date": "2024-03-31",
-   "revenue_old": true,
-   "employees": 21048,
-   "employees_date": "2024-03-31",
-   "employees_old": true,
-   "sector_group": "Финансы",
-   "problems": [
     "нет года основания"
    ]
   },
@@ -5475,45 +5163,6 @@
    ],
    "problems": [
     "странное название: bpost"
-   ]
-  },
-  {
-   "id": "Q806653",
-   "name": "Erste Bank Polska",
-   "name_ru": "Erste Bank Polska",
-   "aliases": [
-    "Bank Zachodni WBK",
-    "SPL",
-    "Santander Bank Polska"
-   ],
-   "country": "Польша",
-   "region": "Европа",
-   "sector": "Банки",
-   "sectors": [
-    "Банки"
-   ],
-   "industries": [
-    "banking"
-   ],
-   "founded": null,
-   "exchange": "Варшава",
-   "ticker": "SPL",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Atrium 1"
-   ],
-   "popularity": 16,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Atrium 1",
-    "hq_en": "Atrium 1"
-   },
-   "source": "https://www.wikidata.org/wiki/Q806653",
-   "sector_group": "Финансы",
-   "problems": [
-    "нет года основания"
    ]
   },
   {
@@ -6147,7 +5796,7 @@
    "source": "https://www.wikidata.org/wiki/Q517117",
    "sector_group": null,
    "notes": [
-    "в Wikidata несколько годов основания (1875, 1917) — взят ранний"
+    "в Wikidata несколько годов (1875, 1917) — взят год из карточки Википедии: 1875"
    ],
    "problems": [
     "сектор не определён: отрасль не указана"
@@ -7062,47 +6711,6 @@
    ]
   },
   {
-   "id": "Q1141162",
-   "name": "Swire",
-   "name_ru": "Swire Group",
-   "aliases": [
-    "0019",
-    "0087",
-    "Swire Group",
-    "Swire Pacific",
-    "Taikoo"
-   ],
-   "country": "Великобритания",
-   "region": "Европа",
-   "sector": "Промышленное оборудование",
-   "sectors": [
-    "Промышленное оборудование"
-   ],
-   "industries": [
-    "conglomerate"
-   ],
-   "founded": null,
-   "exchange": "Лондон",
-   "ticker": null,
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Лондон"
-   ],
-   "popularity": 13,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Лондон",
-    "hq_en": "London"
-   },
-   "source": "https://www.wikidata.org/wiki/Q1141162",
-   "sector_group": "Промышленность",
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
    "id": "Q120371",
    "name": "Rapala",
    "name_ru": "Rapala VMC Corporation",
@@ -7390,7 +6998,7 @@
    "sector": null,
    "sectors": [],
    "industries": [],
-   "founded": null,
+   "founded": 1996,
    "exchange": "Франкфурт",
    "ticker": null,
    "founders": [],
@@ -7402,10 +7010,12 @@
    "card": {},
    "source": "https://www.wikidata.org/wiki/Q595622",
    "sector_group": null,
+   "notes": [
+    "год основания взят из карточки Википедии"
+   ],
    "problems": [
     "возможно, не компания: stock market index",
-    "сектор не определён: отрасль не указана",
-    "нет года основания"
+    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -7845,7 +7455,7 @@
    "source": "https://www.wikidata.org/wiki/Q1423176",
    "sector_group": null,
    "notes": [
-    "в Wikidata несколько годов основания (1871, 1950) — взят ранний"
+    "в Wikidata несколько годов (1871, 1950) — взят год из карточки Википедии: 1871"
    ],
    "problems": [
     "сектор не определён: отрасль не указана"
@@ -8925,89 +8535,6 @@
    ]
   },
   {
-   "id": "Q106581385",
-   "name": "Kyndryl",
-   "name_ru": null,
-   "aliases": [
-    "KD",
-    "KYNDRYL, INC. (New York, NY)",
-    "kyndryl.com"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Программы и облачные сервисы",
-   "sectors": [
-    "Программы и облачные сервисы"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "KD",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Нью-Йорк"
-   ],
-   "popularity": 11,
-   "level": "эксперт",
-   "idx": [
-    "SP400"
-   ],
-   "card": {
-    "hq_ru": "Нью-Йорк",
-    "hq_en": "New York City"
-   },
-   "source": "https://www.wikidata.org/wiki/Q106581385",
-   "sector_group": "Технологии",
-   "notes": [
-    "сектор взят из таблицы индекса: IT Consulting & Other Services"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q112860932",
-   "name": "Haleon",
-   "name_ru": "Haleon",
-   "aliases": [
-    "HLN",
-    "Haleon plc"
-   ],
-   "country": "Великобритания",
-   "region": "Европа",
-   "sector": "Фармацевтика",
-   "sectors": [
-    "Фармацевтика"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "Лондон",
-   "ticker": "HLN",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Уэйбридж"
-   ],
-   "popularity": 11,
-   "level": "эксперт",
-   "idx": [
-    "FTSE100"
-   ],
-   "card": {
-    "hq_ru": "Уэйбридж",
-    "hq_en": "Weybridge"
-   },
-   "source": "https://www.wikidata.org/wiki/Q112860932",
-   "sector_group": "Здоровье",
-   "notes": [
-    "сектор взят из таблицы индекса: Pharmaceuticals, Biotechnology and Marijuana Producers"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
    "id": "Q1131297",
    "name": "Lion",
    "name_ru": null,
@@ -9122,7 +8649,7 @@
    "sector": null,
    "sectors": [],
    "industries": [],
-   "founded": null,
+   "founded": 1984,
    "exchange": "NYSE",
    "ticker": null,
    "founders": [],
@@ -9134,10 +8661,12 @@
    "card": {},
    "source": "https://www.wikidata.org/wiki/Q1329524",
    "sector_group": null,
+   "notes": [
+    "год основания взят из карточки Википедии"
+   ],
    "problems": [
     "возможно, не компания: stock market index",
-    "сектор не определён: отрасль не указана",
-    "нет года основания"
+    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -9172,46 +8701,6 @@
    "sector_group": null,
    "problems": [
     "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q136341037",
-   "name": "Magnum Ice Cream",
-   "name_ru": null,
-   "aliases": [
-    "Heartbrand",
-    "MICC",
-    "TMICC",
-    "The Magnum Ice Cream Company"
-   ],
-   "country": "Нидерланды",
-   "region": "Европа",
-   "sector": "Продукты питания",
-   "sectors": [
-    "Продукты питания"
-   ],
-   "industries": [
-    "ice cream manufacturer"
-   ],
-   "founded": null,
-   "exchange": "Амстердам",
-   "ticker": "MICC",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Амстердам"
-   ],
-   "popularity": 11,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Амстердам",
-    "hq_en": "Amsterdam"
-   },
-   "source": "https://www.wikidata.org/wiki/Q136341037",
-   "sector_group": "Потребительские товары",
-   "problems": [
-    "нет года основания"
    ]
   },
   {
@@ -9741,51 +9230,6 @@
    ]
   },
   {
-   "id": "Q4900880",
-   "name": "MNC",
-   "name_ru": "MNC Group",
-   "aliases": [
-    "BHIT",
-    "Bhakti Investama",
-    "MNC Asia Holding",
-    "MNC Corporation",
-    "MNC Group",
-    "PT MNC Asia Holding Tbk"
-   ],
-   "country": "Индонезия",
-   "region": "Азия",
-   "sector": "Медиа и стриминг",
-   "sectors": [
-    "Медиа и стриминг"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "Джакарта",
-   "ticker": "BHIT",
-   "founders": [
-    "Hary Tanoesoedibjo"
-   ],
-   "ceo": [],
-   "hq": [
-    "Джакарта"
-   ],
-   "popularity": 11,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Джакарта",
-    "hq_en": "Jakarta"
-   },
-   "source": "https://www.wikidata.org/wiki/Q4900880",
-   "sector_group": "Связь и медиа",
-   "notes": [
-    "сектор определён по типу объекта в Wikidata: conglomerate, media company, business"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
    "id": "Q503065",
    "name": "S&P/TSX 60",
    "name_ru": "S&P/TSX 60",
@@ -10165,55 +9609,6 @@
    ]
   },
   {
-   "id": "Q93520415",
-   "name": "Sea",
-   "name_ru": null,
-   "aliases": [
-    "931",
-    "Garena",
-    "Garena Interactive Holding Limited",
-    "SE",
-    "Sea Group",
-    "Sea Limited",
-    "Sea Ltd"
-   ],
-   "country": "Сингапур",
-   "region": "Азия",
-   "sector": "Электронная торговля",
-   "sectors": [
-    "Электронная торговля"
-   ],
-   "industries": [
-    "e-commerce"
-   ],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "SE",
-   "founders": [
-    "Форрест Ли"
-   ],
-   "ceo": [
-    "Форрест Ли"
-   ],
-   "hq": [
-    "Сингапур"
-   ],
-   "popularity": 11,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Сингапур",
-    "hq_en": "Singapore",
-    "ceo_ru": "Форрест Ли",
-    "ceo_en": "Forrest Li"
-   },
-   "source": "https://www.wikidata.org/wiki/Q93520415",
-   "sector_group": "Торговля",
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
    "id": "Q944760",
    "name": "Almirall",
    "name_ru": null,
@@ -10271,7 +9666,7 @@
    "sector": null,
    "sectors": [],
    "industries": [],
-   "founded": null,
+   "founded": 1993,
    "exchange": "NYSE",
    "ticker": null,
    "founders": [],
@@ -10283,10 +9678,12 @@
    "card": {},
    "source": "https://www.wikidata.org/wiki/Q998470",
    "sector_group": null,
+   "notes": [
+    "год основания взят из карточки Википедии"
+   ],
    "problems": [
     "нет страны",
-    "сектор не определён: отрасль не указана",
-    "нет года основания"
+    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -10366,43 +9763,6 @@
    "problems": [
     "сектор не определён: digital economy",
     "нет биржи"
-   ]
-  },
-  {
-   "id": "Q109464416",
-   "name": "LG Energy Solution",
-   "name_ru": null,
-   "aliases": [
-    "373220"
-   ],
-   "country": "Республика Корея",
-   "region": "Азия",
-   "sector": "Электроника и компьютеры",
-   "sectors": [
-    "Электроника и компьютеры"
-   ],
-   "industries": [
-    "battery industry"
-   ],
-   "founded": null,
-   "exchange": "Сеул",
-   "ticker": "373220",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Сеул"
-   ],
-   "popularity": 10,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Сеул",
-    "hq_en": "Seoul"
-   },
-   "source": "https://www.wikidata.org/wiki/Q109464416",
-   "sector_group": "Технологии",
-   "problems": [
-    "нет года основания"
    ]
   },
   {
@@ -10517,42 +9877,10 @@
    "source": "https://www.wikidata.org/wiki/Q1115350",
    "sector_group": null,
    "notes": [
-    "в Wikidata несколько годов основания (1948, 1966) — взят ранний"
+    "в Wikidata несколько годов (1948, 1966) — взят год из карточки Википедии: 1948"
    ],
    "problems": [
     "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q1117943",
-   "name": "TRW Automotive",
-   "name_ru": "TRW Automotive",
-   "aliases": [
-    "TRW"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Автомобили и автодетали",
-   "sectors": [
-    "Автомобили и автодетали"
-   ],
-   "industries": [
-    "automotive industry"
-   ],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "TRW",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 10,
-   "level": "эксперт",
-   "idx": [],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q1117943",
-   "sector_group": "Транспорт",
-   "problems": [
-    "нет года основания"
    ]
   },
   {
@@ -10684,7 +10012,7 @@
    "sector": null,
    "sectors": [],
    "industries": [],
-   "founded": null,
+   "founded": 1947,
    "exchange": "NYSE",
    "ticker": "GHC",
    "founders": [],
@@ -10705,12 +10033,12 @@
    "sector_group": null,
    "notes": [
     "страны в Wikidata нет — взята страна индекса",
+    "год основания взят из карточки Википедии",
     "биржа взята из SEC по тикеру индекса",
     "добавлена из индекса (SP400)"
    ],
    "problems": [
-    "сектор не определён: отрасль не указана",
-    "нет года основания"
+    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -10864,7 +10192,7 @@
    "source": "https://www.wikidata.org/wiki/Q19572998",
    "sector_group": "Потребительские товары",
    "notes": [
-    "в Wikidata несколько годов основания (1981, 2002) — взят ранний"
+    "в Wikidata несколько годов (1981, 2002) — взят год из карточки Википедии: 1981"
    ],
    "problems": [
     "нет страны"
@@ -11220,7 +10548,7 @@
    "sector": null,
    "sectors": [],
    "industries": [],
-   "founded": 1986,
+   "founded": 1983,
    "exchange": "Мумбаи (NSE)",
    "ticker": "AMBUJACEM",
    "founders": [],
@@ -11238,7 +10566,7 @@
    "source": "https://www.wikidata.org/wiki/Q459976",
    "sector_group": null,
    "notes": [
-    "в Wikidata несколько годов основания (1986, 1987) — взят ранний"
+    "в Wikidata несколько годов (1986, 1987) — взят год из карточки Википедии: 1983"
    ],
    "problems": [
     "сектор не определён: отрасль не указана"
@@ -11702,53 +11030,6 @@
    ]
   },
   {
-   "id": "Q135832869",
-   "name": "Versant",
-   "name_ru": null,
-   "aliases": [
-    "VSNT",
-    "Versant Media Group",
-    "Versant Media Group Inc."
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Медиа и стриминг",
-   "sectors": [
-    "Медиа и стриминг"
-   ],
-   "industries": [
-    "cable television",
-    "digital terrestrial television"
-   ],
-   "founded": null,
-   "exchange": "NASDAQ",
-   "ticker": "VSNT",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Нью-Йорк",
-    "Мидтаун"
-   ],
-   "popularity": 9,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {
-    "hq_ru": "Нью-Йорк",
-    "hq_en": "New York City"
-   },
-   "source": "https://www.wikidata.org/wiki/Q135832869",
-   "sector_group": "Связь и медиа",
-   "notes": [
-    "сектор по таблице индекса (Cable & Satellite) вместо Wikidata (Телеком)",
-    "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
    "id": "Q2306284",
    "name": "SPB Exchange - All Markets",
    "name_ru": "СПБ Биржа",
@@ -12014,52 +11295,6 @@
    ]
   },
   {
-   "id": "Q13636126",
-   "name": "Hilton Grand Vacations",
-   "name_ru": null,
-   "aliases": [
-    "HGV",
-    "Hilton Grand Vacations Company"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Туризм и отели",
-   "sectors": [
-    "Туризм и отели"
-   ],
-   "industries": [
-    "timeshare"
-   ],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "HGV",
-   "founders": [
-    "Hilton Inc."
-   ],
-   "ceo": [],
-   "hq": [
-    "Орландо"
-   ],
-   "popularity": 7,
-   "level": "эксперт",
-   "idx": [
-    "SP400"
-   ],
-   "card": {
-    "hq_ru": "Орландо",
-    "hq_en": "Orlando"
-   },
-   "source": "https://www.wikidata.org/wiki/Q13636126",
-   "sector_group": "Транспорт",
-   "notes": [
-    "сектор определён по типу объекта в Wikidata: hotel chain, business",
-    "добавлена из индекса (SP400)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
    "id": "Q1812555",
    "name": "Leggett & Platt",
    "name_ru": null,
@@ -12239,52 +11474,6 @@
    ]
   },
   {
-   "id": "Q5375992",
-   "name": "Endeavour Mining",
-   "name_ru": null,
-   "aliases": [],
-   "country": "Канада",
-   "region": "Северная Америка",
-   "sector": "Металлы и добыча",
-   "sectors": [
-    "Металлы и добыча"
-   ],
-   "industries": [
-    "gold",
-    "mining"
-   ],
-   "founded": null,
-   "exchange": "Торонто",
-   "ticker": null,
-   "founders": [],
-   "ceo": [
-    "Sébastien de Montessus",
-    "Иян Давид Кокерилл"
-   ],
-   "hq": [
-    "Ванкувер"
-   ],
-   "popularity": 7,
-   "level": "эксперт",
-   "idx": [
-    "FTSE100"
-   ],
-   "card": {
-    "hq_ru": "Ванкувер",
-    "hq_en": "Vancouver",
-    "ceo_ru": "Иян Давид Кокерилл",
-    "ceo_en": "Ian Cockerill"
-   },
-   "source": "https://www.wikidata.org/wiki/Q5375992",
-   "sector_group": "Энергетика и сырьё",
-   "notes": [
-    "добавлена из индекса (FTSE100)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
    "id": "Q97164583",
    "name": "SharkNinja",
    "name_ru": null,
@@ -12425,93 +11614,6 @@
    ]
   },
   {
-   "id": "Q4836852",
-   "name": "BWX Technologies",
-   "name_ru": "BWX Technologies",
-   "aliases": [
-    "BWXT"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Авиация, космос и оборона",
-   "sectors": [
-    "Авиация, космос и оборона"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "BWXT",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Линчберг"
-   ],
-   "popularity": 6,
-   "level": "эксперт",
-   "idx": [
-    "SP400"
-   ],
-   "card": {
-    "hq_ru": "Линчберг",
-    "hq_en": "Lynchburg"
-   },
-   "source": "https://www.wikidata.org/wiki/Q4836852",
-   "revenue_usd": 2496000000,
-   "revenue_date": "2023-01-01",
-   "revenue_old": true,
-   "sector_group": "Промышленность",
-   "notes": [
-    "сектор взят из таблицы индекса: Aerospace & Defense",
-    "добавлена из индекса (SP400)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q48801091",
-   "name": "Constellation Software",
-   "name_ru": null,
-   "aliases": [
-    "CNSWF",
-    "CSU"
-   ],
-   "country": "Канада",
-   "region": "Северная Америка",
-   "sector": "Программы и облачные сервисы",
-   "sectors": [
-    "Программы и облачные сервисы"
-   ],
-   "industries": [
-    "IT service management"
-   ],
-   "founded": null,
-   "exchange": "Торонто",
-   "ticker": "CSU",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Торонто"
-   ],
-   "popularity": 6,
-   "level": "эксперт",
-   "idx": [
-    "TSX60"
-   ],
-   "card": {
-    "hq_ru": "Торонто",
-    "hq_en": "Toronto"
-   },
-   "source": "https://www.wikidata.org/wiki/Q48801091",
-   "sector_group": "Технологии",
-   "notes": [
-    "добавлена из индекса (TSX60)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
    "id": "Q5009635",
    "name": "CCL Industries",
    "name_ru": null,
@@ -12634,55 +11736,6 @@
    ]
   },
   {
-   "id": "Q6819305",
-   "name": "Meridian Energy",
-   "name_ru": null,
-   "aliases": [
-    "MERIDIAN ENERGY LIMITED",
-    "MEZ",
-    "Meridian Energy Limited"
-   ],
-   "country": "Новая Зеландия",
-   "region": "Австралия и Океания",
-   "sector": "Электроэнергетика",
-   "sectors": [
-    "Электроэнергетика"
-   ],
-   "industries": [
-    "electric power industry",
-    "trade of electricity"
-   ],
-   "founded": null,
-   "exchange": "Сидней",
-   "ticker": "MEZ",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Веллингтон"
-   ],
-   "popularity": 6,
-   "level": "эксперт",
-   "idx": [
-    "ASX200"
-   ],
-   "card": {
-    "hq_ru": "Веллингтон",
-    "hq_en": "Wellington"
-   },
-   "source": "https://www.wikidata.org/wiki/Q6819305",
-   "market_cap_usd": 7655146602,
-   "market_cap_date": "2021-11-18",
-   "market_cap_currency": "AUD",
-   "market_cap_stale": true,
-   "sector_group": "Энергетика и сырьё",
-   "notes": [
-    "добавлена из индекса (ASX200)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
    "id": "Q835518",
    "name": "EL5-Energo",
    "name_ru": "ЭЛ5-Энерго",
@@ -12773,86 +11826,6 @@
    ]
   },
   {
-   "id": "Q104842834",
-   "name": "Avantor",
-   "name_ru": "Avantor",
-   "aliases": [
-    "AVTR"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Биотехнологии",
-   "sectors": [
-    "Биотехнологии"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "AVTR",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 5,
-   "level": "эксперт",
-   "idx": [
-    "SP400"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q104842834",
-   "sector_group": "Здоровье",
-   "notes": [
-    "страны в Wikidata нет — взята страна индекса",
-    "сектор взят из таблицы индекса: Life Sciences Tools & Services",
-    "добавлена из индекса (SP400)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q109539474",
-   "name": "TD SYNNEX",
-   "name_ru": null,
-   "aliases": [
-    "SNX"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Электроника и компьютеры",
-   "sectors": [
-    "Электроника и компьютеры"
-   ],
-   "industries": [
-    "IT service management"
-   ],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "SNX",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Фримонт"
-   ],
-   "popularity": 5,
-   "level": "эксперт",
-   "idx": [
-    "SP400"
-   ],
-   "card": {
-    "hq_ru": "Фримонт",
-    "hq_en": "Fremont"
-   },
-   "source": "https://www.wikidata.org/wiki/Q109539474",
-   "sector_group": "Технологии",
-   "notes": [
-    "сектор по таблице индекса (Technology Distributors) вместо Wikidata (Программы и облачные сервисы)",
-    "добавлена из индекса (SP400)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
    "id": "Q1105518",
    "name": "Codan",
    "name_ru": "Codan",
@@ -12905,50 +11878,6 @@
    ]
   },
   {
-   "id": "Q133824445",
-   "name": "Brookfield Asset Management",
-   "name_ru": null,
-   "aliases": [],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Инвестиции и биржи",
-   "sectors": [
-    "Инвестиции и биржи"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "Торонто",
-   "ticker": "BAM",
-   "founders": [],
-   "ceo": [
-    "Connor Teskey"
-   ],
-   "hq": [
-    "Нью-Йорк"
-   ],
-   "popularity": 5,
-   "level": "эксперт",
-   "idx": [
-    "TSX60"
-   ],
-   "card": {
-    "hq_ru": "Нью-Йорк",
-    "hq_en": "New York",
-    "ceo_ru": "Connor Teskey",
-    "ceo_en": "Connor Teskey"
-   },
-   "source": "https://www.wikidata.org/wiki/Q133824445",
-   "sector_group": "Финансы",
-   "notes": [
-    "сектор взят из таблицы индекса: Financial Services",
-    "биржа — основная биржа страны индекса",
-    "добавлена из индекса (TSX60)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
    "id": "Q1667422",
    "name": "MTS-Bank",
    "name_ru": "МТС-Банк",
@@ -12991,43 +11920,6 @@
    ],
    "problems": [
     "найдена по названию с сайта Мосбиржи (в Wikidata нет тикера) — проверить, та ли компания"
-   ]
-  },
-  {
-   "id": "Q17152633",
-   "name": "Life360",
-   "name_ru": null,
-   "aliases": [],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Программы и облачные сервисы",
-   "sectors": [
-    "Программы и облачные сервисы"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NASDAQ",
-   "ticker": "LIF",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 5,
-   "level": "эксперт",
-   "idx": [
-    "ASX200",
-    "SP600"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q17152633",
-   "sector_group": "Технологии",
-   "notes": [
-    "страны в Wikidata нет — взята страна индекса",
-    "сектор определён по типу объекта в Wikidata: software, Wikipedia overview article, Wikidata item that needs to be split",
-    "биржа взята из SEC по тикеру индекса",
-    "добавлена из индекса (ASX200, SP600)"
-   ],
-   "problems": [
-    "нет года основания"
    ]
   },
   {
@@ -13126,96 +12018,6 @@
    ],
    "problems": [
     "найдена по названию с сайта Мосбиржи (в Wikidata нет тикера) — проверить, та ли компания"
-   ]
-  },
-  {
-   "id": "Q29025524",
-   "name": "Reece",
-   "name_ru": null,
-   "aliases": [
-    "REECE LIMITED",
-    "REH",
-    "Reece Group",
-    "Reece LTD",
-    "Reece Limited"
-   ],
-   "country": "Австралия",
-   "region": "Австралия и Океания",
-   "sector": "Розничные сети",
-   "sectors": [
-    "Розничные сети"
-   ],
-   "industries": [
-    "retail"
-   ],
-   "founded": null,
-   "exchange": "Сидней",
-   "ticker": "REH",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Мельбурн"
-   ],
-   "popularity": 5,
-   "level": "эксперт",
-   "idx": [
-    "ASX200"
-   ],
-   "card": {
-    "hq_ru": "Мельбурн",
-    "hq_en": "Melbourne"
-   },
-   "source": "https://www.wikidata.org/wiki/Q29025524",
-   "market_cap_usd": 9514317539,
-   "market_cap_date": "2021-11-18",
-   "market_cap_currency": "AUD",
-   "market_cap_stale": true,
-   "sector_group": "Торговля",
-   "notes": [
-    "добавлена из индекса (ASX200)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q30283915",
-   "name": "MKS Instruments",
-   "name_ru": "MKS Instruments",
-   "aliases": [],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Полупроводники",
-   "sectors": [
-    "Полупроводники"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NASDAQ",
-   "ticker": "MKSI",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Андовер"
-   ],
-   "popularity": 5,
-   "level": "эксперт",
-   "idx": [
-    "SP400"
-   ],
-   "card": {
-    "hq_ru": "Андовер",
-    "hq_en": "Andover"
-   },
-   "source": "https://www.wikidata.org/wiki/Q30283915",
-   "sector_group": "Технологии",
-   "notes": [
-    "сектор взят из таблицы индекса: Semiconductor Materials & Equipment",
-    "биржа взята из SEC по тикеру индекса",
-    "добавлена из индекса (SP400)"
-   ],
-   "problems": [
-    "нет года основания"
    ]
   },
   {
@@ -13354,87 +12156,6 @@
    ]
   },
   {
-   "id": "Q106238038",
-   "name": "Western Alliance Bancorporation",
-   "name_ru": null,
-   "aliases": [
-    "WAL"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Банки",
-   "sectors": [
-    "Банки"
-   ],
-   "industries": [
-    "bank"
-   ],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "WAL",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 4,
-   "level": "эксперт",
-   "idx": [
-    "SP400"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q106238038",
-   "sector_group": "Финансы",
-   "notes": [
-    "добавлена из индекса (SP400)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q125030348",
-   "name": "Celsius",
-   "name_ru": null,
-   "aliases": [
-    "Celsius Holdings",
-    "Celsius Holdings, Inc."
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Напитки",
-   "sectors": [
-    "Напитки"
-   ],
-   "industries": [
-    "beverage industry"
-   ],
-   "founded": null,
-   "exchange": "NASDAQ",
-   "ticker": "CELH",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Бока-Ратон"
-   ],
-   "popularity": 4,
-   "level": "эксперт",
-   "idx": [
-    "SP400"
-   ],
-   "card": {
-    "hq_ru": "Бока-Ратон",
-    "hq_en": "Boca Raton"
-   },
-   "source": "https://www.wikidata.org/wiki/Q125030348",
-   "sector_group": "Потребительские товары",
-   "notes": [
-    "биржа взята из SEC по тикеру индекса",
-    "добавлена из индекса (SP400)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
    "id": "Q132559920",
    "name": "Lion Finance",
    "name_ru": null,
@@ -13557,50 +12278,6 @@
    ],
    "problems": [
     "незнакомая биржа: Chicago Board Options Exchange"
-   ]
-  },
-  {
-   "id": "Q30693638",
-   "name": "Medical Properties Trust",
-   "name_ru": null,
-   "aliases": [
-    "MPW",
-    "Medical Properties Trust, Inc"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Недвижимость",
-   "sectors": [
-    "Недвижимость"
-   ],
-   "industries": [
-    "real estate investment trust"
-   ],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "MPW",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Бирмингем"
-   ],
-   "popularity": 4,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {
-    "hq_ru": "Бирмингем",
-    "hq_en": "Birmingham"
-   },
-   "source": "https://www.wikidata.org/wiki/Q30693638",
-   "sector_group": "Финансы",
-   "notes": [
-    "сектор по таблице индекса (Health Care REITs) вместо Wikidata (Инвестиции и биржи)",
-    "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "нет года основания"
    ]
   },
   {
@@ -13742,42 +12419,6 @@
    ]
   },
   {
-   "id": "Q5329659",
-   "name": "East West Bancorp",
-   "name_ru": null,
-   "aliases": [
-    "EWBC"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Банки",
-   "sectors": [
-    "Банки"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NASDAQ",
-   "ticker": "EWBC",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 4,
-   "level": "эксперт",
-   "idx": [
-    "SP400"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q5329659",
-   "sector_group": "Финансы",
-   "notes": [
-    "сектор взят из таблицы индекса: Regional Banks",
-    "добавлена из индекса (SP400)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
    "id": "Q5972875",
    "name": "IOOF",
    "name_ru": null,
@@ -13823,95 +12464,6 @@
    ]
   },
   {
-   "id": "Q6545004",
-   "name": "Life Time",
-   "name_ru": null,
-   "aliases": [
-    "LTM",
-    "Life Time Athletic",
-    "Life Time Fitness",
-    "Lifetime Fitness"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Туризм и отели",
-   "sectors": [
-    "Туризм и отели"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "LTM",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Иден-Прери",
-    "Шанхассен"
-   ],
-   "popularity": 4,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {
-    "hq_ru": "Иден-Прери",
-    "hq_en": "Eden Prairie"
-   },
-   "source": "https://www.wikidata.org/wiki/Q6545004",
-   "sector_group": "Транспорт",
-   "notes": [
-    "сектор определён по типу объекта в Wikidata: public company, health club, business",
-    "сектор по таблице индекса (Leisure Facilities) вместо Wikidata (Медтехника и клиники)",
-    "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q6715200",
-   "name": "MDU Resources",
-   "name_ru": null,
-   "aliases": [
-    "MDU",
-    "Montana-Dakota Utilities"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Строительство и материалы",
-   "sectors": [
-    "Строительство и материалы"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "MDU",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Бисмарк"
-   ],
-   "popularity": 4,
-   "level": "эксперт",
-   "idx": [
-    "SP400",
-    "SP600"
-   ],
-   "card": {
-    "hq_ru": "Бисмарк",
-    "hq_en": "Bismarck"
-   },
-   "source": "https://www.wikidata.org/wiki/Q6715200",
-   "sector_group": "Промышленность",
-   "notes": [
-    "сектор взят из таблицы индекса: Construction Materials",
-    "добавлена из индекса (SP400, SP600)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
    "id": "Q7894082",
    "name": "Universal Technical Institute",
    "name_ru": null,
@@ -13950,219 +12502,6 @@
    ],
    "problems": [
     "сектор не определён: education"
-   ]
-  },
-  {
-   "id": "Q7945867",
-   "name": "W. P. Carey",
-   "name_ru": null,
-   "aliases": [
-    "W. P. Carey & Co.",
-    "WPC"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Недвижимость",
-   "sectors": [
-    "Недвижимость"
-   ],
-   "industries": [
-    "real estate investment trust"
-   ],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "WPC",
-   "founders": [
-    "William P. Carey"
-   ],
-   "ceo": [],
-   "hq": [
-    "Нью-Йорк"
-   ],
-   "popularity": 4,
-   "level": "эксперт",
-   "idx": [
-    "SP400"
-   ],
-   "card": {
-    "hq_ru": "Нью-Йорк",
-    "hq_en": "New York City"
-   },
-   "source": "https://www.wikidata.org/wiki/Q7945867",
-   "sector_group": "Финансы",
-   "notes": [
-    "сектор по таблице индекса (Diversified REITs) вместо Wikidata (Инвестиции и биржи)",
-    "добавлена из индекса (SP400)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q106238955",
-   "name": "Northern Star Resources",
-   "name_ru": "Northern Star Resources",
-   "aliases": [
-    "NST",
-    "Northern Star Resources LTD",
-    "Northern Star Resources Limited"
-   ],
-   "country": "Австралия",
-   "region": "Австралия и Океания",
-   "sector": "Металлы и добыча",
-   "sectors": [
-    "Металлы и добыча"
-   ],
-   "industries": [
-    "mining"
-   ],
-   "founded": null,
-   "exchange": "Сидней",
-   "ticker": "NST",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 3,
-   "level": "эксперт",
-   "idx": [
-    "ASX200"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q106238955",
-   "market_cap_usd": 7999508639,
-   "market_cap_date": "2021-11-18",
-   "market_cap_currency": "AUD",
-   "market_cap_stale": true,
-   "sector_group": "Энергетика и сырьё",
-   "notes": [
-    "страны в Wikidata нет — взята страна индекса",
-    "добавлена из индекса (ASX200)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q106298409",
-   "name": "Lovisa",
-   "name_ru": null,
-   "aliases": [
-    "LOV",
-    "LOVISA HOLDINGS LIMITED",
-    "Lovisa Holdings Limited"
-   ],
-   "country": "Австралия",
-   "region": "Австралия и Океания",
-   "sector": "Розничные сети",
-   "sectors": [
-    "Розничные сети"
-   ],
-   "industries": [
-    "retail"
-   ],
-   "founded": null,
-   "exchange": "Сидней",
-   "ticker": "LOV",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 3,
-   "level": "эксперт",
-   "idx": [
-    "ASX200"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q106298409",
-   "market_cap_usd": 1596285625,
-   "market_cap_date": "2021-11-18",
-   "market_cap_currency": "AUD",
-   "market_cap_stale": true,
-   "sector_group": "Торговля",
-   "notes": [
-    "добавлена из индекса (ASX200)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q108541568",
-   "name": "Mineral Resources",
-   "name_ru": null,
-   "aliases": [
-    "MIN",
-    "Mineral Resources Limited"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Металлы и добыча",
-   "sectors": [
-    "Металлы и добыча"
-   ],
-   "industries": [
-    "mining"
-   ],
-   "founded": null,
-   "exchange": "Сидней",
-   "ticker": "MIN",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 3,
-   "level": "эксперт",
-   "idx": [
-    "ASX200"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q108541568",
-   "market_cap_usd": 5135973931,
-   "market_cap_date": "2021-11-18",
-   "market_cap_currency": "AUD",
-   "market_cap_stale": true,
-   "sector_group": "Энергетика и сырьё",
-   "notes": [
-    "добавлена из индекса (ASX200)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q109743452",
-   "name": "Zip Co",
-   "name_ru": null,
-   "aliases": [
-    "ZIP",
-    "Zip Co Limited"
-   ],
-   "country": "Австралия",
-   "region": "Австралия и Океания",
-   "sector": "Платежи и финтех",
-   "sectors": [
-    "Платежи и финтех"
-   ],
-   "industries": [
-    "fintech"
-   ],
-   "founded": null,
-   "exchange": "Сидней",
-   "ticker": "ZIP",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 3,
-   "level": "эксперт",
-   "idx": [
-    "ASX200"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q109743452",
-   "sector_group": "Финансы",
-   "notes": [
-    "добавлена из индекса (ASX200)"
-   ],
-   "problems": [
-    "нет года основания"
    ]
   },
   {
@@ -14301,416 +12640,6 @@
    ]
   },
   {
-   "id": "Q28407181",
-   "name": "Acadia Healthcare",
-   "name_ru": null,
-   "aliases": [
-    "ACHC",
-    "Acadia Healthcare Company",
-    "Acadia Healthcare Company, Inc."
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Медтехника и клиники",
-   "sectors": [
-    "Медтехника и клиники"
-   ],
-   "industries": [
-    "health care"
-   ],
-   "founded": null,
-   "exchange": "NASDAQ",
-   "ticker": "ACHC",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Франклин"
-   ],
-   "popularity": 3,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {
-    "hq_ru": "Франклин",
-    "hq_en": "Franklin"
-   },
-   "source": "https://www.wikidata.org/wiki/Q28407181",
-   "sector_group": "Здоровье",
-   "notes": [
-    "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q39052929",
-   "name": "Brighthouse Financial",
-   "name_ru": "Brighthouse Financial",
-   "aliases": [
-    "BHF"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Страхование",
-   "sectors": [
-    "Страхование"
-   ],
-   "industries": [
-    "insurance"
-   ],
-   "founded": null,
-   "exchange": "NASDAQ",
-   "ticker": "BHF",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 3,
-   "level": "эксперт",
-   "idx": [
-    "SP400"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q39052929",
-   "sector_group": "Финансы",
-   "notes": [
-    "добавлена из индекса (SP400)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q39052992",
-   "name": "Liquidity Services",
-   "name_ru": null,
-   "aliases": [],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Бизнес-услуги",
-   "sectors": [
-    "Бизнес-услуги"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NASDAQ",
-   "ticker": "LQDT",
-   "founders": [
-    "Bill Angrick"
-   ],
-   "ceo": [],
-   "hq": [],
-   "popularity": 3,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q39052992",
-   "sector_group": "Промышленность",
-   "notes": [
-    "страны в Wikidata нет — взята страна индекса",
-    "сектор взят из таблицы индекса: Diversified Support Services",
-    "биржа взята из SEC по тикеру индекса",
-    "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q4875704",
-   "name": "Beach Energy",
-   "name_ru": null,
-   "aliases": [
-    "BEACH ENERGY LIMITED",
-    "BEPTF",
-    "BPT"
-   ],
-   "country": "Австралия",
-   "region": "Австралия и Океания",
-   "sector": "Нефть и газ",
-   "sectors": [
-    "Нефть и газ"
-   ],
-   "industries": [
-    "petroleum industry"
-   ],
-   "founded": null,
-   "exchange": "Сидней",
-   "ticker": "BPT",
-   "founders": [
-    "Реджинальд Клауд Спригг"
-   ],
-   "ceo": [],
-   "hq": [],
-   "popularity": 3,
-   "level": "эксперт",
-   "idx": [
-    "ASX200"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q4875704",
-   "market_cap_usd": 1896185620,
-   "market_cap_date": "2021-11-18",
-   "market_cap_currency": "AUD",
-   "market_cap_stale": true,
-   "sector_group": "Энергетика и сырьё",
-   "notes": [
-    "добавлена из индекса (ASX200)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q4967421",
-   "name": "Bright Horizons",
-   "name_ru": null,
-   "aliases": [
-    "BFAM",
-    "Bright Horizons Family Solutions",
-    "Bright Horizons, LLC"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Розничные сети",
-   "sectors": [
-    "Розничные сети"
-   ],
-   "industries": [
-    "child care"
-   ],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "BFAM",
-   "founders": [
-    "Linda A. Mason",
-    "Roger H. Brown"
-   ],
-   "ceo": [],
-   "hq": [
-    "Уотертаун"
-   ],
-   "popularity": 3,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {
-    "hq_ru": "Уотертаун",
-    "hq_en": "Watertown"
-   },
-   "source": "https://www.wikidata.org/wiki/Q4967421",
-   "sector_group": "Торговля",
-   "notes": [
-    "сектор определён по типу объекта в Wikidata: retail chain, public company, enterprise",
-    "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q55075186",
-   "name": "Park Hotels & Resorts",
-   "name_ru": null,
-   "aliases": [
-    "PK"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Недвижимость",
-   "sectors": [
-    "Недвижимость"
-   ],
-   "industries": [
-    "hospitality industry"
-   ],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "PK",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 3,
-   "level": "эксперт",
-   "idx": [
-    "SP400"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q55075186",
-   "sector_group": "Финансы",
-   "notes": [
-    "тип объекта в Wikidata странный (real estate investment trust), но компания входит в индекс",
-    "сектор по таблице индекса (Hotel & Resort REITs) вместо Wikidata (Туризм и отели)",
-    "добавлена из индекса (SP400)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q56064089",
-   "name": "Pilbara Minerals",
-   "name_ru": "Pilbara Minerals",
-   "aliases": [
-    "PILBARA MINERALS LIMITED",
-    "PLS"
-   ],
-   "country": "Австралия",
-   "region": "Австралия и Океания",
-   "sector": "Металлы и добыча",
-   "sectors": [
-    "Металлы и добыча"
-   ],
-   "industries": [
-    "mining"
-   ],
-   "founded": null,
-   "exchange": "Сидней",
-   "ticker": "PLS",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 3,
-   "level": "эксперт",
-   "idx": [
-    "ASX200"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q56064089",
-   "market_cap_usd": 4745283502,
-   "market_cap_date": "2021-11-18",
-   "market_cap_currency": "AUD",
-   "market_cap_stale": true,
-   "sector_group": "Энергетика и сырьё",
-   "notes": [
-    "добавлена из индекса (ASX200)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q56280964",
-   "name": "Floor & Decor",
-   "name_ru": null,
-   "aliases": [
-    "FND",
-    "Floor and Decor"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Розничные сети",
-   "sectors": [
-    "Розничные сети"
-   ],
-   "industries": [
-    "retail"
-   ],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "FND",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 3,
-   "level": "эксперт",
-   "idx": [
-    "SP400"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q56280964",
-   "sector_group": "Торговля",
-   "notes": [
-    "страны в Wikidata нет — взята страна индекса",
-    "добавлена из индекса (SP400)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q5696498",
-   "name": "Hecla Mining",
-   "name_ru": null,
-   "aliases": [
-    "HL"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Металлы и добыча",
-   "sectors": [
-    "Металлы и добыча"
-   ],
-   "industries": [
-    "mining"
-   ],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "HL",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Кёр-д’Ален"
-   ],
-   "popularity": 3,
-   "level": "эксперт",
-   "idx": [
-    "SP400"
-   ],
-   "card": {
-    "hq_ru": "Кёр-д’Ален",
-    "hq_en": "Coeur d'Alene"
-   },
-   "source": "https://www.wikidata.org/wiki/Q5696498",
-   "sector_group": "Энергетика и сырьё",
-   "notes": [
-    "добавлена из индекса (SP400)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q5748967",
-   "name": "Hexcel",
-   "name_ru": null,
-   "aliases": [
-    "HXL"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Авиация, космос и оборона",
-   "sectors": [
-    "Авиация, космос и оборона"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "HXL",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 3,
-   "level": "эксперт",
-   "idx": [
-    "SP400"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q5748967",
-   "sector_group": "Промышленность",
-   "notes": [
-    "сектор взят из таблицы индекса: Aerospace & Defense",
-    "добавлена из индекса (SP400)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
    "id": "Q65066950",
    "name": "CNX Resources",
    "name_ru": null,
@@ -14835,90 +12764,6 @@
    ]
   },
   {
-   "id": "Q7974766",
-   "name": "Watsco",
-   "name_ru": null,
-   "aliases": [
-    "WSO"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Промышленное оборудование",
-   "sectors": [
-    "Промышленное оборудование"
-   ],
-   "industries": [
-    "heating, ventilation, and air conditioning"
-   ],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "WSO",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Майами"
-   ],
-   "popularity": 3,
-   "level": "эксперт",
-   "idx": [
-    "SP400"
-   ],
-   "card": {
-    "hq_ru": "Майами",
-    "hq_en": "Miami"
-   },
-   "source": "https://www.wikidata.org/wiki/Q7974766",
-   "sector_group": "Промышленность",
-   "notes": [
-    "сектор взят из таблицы индекса: Trading Companies & Distributors",
-    "добавлена из индекса (SP400)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q105563992",
-   "name": "MP Materials",
-   "name_ru": null,
-   "aliases": [
-    "MP"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Металлы и добыча",
-   "sectors": [
-    "Металлы и добыча"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "MP",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Лас-Вегас"
-   ],
-   "popularity": 2,
-   "level": "эксперт",
-   "idx": [
-    "SP400"
-   ],
-   "card": {
-    "hq_ru": "Лас-Вегас",
-    "hq_en": "Las Vegas"
-   },
-   "source": "https://www.wikidata.org/wiki/Q105563992",
-   "sector_group": "Энергетика и сырьё",
-   "notes": [
-    "сектор взят из таблицы индекса: Diversified Metals & Mining",
-    "добавлена из индекса (SP400)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
    "id": "Q107185599",
    "name": "Evolution Mining",
    "name_ru": null,
@@ -14931,7 +12776,7 @@
    "sector": null,
    "sectors": [],
    "industries": [],
-   "founded": null,
+   "founded": 2011,
    "exchange": "Сидней",
    "ticker": "EVN",
    "founders": [],
@@ -14951,132 +12796,11 @@
    "sector_group": null,
    "notes": [
     "страны в Wikidata нет — взята страна индекса",
+    "год основания взят из карточки Википедии",
     "добавлена из индекса (ASX200)"
    ],
    "problems": [
-    "сектор не определён: отрасль не указана",
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q107348258",
-   "name": "Endeavour",
-   "name_ru": null,
-   "aliases": [
-    "EDV",
-    "ENDEAVOUR GROUP LIMITED",
-    "Endeavour Group"
-   ],
-   "country": "Австралия",
-   "region": "Австралия и Океания",
-   "sector": "Розничные сети",
-   "sectors": [
-    "Розничные сети"
-   ],
-   "industries": [
-    "retail"
-   ],
-   "founded": null,
-   "exchange": "Сидней",
-   "ticker": "EDV",
-   "founders": [
-    "Woolworths Group"
-   ],
-   "ceo": [],
-   "hq": [],
-   "popularity": 2,
-   "level": "эксперт",
-   "idx": [
-    "ASX200"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q107348258",
-   "market_cap_usd": 8502976527,
-   "market_cap_date": "2021-11-18",
-   "market_cap_currency": "AUD",
-   "market_cap_stale": true,
-   "sector_group": "Торговля",
-   "notes": [
-    "добавлена из индекса (ASX200)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q109298364",
-   "name": "ArcBest",
-   "name_ru": null,
-   "aliases": [],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Перевозки и логистика",
-   "sectors": [
-    "Перевозки и логистика"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NASDAQ",
-   "ticker": "ARCB",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 2,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q109298364",
-   "sector_group": "Транспорт",
-   "notes": [
-    "страны в Wikidata нет — взята страна индекса",
-    "сектор взят из таблицы индекса: Cargo Ground Transportation",
-    "биржа взята из SEC по тикеру индекса",
-    "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q109625725",
-   "name": "EBOS GROUP LIMITED",
-   "name_ru": null,
-   "aliases": [
-    "EBO"
-   ],
-   "country": "Новая Зеландия",
-   "region": "Австралия и Океания",
-   "sector": "Медтехника и клиники",
-   "sectors": [
-    "Медтехника и клиники"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "Сидней",
-   "ticker": "EBO",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 2,
-   "level": "эксперт",
-   "idx": [
-    "ASX200"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q109625725",
-   "market_cap_usd": 3818910352,
-   "market_cap_date": "2021-11-18",
-   "market_cap_currency": "AUD",
-   "market_cap_stale": true,
-   "sector_group": "Здоровье",
-   "notes": [
-    "сектор взят из таблицы индекса: Healthcare",
-    "добавлена из индекса (ASX200)"
-   ],
-   "problems": [
-    "нет года основания"
+    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -15091,7 +12815,7 @@
    "sector": null,
    "sectors": [],
    "industries": [],
-   "founded": null,
+   "founded": 2003,
    "exchange": "Сидней",
    "ticker": "PRU",
    "founders": [],
@@ -15110,47 +12834,11 @@
    "market_cap_stale": true,
    "sector_group": null,
    "notes": [
+    "год основания взят из карточки Википедии",
     "добавлена из индекса (ASX200)"
    ],
    "problems": [
-    "сектор не определён: отрасль не указана",
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q112061872",
-   "name": "Tourmaline Oil",
-   "name_ru": null,
-   "aliases": [],
-   "country": "Канада",
-   "region": "Северная Америка",
-   "sector": "Нефть и газ",
-   "sectors": [
-    "Нефть и газ"
-   ],
-   "industries": [
-    "petroleum industry"
-   ],
-   "founded": null,
-   "exchange": "Торонто",
-   "ticker": "TOU",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 2,
-   "level": "эксперт",
-   "idx": [
-    "TSX60"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q112061872",
-   "sector_group": "Энергетика и сырьё",
-   "notes": [
-    "биржа — основная биржа страны индекса",
-    "добавлена из индекса (TSX60)"
-   ],
-   "problems": [
-    "нет года основания"
+    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -15163,7 +12851,7 @@
    "sector": null,
    "sectors": [],
    "industries": [],
-   "founded": null,
+   "founded": 2014,
    "exchange": "Сидней",
    "ticker": "DRO",
    "founders": [],
@@ -15183,12 +12871,12 @@
    "source": "https://www.wikidata.org/wiki/Q112074473",
    "sector_group": null,
    "notes": [
+    "год основания взят из карточки Википедии",
     "биржа — основная биржа страны индекса",
     "добавлена из индекса (ASX200)"
    ],
    "problems": [
-    "сектор не определён: отрасль не указана",
-    "нет года основания"
+    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -15242,7 +12930,7 @@
     "Банки"
    ],
    "industries": [],
-   "founded": null,
+   "founded": 1986,
    "exchange": null,
    "ticker": null,
    "founders": [],
@@ -15263,126 +12951,11 @@
    "sector_group": "Финансы",
    "notes": [
     "сектор взят из таблицы индекса: Asset Management & Custody Banks",
+    "год основания взят из карточки Википедии",
     "добавлена из индекса (SP600)"
    ],
    "problems": [
-    "нет года основания",
     "нет биржи"
-   ]
-  },
-  {
-   "id": "Q115803672",
-   "name": "Corebridge Financial",
-   "name_ru": null,
-   "aliases": [
-    "CRBG"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Банки",
-   "sectors": [
-    "Банки"
-   ],
-   "industries": [
-    "financial services"
-   ],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "CRBG",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 2,
-   "level": "эксперт",
-   "idx": [
-    "SP400"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q115803672",
-   "revenue_usd": 26679000000,
-   "revenue_date": "2022-01-01",
-   "revenue_old": true,
-   "sector_group": "Финансы",
-   "notes": [
-    "страны в Wikidata нет — взята страна индекса",
-    "добавлена из индекса (SP400)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q119844805",
-   "name": "Hamilton Lane",
-   "name_ru": null,
-   "aliases": [
-    "HLNE",
-    "Hamilton Lane Inc."
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Банки",
-   "sectors": [
-    "Банки"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NASDAQ",
-   "ticker": "HLNE",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 2,
-   "level": "эксперт",
-   "idx": [
-    "SP400"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q119844805",
-   "sector_group": "Финансы",
-   "notes": [
-    "страны в Wikidata нет — взята страна индекса",
-    "сектор взят из таблицы индекса: Asset Management & Custody Banks",
-    "добавлена из индекса (SP400)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q125936376",
-   "name": "ACM Research",
-   "name_ru": null,
-   "aliases": [],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Полупроводники",
-   "sectors": [
-    "Полупроводники"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NASDAQ",
-   "ticker": "ACMR",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 2,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q125936376",
-   "sector_group": "Технологии",
-   "notes": [
-    "страны в Wikidata нет — взята страна индекса",
-    "сектор взят из таблицы индекса: Semiconductor Materials & Equipment",
-    "биржа взята из SEC по тикеру индекса",
-    "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "нет года основания"
    ]
   },
   {
@@ -15417,160 +12990,6 @@
     "сектор взят из таблицы индекса: Oil & Gas Equipment & Services",
     "биржа взята из SEC по тикеру индекса",
     "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q131686073",
-   "name": "Worthington Steel",
-   "name_ru": null,
-   "aliases": [],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Металлы и добыча",
-   "sectors": [
-    "Металлы и добыча"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "WS",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 2,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q131686073",
-   "sector_group": "Энергетика и сырьё",
-   "notes": [
-    "страны в Wikidata нет — взята страна индекса",
-    "сектор взят из таблицы индекса: Steel",
-    "биржа взята из SEC по тикеру индекса",
-    "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q136815592",
-   "name": "Heartland Express",
-   "name_ru": null,
-   "aliases": [
-    "HTDL",
-    "Heartland Express, Inc."
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Перевозки и логистика",
-   "sectors": [
-    "Перевозки и логистика"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NASDAQ",
-   "ticker": "HTDL",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Норт-Либерти"
-   ],
-   "popularity": 2,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {
-    "hq_ru": "Норт-Либерти",
-    "hq_en": "North Liberty"
-   },
-   "source": "https://www.wikidata.org/wiki/Q136815592",
-   "sector_group": "Транспорт",
-   "notes": [
-    "сектор взят из таблицы индекса: Cargo Ground Transportation",
-    "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q137009694",
-   "name": "Marten Transport",
-   "name_ru": null,
-   "aliases": [
-    "MRTN"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Перевозки и логистика",
-   "sectors": [
-    "Перевозки и логистика"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NASDAQ",
-   "ticker": "MRTN",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Mondovi"
-   ],
-   "popularity": 2,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {
-    "hq_ru": "Mondovi",
-    "hq_en": "Mondovi"
-   },
-   "source": "https://www.wikidata.org/wiki/Q137009694",
-   "sector_group": "Транспорт",
-   "notes": [
-    "сектор взят из таблицы индекса: Cargo Ground Transportation",
-    "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q137115400",
-   "name": "Solstice Advanced Materials",
-   "name_ru": null,
-   "aliases": [],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Химия и удобрения",
-   "sectors": [
-    "Химия и удобрения"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NASDAQ",
-   "ticker": "SOLS",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 2,
-   "level": "эксперт",
-   "idx": [
-    "SP400"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q137115400",
-   "sector_group": "Энергетика и сырьё",
-   "notes": [
-    "сектор взят из таблицы индекса: Specialty Chemicals",
-    "биржа взята из SEC по тикеру индекса",
-    "добавлена из индекса (SP400)"
    ],
    "problems": [
     "нет года основания"
@@ -15626,7 +13045,7 @@
    "revenue_old": true,
    "sector_group": null,
    "notes": [
-    "в Wikidata несколько годов основания (1980, 1982) — взят ранний",
+    "в Wikidata несколько годов (1980, 1982) — взят год из карточки Википедии: 1980",
     "добавлена из индекса (SP500)"
    ],
    "problems": [
@@ -15755,181 +13174,6 @@
    ]
   },
   {
-   "id": "Q4727688",
-   "name": "Alkermes",
-   "name_ru": null,
-   "aliases": [
-    "ALKS"
-   ],
-   "country": "Ирландия",
-   "region": "Европа",
-   "sector": "Фармацевтика",
-   "sectors": [
-    "Фармацевтика"
-   ],
-   "industries": [
-    "pharmaceutical industry"
-   ],
-   "founded": null,
-   "exchange": "NASDAQ",
-   "ticker": "ALKS",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Дублин"
-   ],
-   "popularity": 2,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {
-    "hq_ru": "Дублин",
-    "hq_en": "Dublin"
-   },
-   "source": "https://www.wikidata.org/wiki/Q4727688",
-   "sector_group": "Здоровье",
-   "notes": [
-    "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q4789628",
-   "name": "Argo Investments",
-   "name_ru": null,
-   "aliases": [
-    "ARG",
-    "ARGO INVESTMENTS LIMITED",
-    "Argo Investments Limited"
-   ],
-   "country": "Австралия",
-   "region": "Австралия и Океания",
-   "sector": "Инвестиции и биржи",
-   "sectors": [
-    "Инвестиции и биржи"
-   ],
-   "industries": [
-    "investment"
-   ],
-   "founded": null,
-   "exchange": "Сидней",
-   "ticker": "ARG",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Аделаида"
-   ],
-   "popularity": 2,
-   "level": "эксперт",
-   "idx": [
-    "ASX200"
-   ],
-   "card": {
-    "hq_ru": "Аделаида",
-    "hq_en": "Adelaide"
-   },
-   "source": "https://www.wikidata.org/wiki/Q4789628",
-   "market_cap_usd": 4545061414,
-   "market_cap_date": "2021-11-18",
-   "market_cap_currency": "AUD",
-   "market_cap_stale": true,
-   "sector_group": "Финансы",
-   "notes": [
-    "добавлена из индекса (ASX200)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q4865759",
-   "name": "Yancoal Australia",
-   "name_ru": null,
-   "aliases": [
-    "YAL",
-    "Yancoal Australia Limited",
-    "Yancoal Australia Ltd"
-   ],
-   "country": "Австралия",
-   "region": "Австралия и Океания",
-   "sector": "Металлы и добыча",
-   "sectors": [
-    "Металлы и добыча"
-   ],
-   "industries": [
-    "mining"
-   ],
-   "founded": null,
-   "exchange": "Сидней",
-   "ticker": "YAL",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 2,
-   "level": "эксперт",
-   "idx": [
-    "ASX200"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q4865759",
-   "market_cap_usd": 2335512261,
-   "market_cap_date": "2021-11-18",
-   "market_cap_currency": "AUD",
-   "market_cap_stale": true,
-   "sector_group": "Энергетика и сырьё",
-   "notes": [
-    "добавлена из индекса (ASX200)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q48976878",
-   "name": "Berkshire Bank",
-   "name_ru": null,
-   "aliases": [
-    "BHLB"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Банки",
-   "sectors": [
-    "Банки"
-   ],
-   "industries": [
-    "bank"
-   ],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "BHLB",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Бостон"
-   ],
-   "popularity": 2,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {
-    "hq_ru": "Бостон",
-    "hq_en": "Boston"
-   },
-   "source": "https://www.wikidata.org/wiki/Q48976878",
-   "sector_group": "Финансы",
-   "notes": [
-    "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
    "id": "Q5028003",
    "name": "ALS",
    "name_ru": null,
@@ -16015,257 +13259,6 @@
    ]
   },
   {
-   "id": "Q5172422",
-   "name": "Corporate Office Properties Trust",
-   "name_ru": null,
-   "aliases": [
-    "CDP"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Недвижимость",
-   "sectors": [
-    "Недвижимость"
-   ],
-   "industries": [
-    "real estate investment trust"
-   ],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "CDP",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Колумбия"
-   ],
-   "popularity": 2,
-   "level": "эксперт",
-   "idx": [
-    "SP400"
-   ],
-   "card": {
-    "hq_ru": "Колумбия",
-    "hq_en": "Columbia"
-   },
-   "source": "https://www.wikidata.org/wiki/Q5172422",
-   "sector_group": "Финансы",
-   "notes": [
-    "сектор по таблице индекса (Office REITs) вместо Wikidata (Инвестиции и биржи)",
-    "добавлена из индекса (SP400)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q5452333",
-   "name": "First BanCorp",
-   "name_ru": null,
-   "aliases": [
-    "FBP",
-    "First Bank",
-    "FirstBank"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Банки",
-   "sectors": [
-    "Банки"
-   ],
-   "industries": [
-    "bank"
-   ],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "FBP",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Сан-Хуан"
-   ],
-   "popularity": 2,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {
-    "hq_ru": "Сан-Хуан",
-    "hq_en": "San Juan"
-   },
-   "source": "https://www.wikidata.org/wiki/Q5452333",
-   "sector_group": "Финансы",
-   "notes": [
-    "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q6042841",
-   "name": "Integrated Electrical Services",
-   "name_ru": null,
-   "aliases": [
-    "IES Holdings Incorporated",
-    "IESC"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Строительство и материалы",
-   "sectors": [
-    "Строительство и материалы"
-   ],
-   "industries": [
-    "construction"
-   ],
-   "founded": null,
-   "exchange": "NASDAQ",
-   "ticker": "IESC",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Хьюстон"
-   ],
-   "popularity": 2,
-   "level": "эксперт",
-   "idx": [
-    "SP400"
-   ],
-   "card": {
-    "hq_ru": "Хьюстон",
-    "hq_en": "Houston"
-   },
-   "source": "https://www.wikidata.org/wiki/Q6042841",
-   "sector_group": "Промышленность",
-   "notes": [
-    "добавлена из индекса (SP400)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q60745531",
-   "name": "Advanced Drainage Systems",
-   "name_ru": null,
-   "aliases": [
-    "ADS",
-    "WMS"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Строительство и материалы",
-   "sectors": [
-    "Строительство и материалы"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "WMS",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Хиллиард"
-   ],
-   "popularity": 2,
-   "level": "эксперт",
-   "idx": [
-    "SP400"
-   ],
-   "card": {
-    "hq_ru": "Хиллиард",
-    "hq_en": "Hilliard"
-   },
-   "source": "https://www.wikidata.org/wiki/Q60745531",
-   "sector_group": "Промышленность",
-   "notes": [
-    "сектор взят из таблицы индекса: Building Products",
-    "добавлена из индекса (SP400)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q7009312",
-   "name": "New Jersey Resources",
-   "name_ru": null,
-   "aliases": [
-    "NJR"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Электроэнергетика",
-   "sectors": [
-    "Электроэнергетика"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "NJR",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 2,
-   "level": "эксперт",
-   "idx": [
-    "SP400"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q7009312",
-   "sector_group": "Энергетика и сырьё",
-   "notes": [
-    "страны в Wikidata нет — взята страна индекса",
-    "сектор взят из таблицы индекса: Gas Utilities",
-    "добавлена из индекса (SP400)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q7084833",
-   "name": "Old Republic International",
-   "name_ru": null,
-   "aliases": [
-    "ORI"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Страхование",
-   "sectors": [
-    "Страхование"
-   ],
-   "industries": [
-    "insurance"
-   ],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "ORI",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Чикаго"
-   ],
-   "popularity": 2,
-   "level": "эксперт",
-   "idx": [
-    "SP400"
-   ],
-   "card": {
-    "hq_ru": "Чикаго",
-    "hq_en": "Chicago"
-   },
-   "source": "https://www.wikidata.org/wiki/Q7084833",
-   "sector_group": "Финансы",
-   "notes": [
-    "добавлена из индекса (SP400)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
    "id": "Q7209022",
    "name": "Polar Capital Technology Trust",
    "name_ru": null,
@@ -16302,47 +13295,6 @@
     "тип объекта в Wikidata странный (investment trust), но компания входит в индекс",
     "биржа — основная биржа страны индекса",
     "добавлена из индекса (FTSE100)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q7236078",
-   "name": "Powell Industries",
-   "name_ru": null,
-   "aliases": [
-    "POWL"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Промышленное оборудование",
-   "sectors": [
-    "Промышленное оборудование"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NASDAQ",
-   "ticker": "POWL",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Хьюстон"
-   ],
-   "popularity": 2,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {
-    "hq_ru": "Хьюстон",
-    "hq_en": "Houston"
-   },
-   "source": "https://www.wikidata.org/wiki/Q7236078",
-   "sector_group": "Промышленность",
-   "notes": [
-    "сектор взят из таблицы индекса: Electrical Components & Equipment",
-    "добавлена из индекса (SP600)"
    ],
    "problems": [
     "нет года основания"
@@ -16531,7 +13483,7 @@
    "sector": null,
    "sectors": [],
    "industries": [],
-   "founded": null,
+   "founded": 1988,
    "exchange": "Сидней",
    "ticker": "AIA",
    "founders": [],
@@ -16550,11 +13502,11 @@
    "market_cap_stale": true,
    "sector_group": null,
    "notes": [
+    "год основания взят из карточки Википедии",
     "добавлена из индекса (ASX200)"
    ],
    "problems": [
-    "сектор не определён: отрасль не указана",
-    "нет года основания"
+    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -16570,7 +13522,7 @@
    "sector": null,
    "sectors": [],
    "industries": [],
-   "founded": null,
+   "founded": 1913,
    "exchange": "Сидней",
    "ticker": "APE",
    "founders": [],
@@ -16590,11 +13542,11 @@
    "sector_group": null,
    "notes": [
     "страны в Wikidata нет — взята страна индекса",
+    "год основания взят из карточки Википедии",
     "добавлена из индекса (ASX200)"
    ],
    "problems": [
-    "сектор не определён: отрасль не указана",
-    "нет года основания"
+    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -16611,7 +13563,7 @@
    "sector": null,
    "sectors": [],
    "industries": [],
-   "founded": null,
+   "founded": 1949,
    "exchange": "Сидней",
    "ticker": "RWC",
    "founders": [],
@@ -16635,53 +13587,11 @@
    "market_cap_stale": true,
    "sector_group": null,
    "notes": [
+    "год основания взят из карточки Википедии",
     "добавлена из индекса (ASX200)"
    ],
    "problems": [
-    "сектор не определён: отрасль не указана",
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q107481791",
-   "name": "Whitehaven Coal",
-   "name_ru": null,
-   "aliases": [
-    "WHC",
-    "WHITEHAVEN COAL LIMITED"
-   ],
-   "country": "Австралия",
-   "region": "Австралия и Океания",
-   "sector": "Нефть и газ",
-   "sectors": [
-    "Нефть и газ"
-   ],
-   "industries": [
-    "mining of coal"
-   ],
-   "founded": null,
-   "exchange": "Сидней",
-   "ticker": "WHC",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "ASX200"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q107481791",
-   "market_cap_usd": 1689148605,
-   "market_cap_date": "2021-11-18",
-   "market_cap_currency": "AUD",
-   "market_cap_stale": true,
-   "sector_group": "Энергетика и сырьё",
-   "notes": [
-    "добавлена из индекса (ASX200)"
-   ],
-   "problems": [
-    "нет года основания"
+    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -16733,7 +13643,7 @@
    "sector": null,
    "sectors": [],
    "industries": [],
-   "founded": null,
+   "founded": 2016,
    "exchange": "Сидней",
    "ticker": "GQG",
    "founders": [],
@@ -16752,11 +13662,11 @@
    "market_cap_stale": true,
    "sector_group": null,
    "notes": [
+    "год основания взят из карточки Википедии",
     "добавлена из индекса (ASX200)"
    ],
    "problems": [
-    "сектор не определён: отрасль не указана",
-    "нет года основания"
+    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -16772,7 +13682,7 @@
    "sector": null,
    "sectors": [],
    "industries": [],
-   "founded": null,
+   "founded": 2006,
    "exchange": "Сидней",
    "ticker": "PNI",
    "founders": [],
@@ -16792,96 +13702,11 @@
    "sector_group": null,
    "notes": [
     "страны в Wikidata нет — взята страна индекса",
+    "год основания взят из карточки Википедии",
     "добавлена из индекса (ASX200)"
    ],
    "problems": [
-    "сектор не определён: отрасль не указана",
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q109626898",
-   "name": "4DMEDICAL LIMITED",
-   "name_ru": null,
-   "aliases": [
-    "4DX"
-   ],
-   "country": "Австралия",
-   "region": "Австралия и Океания",
-   "sector": "Медтехника и клиники",
-   "sectors": [
-    "Медтехника и клиники"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "Сидней",
-   "ticker": "4DX",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "ASX200"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q109626898",
-   "market_cap_usd": 242815818,
-   "market_cap_date": "2021-11-18",
-   "market_cap_currency": "AUD",
-   "market_cap_stale": true,
-   "sector_group": "Здоровье",
-   "notes": [
-    "страны в Wikidata нет — взята страна индекса",
-    "сектор взят из таблицы индекса: Healthcare",
-    "добавлена из индекса (ASX200)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q109627066",
-   "name": "NRW",
-   "name_ru": null,
-   "aliases": [
-    "NRW HOLDINGS LIMITED",
-    "NRW Holdings",
-    "NWH"
-   ],
-   "country": "Австралия",
-   "region": "Австралия и Океания",
-   "sector": "Строительство и материалы",
-   "sectors": [
-    "Строительство и материалы"
-   ],
-   "industries": [
-    "construction"
-   ],
-   "founded": null,
-   "exchange": "Сидней",
-   "ticker": "NWH",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "ASX200"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q109627066",
-   "market_cap_usd": 511325690,
-   "market_cap_date": "2021-11-18",
-   "market_cap_currency": "AUD",
-   "market_cap_stale": true,
-   "sector_group": "Промышленность",
-   "notes": [
-    "страны в Wikidata нет — взята страна индекса",
-    "добавлена из индекса (ASX200)"
-   ],
-   "problems": [
-    "нет года основания"
+    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -16899,7 +13724,7 @@
    "sector": null,
    "sectors": [],
    "industries": [],
-   "founded": null,
+   "founded": 1986,
    "exchange": "Сидней",
    "ticker": "RRL",
    "founders": [],
@@ -16918,11 +13743,11 @@
    "market_cap_stale": true,
    "sector_group": null,
    "notes": [
+    "год основания взят из карточки Википедии",
     "добавлена из индекса (ASX200)"
    ],
    "problems": [
-    "сектор не определён: отрасль не указана",
-    "нет года основания"
+    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -16938,7 +13763,7 @@
    "sector": null,
    "sectors": [],
    "industries": [],
-   "founded": null,
+   "founded": 2001,
    "exchange": "Сидней",
    "ticker": "RSG",
    "founders": [],
@@ -16962,11 +13787,11 @@
    "market_cap_stale": true,
    "sector_group": null,
    "notes": [
+    "год основания взят из карточки Википедии",
     "добавлена из индекса (ASX200)"
    ],
    "problems": [
-    "сектор не определён: отрасль не указана",
-    "нет года основания"
+    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -16985,7 +13810,7 @@
    "sector": null,
    "sectors": [],
    "industries": [],
-   "founded": null,
+   "founded": 1987,
    "exchange": "Сидней",
    "ticker": "WGX",
    "founders": [],
@@ -17009,248 +13834,11 @@
    "market_cap_stale": true,
    "sector_group": null,
    "notes": [
+    "год основания взят из карточки Википедии",
     "добавлена из индекса (ASX200)"
    ],
    "problems": [
-    "сектор не определён: отрасль не указана",
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q110443096",
-   "name": "Resideo",
-   "name_ru": null,
-   "aliases": [
-    "REZI",
-    "Resideo Technologies",
-    "Resideo Technologies, Inc."
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Промышленное оборудование",
-   "sectors": [
-    "Промышленное оборудование"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "REZI",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q110443096",
-   "sector_group": "Промышленность",
-   "notes": [
-    "сектор взят из таблицы индекса: Trading Companies & Distributors",
-    "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q113560927",
-   "name": "Dorman products",
-   "name_ru": null,
-   "aliases": [],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Автомобили и автодетали",
-   "sectors": [
-    "Автомобили и автодетали"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NASDAQ",
-   "ticker": "DORM",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q113560927",
-   "sector_group": "Транспорт",
-   "notes": [
-    "сектор взят из таблицы индекса: Automotive Parts & Equipment",
-    "биржа взята из SEC по тикеру индекса",
-    "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q115056594",
-   "name": "Cohen & Steers",
-   "name_ru": null,
-   "aliases": [
-    "CNS"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Банки",
-   "sectors": [
-    "Банки"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "CNS",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q115056594",
-   "sector_group": "Финансы",
-   "notes": [
-    "сектор взят из таблицы индекса: Asset Management & Custody Banks",
-    "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q115056602",
-   "name": "Charter Hall",
-   "name_ru": null,
-   "aliases": [
-    "Charter Hall Group"
-   ],
-   "country": "Австралия",
-   "region": "Австралия и Океания",
-   "sector": "Недвижимость",
-   "sectors": [
-    "Недвижимость"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "Сидней",
-   "ticker": "CHC",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "ASX200"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q115056602",
-   "sector_group": "Финансы",
-   "notes": [
-    "страны в Wikidata нет — взята страна индекса",
-    "сектор взят из таблицы индекса: Real Estate",
-    "биржа — основная биржа страны индекса",
-    "добавлена из индекса (ASX200)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q117169721",
-   "name": "Azenta Life Sciences",
-   "name_ru": null,
-   "aliases": [
-    "AZTA"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Биотехнологии",
-   "sectors": [
-    "Биотехнологии"
-   ],
-   "industries": [
-    "biotechnology"
-   ],
-   "founded": null,
-   "exchange": "NASDAQ",
-   "ticker": "AZTA",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Берлингтон"
-   ],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {
-    "hq_ru": "Берлингтон",
-    "hq_en": "Burlington"
-   },
-   "source": "https://www.wikidata.org/wiki/Q117169721",
-   "revenue_usd": 555498000,
-   "revenue_date": "2022-01-01",
-   "revenue_old": true,
-   "employees": 1176,
-   "employees_date": "2023-03-16",
-   "employees_old": true,
-   "sector_group": "Здоровье",
-   "notes": [
-    "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q118905009",
-   "name": "CONMED",
-   "name_ru": null,
-   "aliases": [
-    "CNMD",
-    "CONMED Corporation"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Медтехника и клиники",
-   "sectors": [
-    "Медтехника и клиники"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NASDAQ",
-   "ticker": "CNMD",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Ларго"
-   ],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {
-    "hq_ru": "Ларго",
-    "hq_en": "Largo"
-   },
-   "source": "https://www.wikidata.org/wiki/Q118905009",
-   "sector_group": "Здоровье",
-   "notes": [
-    "сектор взят из таблицы индекса: Health Care Equipment",
-    "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "нет года основания"
+    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -17300,7 +13888,7 @@
    "sector": null,
    "sectors": [],
    "industries": [],
-   "founded": null,
+   "founded": 2015,
    "exchange": "Сидней",
    "ticker": "VNT",
    "founders": [],
@@ -17316,169 +13904,12 @@
    "sector_group": null,
    "notes": [
     "страны в Wikidata нет — взята страна индекса",
+    "год основания взят из карточки Википедии",
     "биржа — основная биржа страны индекса",
     "добавлена из индекса (ASX200)"
    ],
    "problems": [
-    "сектор не определён: отрасль не указана",
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q121096624",
-   "name": "Vita Coco",
-   "name_ru": null,
-   "aliases": [
-    "The Vita Coco Company"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Напитки",
-   "sectors": [
-    "Напитки"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NASDAQ",
-   "ticker": null,
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q121096624",
-   "sector_group": "Потребительские товары",
-   "notes": [
-    "страны в Wikidata нет — взята страна индекса",
-    "сектор определён по типу объекта в Wikidata: drink",
-    "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q121144741",
-   "name": "ADDUS",
-   "name_ru": null,
-   "aliases": [
-    "ADDUS HOMECARE",
-    "Addus HomeCare"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Медтехника и клиники",
-   "sectors": [
-    "Медтехника и клиники"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NASDAQ",
-   "ticker": "ADUS",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q121144741",
-   "sector_group": "Здоровье",
-   "notes": [
-    "сектор взят из таблицы индекса: Health Care Services",
-    "биржа взята из SEC по тикеру индекса",
-    "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q123677416",
-   "name": "FormFactor",
-   "name_ru": null,
-   "aliases": [
-    "FormFactor, Inc."
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Полупроводники",
-   "sectors": [
-    "Полупроводники"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NASDAQ",
-   "ticker": "FORM",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "SP400"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q123677416",
-   "sector_group": "Технологии",
-   "notes": [
-    "страны в Wikidata нет — взята страна индекса",
-    "сектор взят из таблицы индекса: Semiconductor Materials & Equipment",
-    "биржа взята из SEC по тикеру индекса",
-    "добавлена из индекса (SP400)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q124054377",
-   "name": "Rithm Capital",
-   "name_ru": null,
-   "aliases": [
-    "RITM",
-    "Rithm Capital Corp."
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Недвижимость",
-   "sectors": [
-    "Недвижимость"
-   ],
-   "industries": [
-    "financial services"
-   ],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "RITM",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Нью-Йорк"
-   ],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {
-    "hq_ru": "Нью-Йорк",
-    "hq_en": "New York City"
-   },
-   "source": "https://www.wikidata.org/wiki/Q124054377",
-   "sector_group": "Финансы",
-   "notes": [
-    "сектор по таблице индекса (Mortgage REITs) вместо Wikidata (Банки)",
-    "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "нет года основания"
+    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -17532,45 +13963,6 @@
    ]
   },
   {
-   "id": "Q125862778",
-   "name": "Progyny",
-   "name_ru": null,
-   "aliases": [
-    "PGNY",
-    "Progyny, Inc."
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Медтехника и клиники",
-   "sectors": [
-    "Медтехника и клиники"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NASDAQ",
-   "ticker": "PGNY",
-   "founders": [
-    "Gina Bartasi"
-   ],
-   "ceo": [],
-   "hq": [],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q125862778",
-   "sector_group": "Здоровье",
-   "notes": [
-    "сектор взят из таблицы индекса: Health Care Services",
-    "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
    "id": "Q125997166",
    "name": "Lantheus",
    "name_ru": null,
@@ -17609,116 +14001,6 @@
    ]
   },
   {
-   "id": "Q127433244",
-   "name": "NCR Atleos",
-   "name_ru": null,
-   "aliases": [
-    "NCR",
-    "NCR Pay360"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Платежи и финтех",
-   "sectors": [
-    "Платежи и финтех"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "NATL",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q127433244",
-   "sector_group": "Финансы",
-   "notes": [
-    "сектор взят из таблицы индекса: Transaction & Payment Processing Services",
-    "биржа взята из SEC по тикеру индекса",
-    "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q128811923",
-   "name": "Sphere Entertainment",
-   "name_ru": null,
-   "aliases": [],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Медиа и стриминг",
-   "sectors": [
-    "Медиа и стриминг"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "SPHR",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q128811923",
-   "sector_group": "Связь и медиа",
-   "notes": [
-    "страны в Wikidata нет — взята страна индекса",
-    "сектор взят из таблицы индекса: Movies & Entertainment",
-    "биржа взята из SEC по тикеру индекса",
-    "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q131538133",
-   "name": "Nextracker",
-   "name_ru": null,
-   "aliases": [],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Промышленное оборудование",
-   "sectors": [
-    "Промышленное оборудование"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NASDAQ",
-   "ticker": "NXT",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "SP400"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q131538133",
-   "sector_group": "Промышленность",
-   "notes": [
-    "страны в Wikidata нет — взята страна индекса",
-    "сектор взят из таблицы индекса: Electrical Components & Equipment",
-    "биржа взята из SEC по тикеру индекса",
-    "добавлена из индекса (SP400)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
    "id": "Q131742884",
    "name": "Richard White",
    "name_ru": null,
@@ -17749,41 +14031,6 @@
    ],
    "problems": [
     "сектор не определён: отрасль не указана",
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q131806492",
-   "name": "Watts Water Technologies",
-   "name_ru": null,
-   "aliases": [],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Строительство и материалы",
-   "sectors": [
-    "Строительство и материалы"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "WTS",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "SP400"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q131806492",
-   "sector_group": "Промышленность",
-   "notes": [
-    "сектор взят из таблицы индекса: Building Products",
-    "биржа взята из SEC по тикеру индекса",
-    "добавлена из индекса (SP400)"
-   ],
-   "problems": [
     "нет года основания"
    ]
   },
@@ -17862,44 +14109,6 @@
    ]
   },
   {
-   "id": "Q133456236",
-   "name": "LifeStance Health",
-   "name_ru": null,
-   "aliases": [],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Медтехника и клиники",
-   "sectors": [
-    "Медтехника и клиники"
-   ],
-   "industries": [
-    "psychotherapy"
-   ],
-   "founded": null,
-   "exchange": "NASDAQ",
-   "ticker": "LFST",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q133456236",
-   "sector_group": "Здоровье",
-   "notes": [
-    "страны в Wikidata нет — взята страна индекса",
-    "сектор взят из таблицы индекса: Health Care Services",
-    "биржа взята из SEC по тикеру индекса",
-    "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
    "id": "Q135643389",
    "name": "Capstone Copper",
    "name_ru": null,
@@ -17913,7 +14122,7 @@
    "sector": null,
    "sectors": [],
    "industries": [],
-   "founded": null,
+   "founded": 2022,
    "exchange": "Сидней",
    "ticker": "CSC",
    "founders": [],
@@ -17929,86 +14138,11 @@
    "sector_group": null,
    "notes": [
     "страны в Wikidata нет — взята страна индекса",
+    "год основания взят из карточки Википедии",
     "добавлена из индекса (ASX200)"
    ],
    "problems": [
-    "сектор не определён: отрасль не указана",
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q136541403",
-   "name": "NVent Electric",
-   "name_ru": null,
-   "aliases": [],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Промышленное оборудование",
-   "sectors": [
-    "Промышленное оборудование"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "NVT",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "SP400"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q136541403",
-   "sector_group": "Промышленность",
-   "notes": [
-    "сектор взят из таблицы индекса: Electrical Components & Equipment",
-    "биржа взята из SEC по тикеру индекса",
-    "добавлена из индекса (SP400)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q137884623",
-   "name": "Cavco Industries",
-   "name_ru": null,
-   "aliases": [],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Строительство и материалы",
-   "sectors": [
-    "Строительство и материалы"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NASDAQ",
-   "ticker": "CVCO",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Финикс"
-   ],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {
-    "hq_ru": "Финикс",
-    "hq_en": "Phoenix"
-   },
-   "source": "https://www.wikidata.org/wiki/Q137884623",
-   "sector_group": "Промышленность",
-   "notes": [
-    "сектор взят из таблицы индекса: Homebuilding",
-    "биржа взята из SEC по тикеру индекса",
-    "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "нет года основания"
+    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -18095,7 +14229,7 @@
    "sector": null,
    "sectors": [],
    "industries": [],
-   "founded": null,
+   "founded": 2022,
    "exchange": "Сидней",
    "ticker": "TLC",
    "founders": [],
@@ -18111,48 +14245,12 @@
    "sector_group": null,
    "notes": [
     "страны в Wikidata нет — взята страна индекса",
+    "год основания взят из карточки Википедии",
     "биржа — основная биржа страны индекса",
     "добавлена из индекса (ASX200)"
    ],
    "problems": [
-    "сектор не определён: отрасль не указана",
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q16885315",
-   "name": "Mueller Industries",
-   "name_ru": null,
-   "aliases": [
-    "MLI"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Промышленное оборудование",
-   "sectors": [
-    "Промышленное оборудование"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "MLI",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "SP400"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q16885315",
-   "sector_group": "Промышленность",
-   "notes": [
-    "сектор взят из таблицы индекса: Industrial Machinery & Supplies & Components",
-    "добавлена из индекса (SP400)"
-   ],
-   "problems": [
-    "нет года основания"
+    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -18192,51 +14290,6 @@
    },
    "source": "https://www.wikidata.org/wiki/Q16980616",
    "sector_group": "Промышленность",
-   "notes": [
-    "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q16996714",
-   "name": "Amneal Pharmaceuticals",
-   "name_ru": null,
-   "aliases": [
-    "AMRX",
-    "Amneal Pharmaceuticals, Inc.",
-    "Impax Laboratories"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Фармацевтика",
-   "sectors": [
-    "Фармацевтика"
-   ],
-   "industries": [
-    "pharmaceutical industry"
-   ],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "AMRX",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Бриджуотер (Нью-Джерси)",
-    "Хейвард"
-   ],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {
-    "hq_ru": "Бриджуотер (Нью-Джерси)",
-    "hq_en": "Bridgewater Township"
-   },
-   "source": "https://www.wikidata.org/wiki/Q16996714",
-   "sector_group": "Здоровье",
    "notes": [
     "добавлена из индекса (SP600)"
    ],
@@ -18292,7 +14345,7 @@
    "sector": null,
    "sectors": [],
    "industries": [],
-   "founded": null,
+   "founded": 1985,
    "exchange": "Сидней",
    "ticker": "CGF",
    "founders": [],
@@ -18308,53 +14361,11 @@
    "sector_group": null,
    "notes": [
     "страны в Wikidata нет — взята страна индекса",
+    "год основания взят из карточки Википедии",
     "добавлена из индекса (ASX200)"
    ],
    "problems": [
-    "сектор не определён: отрасль не указана",
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q25326524",
-   "name": "Mesoblast",
-   "name_ru": null,
-   "aliases": [
-    "MESO",
-    "MESOBLAST LIMITED",
-    "MSB"
-   ],
-   "country": "Австралия",
-   "region": "Австралия и Океания",
-   "sector": "Медтехника и клиники",
-   "sectors": [
-    "Медтехника и клиники"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "Сидней",
-   "ticker": "MSB",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "ASX200"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q25326524",
-   "market_cap_usd": 776418366,
-   "market_cap_date": "2021-11-18",
-   "market_cap_currency": "AUD",
-   "market_cap_stale": true,
-   "sector_group": "Здоровье",
-   "notes": [
-    "сектор взят из таблицы индекса: Healthcare",
-    "добавлена из индекса (ASX200)"
-   ],
-   "problems": [
-    "нет года основания"
+    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -18658,121 +14669,6 @@
    ]
   },
   {
-   "id": "Q48743554",
-   "name": "Standex International",
-   "name_ru": null,
-   "aliases": [
-    "SXI"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Промышленное оборудование",
-   "sectors": [
-    "Промышленное оборудование"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "SXI",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q48743554",
-   "sector_group": "Промышленность",
-   "notes": [
-    "страны в Wikidata нет — взята страна индекса",
-    "сектор взят из таблицы индекса: Industrial Machinery & Supplies & Components",
-    "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q5178840",
-   "name": "Cousins Properties",
-   "name_ru": null,
-   "aliases": [
-    "CUZ"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Недвижимость",
-   "sectors": [
-    "Недвижимость"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "CUZ",
-   "founders": [
-    "Tom Cousins"
-   ],
-   "ceo": [],
-   "hq": [
-    "Атланта"
-   ],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "SP400"
-   ],
-   "card": {
-    "hq_ru": "Атланта",
-    "hq_en": "Atlanta"
-   },
-   "source": "https://www.wikidata.org/wiki/Q5178840",
-   "sector_group": "Финансы",
-   "notes": [
-    "сектор взят из таблицы индекса: Office REITs",
-    "добавлена из индекса (SP400)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q55631029",
-   "name": "RadNet",
-   "name_ru": null,
-   "aliases": [],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Медтехника и клиники",
-   "sectors": [
-    "Медтехника и клиники"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NASDAQ",
-   "ticker": "RDNT",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q55631029",
-   "sector_group": "Здоровье",
-   "notes": [
-    "сектор взят из таблицы индекса: Health Care Services",
-    "биржа взята из SEC по тикеру индекса",
-    "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
    "id": "Q56064084",
    "name": "Carsales.com",
    "name_ru": null,
@@ -18810,127 +14706,6 @@
    ],
    "problems": [
     "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q60742531",
-   "name": "California Resources",
-   "name_ru": null,
-   "aliases": [
-    "CRC",
-    "California Resources Corporation"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Нефть и газ",
-   "sectors": [
-    "Нефть и газ"
-   ],
-   "industries": [
-    "petroleum industry"
-   ],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "CRC",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Лос-Анджелес"
-   ],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {
-    "hq_ru": "Лос-Анджелес",
-    "hq_en": "Los Angeles"
-   },
-   "source": "https://www.wikidata.org/wiki/Q60742531",
-   "sector_group": "Энергетика и сырьё",
-   "notes": [
-    "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q60775789",
-   "name": "Regis Healthcare",
-   "name_ru": null,
-   "aliases": [
-    "REG",
-    "REGIS HEALTHCARE LIMITED"
-   ],
-   "country": "Австралия",
-   "region": "Австралия и Океания",
-   "sector": "Медтехника и клиники",
-   "sectors": [
-    "Медтехника и клиники"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "Сидней",
-   "ticker": "REG",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "ASX200"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q60775789",
-   "market_cap_usd": 387070057,
-   "market_cap_date": "2021-11-18",
-   "market_cap_currency": "AUD",
-   "market_cap_stale": true,
-   "sector_group": "Здоровье",
-   "notes": [
-    "страны в Wikidata нет — взята страна индекса",
-    "сектор взят из таблицы индекса: Healthcare",
-    "добавлена из индекса (ASX200)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q65086808",
-   "name": "Donnelley Financial Solutions",
-   "name_ru": null,
-   "aliases": [
-    "DFIN"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Инвестиции и биржи",
-   "sectors": [
-    "Инвестиции и биржи"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "DFIN",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q65086808",
-   "sector_group": "Финансы",
-   "notes": [
-    "сектор взят из таблицы индекса: Financial Exchanges & Data",
-    "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "нет года основания"
    ]
   },
   {
@@ -19024,49 +14799,6 @@
    ]
   },
   {
-   "id": "Q7713699",
-   "name": "The Andersons",
-   "name_ru": null,
-   "aliases": [
-    "ANDE"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Продукты питания",
-   "sectors": [
-    "Продукты питания"
-   ],
-   "industries": [
-    "conglomerate"
-   ],
-   "founded": null,
-   "exchange": "NASDAQ",
-   "ticker": "ANDE",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Моми"
-   ],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {
-    "hq_ru": "Моми",
-    "hq_en": "Maumee"
-   },
-   "source": "https://www.wikidata.org/wiki/Q7713699",
-   "sector_group": "Потребительские товары",
-   "notes": [
-    "сектор по таблице индекса (Food Distributors) вместо Wikidata (Промышленное оборудование)",
-    "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
    "id": "Q7820365",
    "name": "Tompkins Financial",
    "name_ru": null,
@@ -19150,44 +14882,6 @@
     "сектор определён по типу объекта в Wikidata: mobile app, business",
     "сектор по таблице индекса (Consumer Finance) вместо Wikidata (Интернет-сервисы)",
     "биржа взята из SEC по тикеру индекса",
-    "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "нет года основания"
-   ]
-  },
-  {
-   "id": "Q96375437",
-   "name": "Contura Energy",
-   "name_ru": null,
-   "aliases": [
-    "AMR",
-    "Alpha Metallurgical Resources"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": "Металлы и добыча",
-   "sectors": [
-    "Металлы и добыча"
-   ],
-   "industries": [],
-   "founded": null,
-   "exchange": "NYSE",
-   "ticker": "AMR",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q96375437",
-   "sector_group": "Энергетика и сырьё",
-   "notes": [
-    "страны в Wikidata нет — взята страна индекса",
-    "сектор взят из таблицы индекса: Steel",
     "добавлена из индекса (SP600)"
    ],
    "problems": [
