@@ -621,6 +621,149 @@ def parse_wiki_tables(wt):
     return tables
 
 
+# --- Сектор из таблицы индекса (классификация GICS / FTSE ICB) → наши 34 сектора ---
+# Используется только если по Wikidata сектор не определился.
+GICS_SUB = [  # (регулярное выражение по подотрасли, наш сектор) — от узких к общим
+    (r"semiconductor", "Полупроводники"),
+    (r"application software|systems software|it consulting|internet services|data processing|software", "Программы и облачные сервисы"),
+    (r"technology hardware|communications equipment|electronic (components|equipment|manufacturing)|technology distributors|consumer electronics", "Электроника и компьютеры"),
+    (r"interactive media", "Интернет-сервисы"),
+    (r"interactive home entertainment", "Видеоигры"),
+    (r"movies|entertainment|broadcasting|cable|publishing|advertising", "Медиа и стриминг"),
+    (r"telecom|alternative carriers", "Телеком"),
+    (r"internet & direct marketing|internet retail", "Электронная торговля"),
+    (r"restaurant", "Рестораны"),
+    (r"automobile|automotive|tires|motorcycle", "Автомобили и автодетали"),
+    (r"hotels|cruise|casinos|leisure facilities", "Туризм и отели"),
+    (r"apparel|footwear|textiles", "Одежда и обувь"),
+    (r"homebuilding", "Строительство и материалы"),
+    (r"soft drinks|brewers|distillers|vintners|beverages", "Напитки"),
+    (r"packaged foods|agricultural products|food distributors", "Продукты питания"),
+    (r"tobacco", "Табак"),
+    (r"household products|personal care|personal products", "Бытовая химия и косметика"),
+    (r"trading companies", "Промышленное оборудование"),
+    (r"health care distributors", "Медтехника и клиники"),
+    (r"retail|department stores|specialty stores|^distributors$", "Розничные сети"),
+    (r"coal|uranium", "Металлы и добыча"),
+    (r"oil|gas (drilling|equipment|exploration|refining|storage)|integrated oil", "Нефть и газ"),
+    (r"transaction & payment|payment", "Платежи и финтех"),
+    (r"banks|consumer finance|thrifts", "Банки"),
+    (r"insurance|reinsurance", "Страхование"),
+    (r"asset management|investment banking|exchanges|capital markets|multi-sector holdings|mortgage reits|specialized finance|mortgage finance|financial services", "Инвестиции и биржи"),
+    (r"reit|real estate", "Недвижимость"),
+    (r"pharmaceutical", "Фармацевтика"),
+    (r"biotechnology|life sciences", "Биотехнологии"),
+    (r"health care|healthcare|managed health", "Медтехника и клиники"),
+    (r"aerospace|defense", "Авиация, космос и оборона"),
+    (r"airlines|air freight|logistics|marine|railroads|trucking|ground transportation|airport|highways", "Перевозки и логистика"),
+    (r"building products|construction & engineering|construction materials", "Строительство и материалы"),
+    (r"machinery|electrical components|heavy electrical|heavy trucks|industrial conglomerates|trading companies", "Промышленное оборудование"),
+    (r"steel|aluminum|gold|silver|copper|metals|mining", "Металлы и добыча"),
+    (r"chemicals|fertilizers|industrial gases", "Химия и удобрения"),
+    (r"utilit|electricity|power producers", "Электроэнергетика"),
+]
+# Если подотрасли нет (только сектор GICS) — сопоставляем лишь однозначные сектора
+GICS_SECTOR = {"real estate": "Недвижимость", "utilities": "Электроэнергетика", "energy": "Нефть и газ"}
+
+
+def gics_to_sector(text):
+    t = (text or "").lower().strip()
+    if not t:
+        return None
+    for rx, sec in GICS_SUB:
+        if re.search(rx, t):
+            return sec
+    return GICS_SECTOR.get(t)
+
+
+# --- Запасной разбор таблиц по готовой HTML-странице Википедии (если разметка не разобралась) ---
+from html.parser import HTMLParser
+
+
+class _TableHTML(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.tables, self.stack = [], []   # stack: [(rows, row, cell)]
+        self.skip = 0
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == "table":
+            self.stack.append({"rows": [], "row": None, "cell": None})
+        elif not self.stack:
+            return
+        t = self.stack[-1]
+        if tag in ("sup", "style", "script"):
+            self.skip += 1
+        elif tag == "tr":
+            t["row"] = []
+            t["rows"].append(t["row"])
+        elif tag in ("td", "th") and t["row"] is not None:
+            t["cell"] = {"th": tag == "th", "text": "", "title": None}
+            t["row"].append(t["cell"])
+        elif tag == "a" and t["cell"] is not None and t["cell"]["title"] is None:
+            href = a.get("href") or ""
+            if href.startswith("/wiki/") and ":" not in href[6:] and "redlink" not in (a.get("class") or ""):
+                t["cell"]["title"] = urllib.parse.unquote(href[6:].split("#")[0]).replace("_", " ")
+
+    def handle_endtag(self, tag):
+        if tag in ("sup", "style", "script") and self.skip:
+            self.skip -= 1
+        elif tag == "table" and self.stack:
+            self.tables.append(self.stack.pop()["rows"])
+        elif tag in ("td", "th") and self.stack:
+            self.stack[-1]["cell"] = None
+
+    def handle_data(self, d):
+        if self.stack and not self.skip and self.stack[-1]["cell"] is not None:
+            self.stack[-1]["cell"]["text"] += d
+
+
+def rows_from_html(html, company_re, ticker_re, sector_re=None):
+    p = _TableHTML(); p.feed(html)
+    best = None
+    for rows in p.tables:
+        if len(rows) < 2:
+            continue
+        head = [re.sub(r"\s+", " ", c["text"]).strip().lower() for c in rows[0]]
+        ci = next((k for k, h in enumerate(head) if re.search(company_re, h)), None)
+        ti = next((k for k, h in enumerate(head) if re.search(ticker_re, h)), None)
+        if ci is None:
+            continue
+        score = (ti is not None, len(rows))
+        if best is None or score > best[0]:
+            best = (score, rows, ci, ti, _sector_col(head, sector_re))
+    if not best:
+        return []
+    _, rows, ci, ti, si = best
+    out = []
+    for r in rows[1:]:
+        if len(r) <= ci or all(c["th"] for c in r):
+            continue
+        txt = lambda k: re.sub(r"\s+", " ", r[k]["text"]).strip() if k is not None and len(r) > k else ""
+        cik = re.search(r"\b(\d{10})\b", " ".join(c["text"] for c in r))
+        tick = txt(ti)
+        tick = re.split(r"[\s(]", tick)[0].upper() if tick else ""
+        out.append({"name": txt(ci), "title": r[ci]["title"], "ticker": tick or None,
+                    "cik": cik.group(1) if cik else None, "sector": txt(si) or None})
+    return out
+
+
+def _sector_col(head, sector_re=None):
+    """Колонка с отраслью: подотрасль GICS важнее сектора."""
+    for rx in ([sector_re] if sector_re else []) + [r"sub-?industry", r"industry|sector"]:
+        k = next((k for k, h in enumerate(head) if re.search(rx, h)), None)
+        if k is not None:
+            return k
+    return None
+
+
+def wiki_html(host, page):
+    d = http_json(f"https://{host}/w/api.php", {"action": "parse", "page": page, "prop": "text",
+                                                 "format": "json", "formatversion": "2", "redirects": "1"})
+    return d["parse"]["text"]
+
+
 def rows_from_tables(tables, company_re, ticker_re):
     best = None
     for headers, rows in tables:
@@ -629,13 +772,15 @@ def rows_from_tables(tables, company_re, ticker_re):
         ti = next((k for k, h in enumerate(hl) if re.search(ticker_re, h)), None)
         if ci is None:
             continue
-        if best is None or len(rows) > len(best[1]):
+        if best is None or (ti is not None, len(rows)) > (best[3] is not None, len(best[1])):
             best = (headers, rows, ci, ti)
     if not best:
         return []
     headers, rows, ci, ti = best
+    si = _sector_col([h.lower() for h in headers])
     out = []
     for cells in rows:
+        cells = [c.lstrip("|").strip() for c in cells]
         if len(cells) <= ci:
             continue
         raw = cells[ci]
@@ -643,14 +788,19 @@ def rows_from_tables(tables, company_re, ticker_re):
         cik = re.search(r"(?:CIK=|cik=|\b)(\d{10})\b", " ".join(cells))
         tick = _cell_text(cells[ti]) if ti is not None and len(cells) > ti else ""
         tick = re.split(r"[\s(]", tick.strip())[0].upper() if tick else ""
+        sec = _cell_text(cells[si]) if si is not None and len(cells) > si else ""
         out.append({"name": _cell_text(raw), "title": m.group(1).strip() if m else None,
-                    "ticker": tick or None, "cik": cik.group(1) if cik else None})
+                    "ticker": tick or None, "cik": cik.group(1) if cik else None, "sector": sec or None})
     return out
 
 
 def fetch_wiki_index(ix):
     """Строки индекса из таблицы Википедии: [{'name', 'title', 'ticker', 'cik'}]."""
-    return rows_from_tables(parse_wiki_tables(wiki_wikitext(ix["host"], ix["page"])), ix["company"], ix["ticker"])
+    rows = rows_from_tables(parse_wiki_tables(wiki_wikitext(ix["host"], ix["page"])), ix["company"], ix["ticker"])
+    if len(rows) < MIN_INDEX_SIZE.get(ix["code"], 1):
+        # разметка не разобралась (шаблоны, нестандартная таблица) — читаем готовую страницу
+        rows = rows_from_html(wiki_html(ix["host"], ix["page"]), ix["company"], ix["ticker"])
+    return rows
 
 
 def fetch_wikilinks_index(ix):
@@ -661,7 +811,7 @@ def fetch_wikilinks_index(ix):
         t = m.group(1).strip()
         if ":" in t or t.lower().startswith(("kase", "kazakhstan stock")):
             continue
-        out.append({"name": t, "title": t, "ticker": None, "cik": None})
+        out.append({"name": t, "title": t, "ticker": None, "cik": None, "sector": None})
     return out
 
 
@@ -669,8 +819,15 @@ def fetch_moex_index(ix):
     """Состав индекса Мосбиржи с официального API (ISS): тикеры."""
     out, start = [], 0
     while True:
-        d = http_json(f"https://iss.moex.com/iss/statistics/engines/stock/markets/index/analytics/{ix['index']}.json",
-                      {"iss.meta": "off", "limit": "100", "start": str(start)})
+        path = f"iss.moex.com/iss/statistics/engines/stock/markets/index/analytics/{ix['index']}.json"
+        params = {"iss.meta": "off", "limit": "100", "start": str(start)}
+        try:
+            d = http_json("https://" + path, params)
+        except Exception as e:
+            # у сайта Мосбиржи российский сертификат, которому не доверяют серверы GitHub — те же открытые данные по http
+            if "CERTIFICATE" not in str(e).upper() and "SSL" not in str(e).upper():
+                raise
+            d = http_json("http://" + path, params)
         a = d.get("analytics", {})
         cols, rows = a.get("columns", []), a.get("data", [])
         if not rows:
@@ -679,7 +836,7 @@ def fetch_moex_index(ix):
         ni = cols.index("shortnames") if "shortnames" in cols else None
         for r in rows:
             out.append({"name": r[ni] if ni is not None else r[ci], "title": None,
-                        "ticker": str(r[ci]).upper(), "cik": None})
+                        "ticker": str(r[ci]).upper(), "cik": None, "sector": None})
         if len(rows) < 100:
             break
         start += 100
@@ -736,8 +893,9 @@ def _key(n):
 
 
 def fetch_indexes(listed, names_hint=None):
-    """Возвращает: {Q-id: [коды индексов]}, список новых Q-id (членов индексов вне выборки), отчёт."""
+    """Возвращает: {Q-id: [коды индексов]}, список новых Q-id, отчёт, {Q-id: (наш сектор, отрасль из таблицы)}."""
     report = []
+    idx_sector = {}
     ids = sorted(listed)
     ciks = fetch_ciks(ids)
     cik_to_id = {c: i for i, c in ciks.items()}
@@ -801,15 +959,18 @@ def fetch_indexes(listed, names_hint=None):
                     still.append(r)
             unmatched = still
         added = [q for q in found if q not in listed]
-        for q in found:
+        for q, r in found.items():
             members[q].add(ix["code"])
+            sec = gics_to_sector(r.get("sector"))
+            if sec and q not in idx_sector:
+                idx_sector[q] = (sec, r.get("sector"))
         new_ids.update(added)
         miss = ", ".join((r["name"] or r["ticker"] or "?") + (f" ({r['ticker']})" if r["ticker"] else "")
                          for r in unmatched[:40]) + (" …" if len(unmatched) > 40 else "")
         report.append(f"- **{ix['name']}**: в составе {len(rows)}, сопоставлено {len(found)}, "
                       f"из них новых для базы (на проверку) — {len(added)}; не найдено в Wikidata — {len(unmatched)}"
                       + (": " + miss if unmatched else ""))
-    return {q: sorted(v) for q, v in members.items()}, sorted(new_ids), report
+    return {q: sorted(v) for q, v in members.items()}, sorted(new_ids), report, idx_sector
 
 
 def fetch_listings(ids):
@@ -914,10 +1075,10 @@ def build():
         print(f"  добавлено по списку автора: {len(extra)}")
     # Индексы: члены индексов, которых нет в выборке, добавляются и идут на проверку
     try:
-        idx_of, idx_new, idx_report = fetch_indexes(listed, fetch_names(sorted(listed)))
+        idx_of, idx_new, idx_report, idx_sector = fetch_indexes(listed, fetch_names(sorted(listed)))
     except Exception as e:
         print(f"  ! индексы не собраны ({e})", file=sys.stderr)
-        idx_of, idx_new, idx_report = {}, [], [f"- индексы не собраны: {e}"]
+        idx_of, idx_new, idx_report, idx_sector = {}, [], [f"- индексы не собраны: {e}"], {}
     if idx_new:
         for k, v in fetch_listings(idx_new).items():
             if k not in listed:
@@ -1009,6 +1170,10 @@ def build():
             votes = sector_votes(kinds)
             if votes: notes.append("сектор определён по типу объекта в Wikidata: " + ", ".join(kinds))
         sectors = [votes[0][0]] if votes else []
+        if not sectors and i in idx_sector:
+            sectors = [idx_sector[i][0]]
+            notes.append("сектор взят из таблицы индекса: " + idx_sector[i][1])
+            report.setdefault("idx_sector", 0); report["idx_sector"] += 1
         if not sectors: problems.append(("sector", "сектор не определён: " + (", ".join(ind_labels) or "отрасль не указана")))
         tie = (len(votes) > 1 and votes[1][1] == votes[0][1] and votes[0][1] >= 2
                and SECTOR_INFO[votes[1][0]]["group"] != SECTOR_INFO[votes[0][0]]["group"])
@@ -1087,7 +1252,8 @@ def build():
             report["emp"]["none"] += 1
 
         if i in idx_new:
-            problems.append(("index", "новая компания из индекса (" + ", ".join(idx_of.get(i, [])) + "), раньше не было в базе"))
+            # решение автора 01.12: член индекса со всеми полями идёт в игру сразу; на проверку — только если чего-то не хватает
+            notes.append("добавлена из индекса (" + ", ".join(idx_of.get(i, [])) + ")")
         if rec["card"].get("hq_ru") or rec["card"].get("hq_en"):
             report["card"]["hq"] += 1
         if rec["card"].get("ceo_ru") or rec["card"].get("ceo_en"):
@@ -1190,7 +1356,8 @@ def write_changes(path, added, removed, changed, total, review_count, report):
         f"- Выручка за год (Wikidata, в долларах): не старше двух лет — **{report['rev']['fresh']}**; старше двух лет — {report['rev']['old']}; "
         f"валюта без курса ЕЦБ — {report['rev']['no_rate']}; нет данных — {report['rev']['none']}. "
         f"Из SEC (США): {report['rev']['sec']}" + ("" if SEC_CONTACT else " — SEC выключен: на GitHub не задан секрет SEC_CONTACT") + ".", ""])
-    lines.extend(["## Индексы", ""] + (report.get("idx") or ["—"]) + [""])
+    lines.extend(["## Индексы", ""] + (report.get("idx") or ["—"]) +
+                 [f"- Сектор взят из таблицы индекса (в Wikidata отрасли нет): {report.get('idx_sector', 0)}", ""])
     cd = report.get("card", {})
     lines.extend(["## Карточка компании", "",
                   f"- Город штаб-квартиры есть у {cd.get('hq', 0)}, действующий CEO — у {cd.get('ceo', 0)} компаний (файл data/cards.json).", ""])
