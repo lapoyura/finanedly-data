@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-01",
- "count": 427,
+ "count": 307,
  "companies": [
   {
    "id": "Q131723",
@@ -621,51 +621,6 @@
    ]
   },
   {
-   "id": "Q542767",
-   "name": "Christian Dior",
-   "name_ru": "Кристиа́н Дио́р",
-   "aliases": [
-    "CDI",
-    "Christian Dior S.A.",
-    "Christian Dior SE",
-    "Dior",
-    "House of Dior",
-    "Кристиа́н Дио́р"
-   ],
-   "country": "Франция",
-   "region": "Европа",
-   "sector": null,
-   "sectors": [],
-   "industries": [
-    "holding company activities"
-   ],
-   "founded": 1946,
-   "exchange": "Париж",
-   "ticker": "CDI",
-   "founders": [
-    "Кристиан Диор"
-   ],
-   "ceo": [],
-   "hq": [
-    "Париж"
-   ],
-   "popularity": 56,
-   "level": "средний",
-   "idx": [],
-   "card": {
-    "hq_ru": "Париж",
-    "hq_en": "Paris"
-   },
-   "source": "https://www.wikidata.org/wiki/Q542767",
-   "sector_group": null,
-   "notes": [
-    "в Wikidata несколько годов (1946, 1958) — взят год из карточки Википедии: 1946"
-   ],
-   "problems": [
-    "сектор не определён: holding company activities"
-   ]
-  },
-  {
    "id": "Q466496",
    "name": "FTSE 100 Index",
    "name_ru": "FTSE 100",
@@ -774,63 +729,6 @@
    "problems": [
     "возможно, не компания: association football club",
     "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q1127887",
-   "name": "Vivendi",
-   "name_ru": "Вивенди",
-   "aliases": [
-    "Compagnie générale des eaux",
-    "VIV",
-    "Vivendi (France)",
-    "Vivendi SA",
-    "Vivendi Universal",
-    "Vivendi Universal SA",
-    "Вивенди"
-   ],
-   "country": "Франция",
-   "region": "Европа",
-   "sector": null,
-   "sectors": [],
-   "industries": [
-    "activities of head offices"
-   ],
-   "founded": 1853,
-   "exchange": "Париж",
-   "ticker": "VIV",
-   "founders": [
-    "Наполеон III"
-   ],
-   "ceo": [
-    "Arnaud de Puyfontaine",
-    "Yannick Bolloré"
-   ],
-   "hq": [
-    "Париж"
-   ],
-   "popularity": 50,
-   "level": "средний",
-   "idx": [],
-   "card": {
-    "hq_ru": "Париж",
-    "hq_en": "Paris",
-    "ceo_ru": "Yannick Bolloré",
-    "ceo_en": "Yannick Bolloré"
-   },
-   "source": "https://www.wikidata.org/wiki/Q1127887",
-   "revenue_usd": 11463257000,
-   "revenue_date": "2023-01-01",
-   "revenue_old": true,
-   "employees": 35911,
-   "employees_date": "2021-12-31",
-   "employees_old": true,
-   "sector_group": null,
-   "notes": [
-    "в Wikidata несколько годов (1981, 1987) — взят год из карточки Википедии: 1853"
-   ],
-   "problems": [
-    "сектор не определён: activities of head offices"
    ]
   },
   {
@@ -1154,63 +1052,6 @@
    ]
   },
   {
-   "id": "Q931207",
-   "name": "Kering",
-   "name_ru": "Kering",
-   "aliases": [
-    "KER",
-    "KERING",
-    "Kering S.A.",
-    "Kering SA",
-    "PPR",
-    "PPRUF",
-    "Pinault-Printemps-Redoute",
-    "Établissements Pinault"
-   ],
-   "country": "Франция",
-   "region": "Европа",
-   "sector": null,
-   "sectors": [],
-   "industries": [
-    "activities of head offices"
-   ],
-   "founded": 1962,
-   "exchange": "Париж",
-   "ticker": "KER",
-   "founders": [
-    "Франсуа Пино"
-   ],
-   "ceo": [
-    "Лука де Мео"
-   ],
-   "hq": [
-    "Париж"
-   ],
-   "popularity": 43,
-   "level": "средний",
-   "idx": [],
-   "card": {
-    "hq_ru": "Париж",
-    "hq_en": "Paris",
-    "ceo_ru": "Лука де Мео",
-    "ceo_en": "Luca de Meo"
-   },
-   "source": "https://www.wikidata.org/wiki/Q931207",
-   "revenue_usd": 21340636200,
-   "revenue_date": "2023-01-01",
-   "revenue_old": true,
-   "employees": 44000,
-   "employees_date": "2017-01-01",
-   "employees_old": true,
-   "sector_group": null,
-   "notes": [
-    "в Wikidata несколько годов (1955, 1962) — взят год из карточки Википедии: 1962"
-   ],
-   "problems": [
-    "сектор не определён: activities of head offices"
-   ]
-  },
-  {
    "id": "Q597394",
    "name": "Swiss National Bank",
    "name_ru": "Национальный банк Швейцарии",
@@ -1420,150 +1261,6 @@
    "sector_group": null,
    "problems": [
     "сектор не определён: holding company activities"
-   ]
-  },
-  {
-   "id": "Q636755",
-   "name": "Legrand",
-   "name_ru": "Legrand",
-   "aliases": [
-    "LR",
-    "Legrand (France)"
-   ],
-   "country": "Франция",
-   "region": "Европа",
-   "sector": null,
-   "sectors": [],
-   "industries": [
-    "Q112165405"
-   ],
-   "founded": 1865,
-   "exchange": "Париж",
-   "ticker": "LR",
-   "founders": [],
-   "ceo": [
-    "Benoît Coquart"
-   ],
-   "hq": [
-    "Лимож"
-   ],
-   "popularity": 39,
-   "level": "сложный",
-   "idx": [],
-   "card": {
-    "hq_ru": "Лимож",
-    "hq_en": "Limoges",
-    "ceo_ru": "Benoît Coquart",
-    "ceo_en": "Benoît Coquart"
-   },
-   "source": "https://www.wikidata.org/wiki/Q636755",
-   "market_cap_usd": 21240291800,
-   "market_cap_date": "2022-07-15",
-   "market_cap_currency": "EUR",
-   "market_cap_stale": true,
-   "revenue_usd": 9180312830,
-   "revenue_date": "2023-01-01",
-   "revenue_old": true,
-   "employees": 34244,
-   "employees_date": "2021-12-31",
-   "employees_old": true,
-   "sector_group": null,
-   "notes": [
-    "в Wikidata несколько годов (1904, 1953) — взят год из карточки Википедии: 1865"
-   ],
-   "problems": [
-    "сектор не определён: Q112165405"
-   ]
-  },
-  {
-   "id": "Q691508",
-   "name": "Makita",
-   "name_ru": "Makita Corporation",
-   "aliases": [
-    "6586",
-    "65860",
-    "Makita Corporation"
-   ],
-   "country": "Япония",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1915,
-   "exchange": "Токио",
-   "ticker": "6586",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Андзё"
-   ],
-   "popularity": 38,
-   "level": "сложный",
-   "idx": [],
-   "card": {
-    "hq_ru": "Андзё",
-    "hq_en": "Anjō"
-   },
-   "source": "https://www.wikidata.org/wiki/Q691508",
-   "employees": 16424,
-   "employees_date": "2019-01-01",
-   "employees_old": true,
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q296782",
-   "name": "Arm",
-   "name_ru": "ARM Limited",
-   "aliases": [
-    "ARM",
-    "ARM (компания)",
-    "ARM Holdings",
-    "ARM Holdings plc",
-    "ARM Holdings plc.",
-    "ARM Limited",
-    "ARM Ltd.",
-    "Advanced RISC Machine",
-    "Advanced RISC Machines",
-    "Arm Holdings",
-    "Arm Limited",
-    "Arm Limited (Cambridge)"
-   ],
-   "country": "Великобритания",
-   "region": "Европа",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1990,
-   "exchange": "NASDAQ",
-   "ticker": "ARM",
-   "founders": [
-    "Робин Саксби"
-   ],
-   "ceo": [
-    "Rene Haas"
-   ],
-   "hq": [
-    "Кембридж"
-   ],
-   "popularity": 37,
-   "level": "сложный",
-   "idx": [],
-   "card": {
-    "hq_ru": "Кембридж",
-    "hq_en": "Cambridge",
-    "ceo_ru": "Rene Haas",
-    "ceo_en": "Rene Haas"
-   },
-   "source": "https://www.wikidata.org/wiki/Q296782",
-   "employees": 3294,
-   "employees_date": "2015-01-01",
-   "employees_old": true,
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -2316,7 +2013,7 @@
    "source": "https://www.wikidata.org/wiki/Q1044059",
    "sector_group": "Транспорт",
    "notes": [
-    "сектор определён по типу объекта в Wikidata: dual-listed company, public company, cruise line, business"
+    "сектор по отрасли из карточки Википедии: Hospitality, tourism"
    ],
    "problems": [
     "несколько стран: США, Великобритания"
@@ -2410,51 +2107,6 @@
    ]
   },
   {
-   "id": "Q689240",
-   "name": "Richemont",
-   "name_ru": "Richemont",
-   "aliases": [
-    "Compagnie Financier Richemont S.A.",
-    "Compagnie Financière Richemont",
-    "Compagnie Financière Richemont SA",
-    "Richemont Group"
-   ],
-   "country": "Швейцария",
-   "region": "Европа",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1988,
-   "exchange": "Йоханнесбург",
-   "ticker": null,
-   "founders": [
-    "Йоханн Руперт"
-   ],
-   "ceo": [],
-   "hq": [
-    "Женева",
-    "Бельвю"
-   ],
-   "popularity": 25,
-   "level": "сложный",
-   "idx": [],
-   "card": {
-    "hq_ru": "Женева",
-    "hq_en": "Geneva"
-   },
-   "source": "https://www.wikidata.org/wiki/Q689240",
-   "employees": 19137,
-   "employees_date": null,
-   "employees_old": true,
-   "sector_group": null,
-   "notes": [
-    "в Wikidata несколько годов (1979, 1987, 1988) — взят год из карточки Википедии: 1988"
-   ],
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
    "id": "Q796994",
    "name": "S&P BSE Sensex",
    "name_ru": null,
@@ -2489,45 +2141,6 @@
    "sector_group": null,
    "problems": [
     "возможно, не компания: stock market index",
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q965133",
-   "name": "Sohu",
-   "name_ru": "Sohu",
-   "aliases": [
-    "CYOU",
-    "SOHU",
-    "Sohu, Inc.",
-    "Sohu.com Inc.",
-    "sohu.com"
-   ],
-   "country": "Китай",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1996,
-   "exchange": "NASDAQ",
-   "ticker": "CYOU",
-   "founders": [
-    "Чарльз Чжан"
-   ],
-   "ceo": [],
-   "hq": [
-    "Пекин"
-   ],
-   "popularity": 25,
-   "level": "сложный",
-   "idx": [],
-   "card": {
-    "hq_ru": "Пекин",
-    "hq_en": "Beijing"
-   },
-   "source": "https://www.wikidata.org/wiki/Q965133",
-   "sector_group": null,
-   "problems": [
     "сектор не определён: отрасль не указана"
    ]
   },
@@ -2821,41 +2434,6 @@
    ]
   },
   {
-   "id": "Q17224985",
-   "name": "Kadokawa",
-   "name_ru": "Kadokawa Corporation",
-   "aliases": [
-    "9468",
-    "KADOKAWA DWANGO CORPORATION",
-    "Kadokawa Corporation"
-   ],
-   "country": "Япония",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 2014,
-   "exchange": "Токио",
-   "ticker": "9468",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Kabukiza Tower"
-   ],
-   "popularity": 23,
-   "level": "сложный",
-   "idx": [],
-   "card": {
-    "hq_ru": "Kabukiza Tower",
-    "hq_en": "Kabukiza Tower"
-   },
-   "source": "https://www.wikidata.org/wiki/Q17224985",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
    "id": "Q238974",
    "name": "TOPIX",
    "name_ru": "TOPIX",
@@ -3001,81 +2579,6 @@
    "sector_group": "Финансы",
    "problems": [
     "возможно, не компания: stock market index"
-   ]
-  },
-  {
-   "id": "Q122549",
-   "name": "Shochiku",
-   "name_ru": "Shochiku",
-   "aliases": [
-    "9601",
-    "Shochiku Co.,Ltd.",
-    "Shōchiku",
-    "松竹株式会社"
-   ],
-   "country": "Япония",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1895,
-   "exchange": "Токио",
-   "ticker": "9601",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Цукидзи"
-   ],
-   "popularity": 22,
-   "level": "сложный",
-   "idx": [],
-   "card": {
-    "hq_ru": "Цукидзи",
-    "hq_en": "Tsukiji"
-   },
-   "source": "https://www.wikidata.org/wiki/Q122549",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q12581039",
-   "name": "FNC Entertainment",
-   "name_ru": "FNC Entertainment",
-   "aliases": [
-    "173940",
-    "FNC",
-    "FNC ENTERTAINMENT Co., Ltd."
-   ],
-   "country": "Республика Корея",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 2006,
-   "exchange": "Сеул",
-   "ticker": "173940",
-   "founders": [],
-   "ceo": [
-    "Хан Сон Хо"
-   ],
-   "hq": [
-    "Чхондам-дон"
-   ],
-   "popularity": 22,
-   "level": "сложный",
-   "idx": [],
-   "card": {
-    "hq_ru": "Чхондам-дон",
-    "hq_en": "Cheongdam-dong",
-    "ceo_ru": "Хан Сон Хо",
-    "ceo_en": "Han Sung-ho"
-   },
-   "source": "https://www.wikidata.org/wiki/Q12581039",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -3377,42 +2880,6 @@
    ]
   },
   {
-   "id": "Q304962",
-   "name": "Mitsubishi Estate",
-   "name_ru": "Mitsubishi Estate",
-   "aliases": [
-    "8802"
-   ],
-   "country": "Япония",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1937,
-   "exchange": "Токио",
-   "ticker": "8802",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Тиёда"
-   ],
-   "popularity": 20,
-   "level": "сложный",
-   "idx": [],
-   "card": {
-    "hq_ru": "Тиёда",
-    "hq_en": "Chiyoda"
-   },
-   "source": "https://www.wikidata.org/wiki/Q304962",
-   "employees": 772,
-   "employees_date": null,
-   "employees_old": true,
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
    "id": "Q4653060",
    "name": "Anta",
    "name_ru": "Anta Sports",
@@ -3451,42 +2918,6 @@
    ],
    "problems": [
     "сектор не определён: sporting goods industry"
-   ]
-  },
-  {
-   "id": "Q619230",
-   "name": "Merida Bikes",
-   "name_ru": "Merida",
-   "aliases": [
-    "9914",
-    "Merida",
-    "Merida Industry Co., Ltd",
-    "Merida Industry Co., Ltd (MIC)"
-   ],
-   "country": "Китайская Республика",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1972,
-   "exchange": "Тайбэй",
-   "ticker": "9914",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Юаньлинь"
-   ],
-   "popularity": 20,
-   "level": "сложный",
-   "idx": [],
-   "card": {
-    "hq_ru": "Юаньлинь",
-    "hq_en": "Yuanlin City"
-   },
-   "source": "https://www.wikidata.org/wiki/Q619230",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -3631,44 +3062,6 @@
    ]
   },
   {
-   "id": "Q1265181",
-   "name": "Dun & Bradstreet",
-   "name_ru": "Dun & Bradstreet",
-   "aliases": [
-    "D&B",
-    "DNB",
-    "DUN & BRADSTREET HOLDINGS, INC.",
-    "Dun & Bradstreet Inc.",
-    "Dun and Bradstreet",
-    "The Dun & Bradstreet Corporation"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1841,
-   "exchange": "NYSE",
-   "ticker": "DNB",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Джэксонвилл"
-   ],
-   "popularity": 19,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Джэксонвилл",
-    "hq_en": "Jacksonville"
-   },
-   "source": "https://www.wikidata.org/wiki/Q1265181",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
    "id": "Q1389807",
    "name": "FTSE MIB",
    "name_ru": "FTSE MIB",
@@ -3751,44 +3144,6 @@
    ]
   },
   {
-   "id": "Q1808912",
-   "name": "Sumitomo Heavy Industries",
-   "name_ru": "Sumitomo Heavy Industries",
-   "aliases": [
-    "6302",
-    "SHI",
-    "Sumitomo Jūkikai Kōgyō Kabushiki-gaisha"
-   ],
-   "country": "Япония",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1888,
-   "exchange": "Токио",
-   "ticker": "6302",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Ōsaki"
-   ],
-   "popularity": 19,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Ōsaki",
-    "hq_en": "Ōsaki"
-   },
-   "source": "https://www.wikidata.org/wiki/Q1808912",
-   "employees": 2832,
-   "employees_date": null,
-   "employees_old": true,
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
    "id": "Q1992164",
    "name": "Nilesat",
    "name_ru": "Нилсат",
@@ -3824,119 +3179,6 @@
    "revenue_usd": 112000000,
    "revenue_date": "2022-01-01",
    "revenue_old": true,
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q489202",
-   "name": "Hanwha",
-   "name_ru": "Hanwha",
-   "aliases": [
-    "000880",
-    "Hanwha Group"
-   ],
-   "country": "Республика Корея",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1952,
-   "exchange": "Сеул",
-   "ticker": "000880",
-   "founders": [
-    "Kim Chong-hee"
-   ],
-   "ceo": [],
-   "hq": [
-    "Сеул"
-   ],
-   "popularity": 19,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Сеул",
-    "hq_en": "Seoul"
-   },
-   "source": "https://www.wikidata.org/wiki/Q489202",
-   "employees": 47000,
-   "employees_date": null,
-   "employees_old": true,
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q571779",
-   "name": "Liberty Global",
-   "name_ru": "Liberty Global",
-   "aliases": [
-    "Liberty Global, Inc."
-   ],
-   "country": "Великобритания",
-   "region": "Европа",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 2005,
-   "exchange": "NASDAQ",
-   "ticker": null,
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Лондон"
-   ],
-   "popularity": 19,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Лондон",
-    "hq_en": "London"
-   },
-   "source": "https://www.wikidata.org/wiki/Q571779",
-   "revenue_usd": 7195700000,
-   "revenue_date": "2022-01-01",
-   "revenue_old": true,
-   "employees": 35000,
-   "employees_date": "2013-12-31",
-   "employees_old": true,
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q7580289",
-   "name": "UNISOC",
-   "name_ru": "Unisoc",
-   "aliases": [
-    "Spreadtrum",
-    "Spreadtrum Communications",
-    "Unisoc"
-   ],
-   "country": "Китай",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 2001,
-   "exchange": "NASDAQ",
-   "ticker": null,
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Шанхай"
-   ],
-   "popularity": 19,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Шанхай",
-    "hq_en": "Shanghai"
-   },
-   "source": "https://www.wikidata.org/wiki/Q7580289",
    "sector_group": null,
    "problems": [
     "сектор не определён: отрасль не указана"
@@ -3984,90 +3226,6 @@
    "sector_group": "Финансы",
    "problems": [
     "незнакомая биржа: Cyprus Stock Exchange"
-   ]
-  },
-  {
-   "id": "Q903957",
-   "name": "Icl",
-   "name_ru": "ICL Group",
-   "aliases": [
-    "ICL",
-    "ICL Group",
-    "Icl Group Ltd",
-    "Israel Chemicals"
-   ],
-   "country": "Израиль",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1968,
-   "exchange": "Тель-Авив",
-   "ticker": "ICL",
-   "founders": [
-    "Израиль"
-   ],
-   "ceo": [
-    "Stefan Borgas"
-   ],
-   "hq": [
-    "Тель-Авив"
-   ],
-   "popularity": 19,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Тель-Авив",
-    "hq_en": "Tel Aviv",
-    "ceo_ru": "Stefan Borgas",
-    "ceo_en": "Stefan Borgas"
-   },
-   "source": "https://www.wikidata.org/wiki/Q903957",
-   "market_cap_usd": 11287224118,
-   "market_cap_date": "2022-11-15",
-   "market_cap_currency": "ILS",
-   "market_cap_stale": true,
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q917002",
-   "name": "TiVo",
-   "name_ru": "Защита от несанкционированного копирования",
-   "aliases": [
-    "Macrovision",
-    "Rovi Corporation",
-    "TIVO",
-    "TiVo Corporation",
-    "Защита от несанкционированного копирования"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1983,
-   "exchange": "NASDAQ",
-   "ticker": "TIVO",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Сан-Хосе",
-    "Санта-Клара"
-   ],
-   "popularity": 19,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Сан-Хосе",
-    "hq_en": "San Jose"
-   },
-   "source": "https://www.wikidata.org/wiki/Q917002",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -4120,85 +3278,6 @@
    ],
    "problems": [
     "несколько стран: США, Великобритания"
-   ]
-  },
-  {
-   "id": "Q1027181",
-   "name": "Callaway Golf",
-   "name_ru": null,
-   "aliases": [
-    "Callaway",
-    "Callaway Golf Co.",
-    "Callaway Golf Company",
-    "ELY",
-    "MODG",
-    "Topgolf Callaway Brands Corp."
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1982,
-   "exchange": "NYSE",
-   "ticker": "ELY",
-   "founders": [
-    "Ely Callaway Jr."
-   ],
-   "ceo": [],
-   "hq": [
-    "Карлсбад"
-   ],
-   "popularity": 18,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {
-    "hq_ru": "Карлсбад",
-    "hq_en": "Carlsbad"
-   },
-   "source": "https://www.wikidata.org/wiki/Q1027181",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q1073236",
-   "name": "China Communications Construction",
-   "name_ru": "China Communications Construction",
-   "aliases": [
-    "1800",
-    "601800",
-    "CCCC",
-    "China Communications Construction Company",
-    "China Communications Construction Company, Ltd."
-   ],
-   "country": "Китай",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 2006,
-   "exchange": "Гонконг",
-   "ticker": "1800",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Пекин"
-   ],
-   "popularity": 18,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Пекин",
-    "hq_en": "Beijing"
-   },
-   "source": "https://www.wikidata.org/wiki/Q1073236",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -4402,39 +3481,6 @@
    ]
   },
   {
-   "id": "Q682533",
-   "name": "Qimonda",
-   "name_ru": "Qimonda",
-   "aliases": [
-    "Qimonda AG"
-   ],
-   "country": "Германия",
-   "region": "Европа",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 2004,
-   "exchange": "NYSE",
-   "ticker": null,
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Мюнхен"
-   ],
-   "popularity": 18,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Мюнхен",
-    "hq_en": "Munich"
-   },
-   "source": "https://www.wikidata.org/wiki/Q682533",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
    "id": "Q795831",
    "name": "BEL 20",
    "name_ru": "BEL 20",
@@ -4463,83 +3509,6 @@
    ],
    "problems": [
     "возможно, не компания: stock market index",
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q10854462",
-   "name": "CJ ENM Entertainment Division",
-   "name_ru": "CJ E&M",
-   "aliases": [
-    "130960",
-    "CJ E&M",
-    "CJ E&M Film Division",
-    "CJ E&M Pictures",
-    "CJ Entertainment and Media",
-    "Cheil Jedang Entertainment and Media"
-   ],
-   "country": "Республика Корея",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 2010,
-   "exchange": "Сеул",
-   "ticker": "130960",
-   "founders": [
-    "CJ Group"
-   ],
-   "ceo": [],
-   "hq": [
-    "Сеул",
-    "CJ ENM Center"
-   ],
-   "popularity": 17,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Сеул",
-    "hq_en": "Seoul"
-   },
-   "source": "https://www.wikidata.org/wiki/Q10854462",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q1119662",
-   "name": "Imagination Technologies",
-   "name_ru": "Imagination Technologies",
-   "aliases": [
-    "Imagination Technologies (United Kingdom)"
-   ],
-   "country": "Великобритания",
-   "region": "Европа",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1985,
-   "exchange": "Лондон",
-   "ticker": null,
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Кингс-Лэнгли"
-   ],
-   "popularity": 17,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Кингс-Лэнгли",
-    "hq_en": "Kings Langley"
-   },
-   "source": "https://www.wikidata.org/wiki/Q1119662",
-   "employees": 900,
-   "employees_date": "2011-01-01",
-   "employees_old": true,
-   "sector_group": null,
-   "problems": [
     "сектор не определён: отрасль не указана"
    ]
   },
@@ -4581,40 +3550,6 @@
    "sector_group": null,
    "problems": [
     "сектор не определён: geospatial industry"
-   ]
-  },
-  {
-   "id": "Q1812986",
-   "name": "Mitsui Fudosan",
-   "name_ru": "Mitsui Fudosan",
-   "aliases": [
-    "8801",
-    "Mitsui Fudosan Co"
-   ],
-   "country": "Япония",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1941,
-   "exchange": "Токио",
-   "ticker": "8801",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Тюо"
-   ],
-   "popularity": 17,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Тюо",
-    "hq_en": "Chūō"
-   },
-   "source": "https://www.wikidata.org/wiki/Q1812986",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -4671,39 +3606,6 @@
    ]
   },
   {
-   "id": "Q2979687",
-   "name": "HKS",
-   "name_ru": "HKS",
-   "aliases": [
-    "7219"
-   ],
-   "country": "Япония",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1973,
-   "exchange": "Токио",
-   "ticker": "7219",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Фудзиномия"
-   ],
-   "popularity": 17,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Фудзиномия",
-    "hq_en": "Fujinomiya"
-   },
-   "source": "https://www.wikidata.org/wiki/Q2979687",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
    "id": "Q633280",
    "name": "OBX Index",
    "name_ru": "OBX",
@@ -4731,88 +3633,6 @@
     "возможно, не компания: stock market index",
     "сектор не определён: отрасль не указана",
     "нет года основания"
-   ]
-  },
-  {
-   "id": "Q1789944",
-   "name": "Madras Rubber Factory",
-   "name_ru": null,
-   "aliases": [
-    "MRF",
-    "MRF TYRES"
-   ],
-   "country": "Индия",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1946,
-   "exchange": "Мумбаи (NSE)",
-   "ticker": "MRF",
-   "founders": [
-    "K. M. Mammen Mappillai"
-   ],
-   "ceo": [],
-   "hq": [
-    "Ченнаи"
-   ],
-   "popularity": 16,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Ченнаи",
-    "hq_en": "Chennai"
-   },
-   "source": "https://www.wikidata.org/wiki/Q1789944",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q1815011",
-   "name": "Pacific Gas and Electric",
-   "name_ru": null,
-   "aliases": [
-    "P.G.&E. Company",
-    "PCG",
-    "PG&E",
-    "Pacific Gas & Electric",
-    "Pacific Gas & Electric Company",
-    "Pacific Gas and Electric Company"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1905,
-   "exchange": "NYSE",
-   "ticker": "PCG",
-   "founders": [],
-   "ceo": [
-    "Geisha Williams"
-   ],
-   "hq": [
-    "Сан-Франциско",
-    "Pacific Gas & Electric Building"
-   ],
-   "popularity": 16,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Сан-Франциско",
-    "hq_en": "San Francisco",
-    "ceo_ru": "Geisha Williams",
-    "ceo_en": "Geisha Williams"
-   },
-   "source": "https://www.wikidata.org/wiki/Q1815011",
-   "employees": 19424,
-   "employees_date": "2012-01-01",
-   "employees_old": true,
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -4995,43 +3815,6 @@
    ]
   },
   {
-   "id": "Q494272",
-   "name": "HiteJinro",
-   "name_ru": "HiteJinro",
-   "aliases": [
-    "000080",
-    "Hite",
-    "Jinro",
-    "하이트진로"
-   ],
-   "country": "Республика Корея",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1924,
-   "exchange": "Сеул",
-   "ticker": "000080",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Каннамгу",
-    "Seocho-dong"
-   ],
-   "popularity": 16,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Каннамгу",
-    "hq_en": "Gangnam District"
-   },
-   "source": "https://www.wikidata.org/wiki/Q494272",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
    "id": "Q5509271",
    "name": "Funko",
    "name_ru": "FunKo",
@@ -5070,45 +3853,6 @@
    "sector_group": null,
    "problems": [
     "сектор не определён: game industry"
-   ]
-  },
-  {
-   "id": "Q613325",
-   "name": "Murata Manufacturing",
-   "name_ru": "Murata Manufacturing",
-   "aliases": [
-    "6981",
-    "Kabushiki-gaisha Murata Seisakusho",
-    "MRAAF",
-    "MURATA MANUFACTURING CO., LTD. (Kyoto)",
-    "Murata Manufacturing Co., Ltd."
-   ],
-   "country": "Япония",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1944,
-   "exchange": "Токио",
-   "ticker": "6981",
-   "founders": [
-    "Акира Мурата"
-   ],
-   "ceo": [],
-   "hq": [
-    "Нагаокакё"
-   ],
-   "popularity": 16,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Нагаокакё",
-    "hq_en": "Nagaokakyō-shi"
-   },
-   "source": "https://www.wikidata.org/wiki/Q613325",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -5159,7 +3903,7 @@
    "source": "https://www.wikidata.org/wiki/Q740553",
    "sector_group": "Транспорт",
    "notes": [
-    "сектор определён по типу объекта в Wikidata: organization, public company, postal service, Belgian state-owned company"
+    "сектор по отрасли из карточки Википедии: Postal services, Courier"
    ],
    "problems": [
     "странное название: bpost"
@@ -5245,162 +3989,6 @@
    "revenue_old": true,
    "employees": 12500,
    "employees_date": "2015-01-01",
-   "employees_old": true,
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q1585610",
-   "name": "Keppel",
-   "name_ru": "Keppel Corporation",
-   "aliases": [
-    "KPELY",
-    "Keppel Corporation",
-    "Keppel Ltd."
-   ],
-   "country": "Сингапур",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1968,
-   "exchange": "Сингапур",
-   "ticker": null,
-   "founders": [],
-   "ceo": [
-    "Loh Chin Hua"
-   ],
-   "hq": [
-    "Сингапур"
-   ],
-   "popularity": 15,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Сингапур",
-    "hq_en": "Singapore",
-    "ceo_ru": "Loh Chin Hua",
-    "ceo_en": "Loh Chin Hua"
-   },
-   "source": "https://www.wikidata.org/wiki/Q1585610",
-   "sector_group": null,
-   "notes": [
-    "в Wikidata есть только внебиржевой рынок США (OTC) — биржа взята по стране компании, проверить"
-   ],
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q1602805",
-   "name": "HellermannTyton",
-   "name_ru": null,
-   "aliases": [],
-   "country": "Великобритания",
-   "region": "Европа",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1938,
-   "exchange": "Лондон",
-   "ticker": null,
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Кроли"
-   ],
-   "popularity": 15,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Кроли",
-    "hq_en": "Crawley"
-   },
-   "source": "https://www.wikidata.org/wiki/Q1602805",
-   "sector_group": null,
-   "notes": [
-    "страна компании (Германия) не совпадает со страной штаб-квартиры (Великобритания) — взята страна штаб-квартиры"
-   ],
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q1703203",
-   "name": "Trelleborg AB",
-   "name_ru": "Trelleborg AB",
-   "aliases": [
-    "TREL B",
-    "Trelleborg"
-   ],
-   "country": "Швеция",
-   "region": "Европа",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1905,
-   "exchange": "Стокгольм",
-   "ticker": "TREL B",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Треллеборг"
-   ],
-   "popularity": 15,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Треллеборг",
-    "hq_en": "Trelleborg"
-   },
-   "source": "https://www.wikidata.org/wiki/Q1703203",
-   "revenue_usd": 2931816408,
-   "revenue_date": "2022-01-01",
-   "revenue_old": true,
-   "employees": 16701,
-   "employees_date": "2023-12-31",
-   "employees_old": true,
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q1784671",
-   "name": "Maxim Integrated",
-   "name_ru": null,
-   "aliases": [
-    "MXIM",
-    "Maxim",
-    "Maxim Integrated Products"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1983,
-   "exchange": "NASDAQ",
-   "ticker": "MXIM",
-   "founders": [
-    "Jack Gifford"
-   ],
-   "ceo": [],
-   "hq": [
-    "Сан-Хосе"
-   ],
-   "popularity": 15,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Сан-Хосе",
-    "hq_en": "San Jose"
-   },
-   "source": "https://www.wikidata.org/wiki/Q1784671",
-   "employees": 9300,
-   "employees_date": null,
    "employees_old": true,
    "sector_group": null,
    "problems": [
@@ -5518,43 +4106,6 @@
    ]
   },
   {
-   "id": "Q2512333",
-   "name": "GAIL",
-   "name_ru": "GAIL",
-   "aliases": [
-    "GAIL (India)",
-    "GAIL (India) Limited",
-    "Gas (India) Limited",
-    "Gas Authority India Limited",
-    "Gas Authority of India Ltd."
-   ],
-   "country": "Индия",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1984,
-   "exchange": "Мумбаи (NSE)",
-   "ticker": "GAIL",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Нью-Дели"
-   ],
-   "popularity": 15,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Нью-Дели",
-    "hq_en": "New Delhi"
-   },
-   "source": "https://www.wikidata.org/wiki/Q2512333",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
    "id": "Q2567030",
    "name": "PX Index",
    "name_ru": "PX Index",
@@ -5578,187 +4129,6 @@
    "sector_group": null,
    "problems": [
     "возможно, не компания: stock market index",
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q2913458",
-   "name": "Ted Baker Plc",
-   "name_ru": null,
-   "aliases": [
-    "Ted Baker",
-    "Ted Baker London"
-   ],
-   "country": "Великобритания",
-   "region": "Европа",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1988,
-   "exchange": "Лондон",
-   "ticker": null,
-   "founders": [
-    "Ray Kelvin"
-   ],
-   "ceo": [],
-   "hq": [
-    "Лондон"
-   ],
-   "popularity": 15,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Лондон",
-    "hq_en": "London"
-   },
-   "source": "https://www.wikidata.org/wiki/Q2913458",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q3288834",
-   "name": "Shoei",
-   "name_ru": null,
-   "aliases": [
-    "78390",
-    "Shoei Co., Ltd"
-   ],
-   "country": "Япония",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1928,
-   "exchange": "Токио",
-   "ticker": "78390",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Токио"
-   ],
-   "popularity": 15,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Токио",
-    "hq_en": "Tokyo"
-   },
-   "source": "https://www.wikidata.org/wiki/Q3288834",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q3341241",
-   "name": "Nidec",
-   "name_ru": "Nidec",
-   "aliases": [
-    "6594",
-    "NJ",
-    "Nidec Co., Ltd.",
-    "Nidec Corporation",
-    "Nihon Densan Kabushiki-gaisha"
-   ],
-   "country": "Япония",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1973,
-   "exchange": "Токио",
-   "ticker": "6594",
-   "founders": [
-    "Сигэнобу Нагамори"
-   ],
-   "ceo": [
-    "Сигэнобу Нагамори"
-   ],
-   "hq": [
-    "Минами"
-   ],
-   "popularity": 15,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Минами",
-    "hq_en": "Minami-ku",
-    "ceo_ru": "Сигэнобу Нагамори",
-    "ceo_en": "Shigenobu Nagamori"
-   },
-   "source": "https://www.wikidata.org/wiki/Q3341241",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q4036041",
-   "name": "Changhong",
-   "name_ru": "Changhong",
-   "aliases": [
-    "600839"
-   ],
-   "country": "Китай",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1958,
-   "exchange": "Шанхай",
-   "ticker": "600839",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Мяньян"
-   ],
-   "popularity": 15,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Мяньян",
-    "hq_en": "Mianyang"
-   },
-   "source": "https://www.wikidata.org/wiki/Q4036041",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q491489",
-   "name": "Korea Gas",
-   "name_ru": "Korea Gas Corporation",
-   "aliases": [
-    "036460",
-    "KOGAS",
-    "Korea Gas Corporation"
-   ],
-   "country": "Республика Корея",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1983,
-   "exchange": "Сеул",
-   "ticker": "036460",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Тэгу"
-   ],
-   "popularity": 15,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Тэгу",
-    "hq_en": "Daegu"
-   },
-   "source": "https://www.wikidata.org/wiki/Q491489",
-   "sector_group": null,
-   "problems": [
     "сектор не определён: отрасль не указана"
    ]
   },
@@ -5893,50 +4263,6 @@
    ]
   },
   {
-   "id": "Q10895089",
-   "name": "Nongfu Spring",
-   "name_ru": "Nongfu Spring",
-   "aliases": [
-    "09633"
-   ],
-   "country": "Китай",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1996,
-   "exchange": "Гонконг",
-   "ticker": "09633",
-   "founders": [
-    "Чжун Шаньшань"
-   ],
-   "ceo": [
-    "Чжун Шаньшань"
-   ],
-   "hq": [
-    "Ханчжоу",
-    "Сиху"
-   ],
-   "popularity": 14,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Ханчжоу",
-    "hq_en": "Hangzhou",
-    "ceo_ru": "Чжун Шаньшань",
-    "ceo_en": "Zhong Shanshan"
-   },
-   "source": "https://www.wikidata.org/wiki/Q10895089",
-   "market_cap_usd": 31000000000,
-   "market_cap_date": null,
-   "market_cap_currency": "USD",
-   "market_cap_stale": true,
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
    "id": "Q1101230",
    "name": "Zojirushi",
    "name_ru": null,
@@ -5965,80 +4291,6 @@
     "hq_en": "Osaka"
    },
    "source": "https://www.wikidata.org/wiki/Q1101230",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q1507020",
-   "name": "Outotec",
-   "name_ru": "Outotec",
-   "aliases": [
-    "OUKPF",
-    "Outokumpu Technology"
-   ],
-   "country": "Финляндия",
-   "region": "Европа",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 2006,
-   "exchange": "Хельсинки",
-   "ticker": null,
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Эспоо"
-   ],
-   "popularity": 14,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Эспоо",
-    "hq_en": "Espoo"
-   },
-   "source": "https://www.wikidata.org/wiki/Q1507020",
-   "sector_group": null,
-   "notes": [
-    "в Wikidata есть только внебиржевой рынок США (OTC) — биржа взята по стране компании, проверить"
-   ],
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q1509011",
-   "name": "KONČAR – Elektroindustrija d.d.",
-   "name_ru": "Končar Group",
-   "aliases": [
-    "KOEI",
-    "KONČAR - Elektroindustrija d.d.",
-    "KONČAR, d.d.",
-    "Končar Group",
-    "Загребский завод «Раде Кончар»"
-   ],
-   "country": "Хорватия",
-   "region": "Европа",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1921,
-   "exchange": "Загреб",
-   "ticker": "KOEI",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Загреб"
-   ],
-   "popularity": 14,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Загреб",
-    "hq_en": "Zagreb"
-   },
-   "source": "https://www.wikidata.org/wiki/Q1509011",
    "sector_group": null,
    "problems": [
     "сектор не определён: отрасль не указана"
@@ -6087,46 +4339,6 @@
    "sector_group": "Промышленность",
    "problems": [
     "несколько стран: Испания, Германия"
-   ]
-  },
-  {
-   "id": "Q16466481",
-   "name": "Holcim",
-   "name_ru": "Holcim Group",
-   "aliases": [
-    "HCMLF",
-    "Holcim Group",
-    "Holcim Limited Liability Company",
-    "Holcim Ltd.",
-    "LafargeHolcim Ltd."
-   ],
-   "country": "Швейцария",
-   "region": "Европа",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 2015,
-   "exchange": "Цюрих",
-   "ticker": null,
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Цуг"
-   ],
-   "popularity": 14,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Цуг",
-    "hq_en": "Zug"
-   },
-   "source": "https://www.wikidata.org/wiki/Q16466481",
-   "sector_group": null,
-   "notes": [
-    "в Wikidata есть только внебиржевой рынок США (OTC) — биржа взята по стране компании, проверить"
-   ],
-   "problems": [
-    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -6215,51 +4427,11 @@
    "source": "https://www.wikidata.org/wiki/Q229764",
    "sector_group": "Финансы",
    "notes": [
-    "сектор определён по типу объекта в Wikidata: public company, Venture capital firm"
+    "сектор по отрасли из карточки Википедии: Corporate finance",
+    "сектор по таблице индекса (Investment Banking and Brokerage Services) вместо Wikidata (Банки)"
    ],
    "problems": [
     "странное название: 3i"
-   ]
-  },
-  {
-   "id": "Q2620239",
-   "name": "Yaskawa Electric",
-   "name_ru": null,
-   "aliases": [
-    "6506",
-    "Yaskawa Electric Corporation"
-   ],
-   "country": "Япония",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1915,
-   "exchange": "Токио",
-   "ticker": "6506",
-   "founders": [],
-   "ceo": [
-    "Хироси Огасавара"
-   ],
-   "hq": [
-    "Китакюсю"
-   ],
-   "popularity": 14,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Китакюсю",
-    "hq_en": "Kitakyūshū",
-    "ceo_ru": "Хироси Огасавара",
-    "ceo_en": "Hiroshi Ogasawara"
-   },
-   "source": "https://www.wikidata.org/wiki/Q2620239",
-   "employees": 10383,
-   "employees_date": null,
-   "employees_old": true,
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -6293,82 +4465,6 @@
     "hq_en": "Chiyoda"
    },
    "source": "https://www.wikidata.org/wiki/Q2722179",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q306457",
-   "name": "French Connection",
-   "name_ru": null,
-   "aliases": [
-    "FCCN",
-    "FCUK",
-    "French Connection United Kingdom"
-   ],
-   "country": "Великобритания",
-   "region": "Европа",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1972,
-   "exchange": "Лондон",
-   "ticker": "FCCN",
-   "founders": [],
-   "ceo": [
-    "Стефен Маркс"
-   ],
-   "hq": [
-    "Лондон"
-   ],
-   "popularity": 14,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Лондон",
-    "hq_en": "London",
-    "ceo_ru": "Стефен Маркс",
-    "ceo_en": "Stephen Marks"
-   },
-   "source": "https://www.wikidata.org/wiki/Q306457",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q319039",
-   "name": "Abengoa",
-   "name_ru": null,
-   "aliases": [
-    "ABGB",
-    "Abengoa, S.A."
-   ],
-   "country": "Испания",
-   "region": "Европа",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1941,
-   "exchange": "Мадрид",
-   "ticker": "ABGB",
-   "founders": [
-    "Javier Benjumea Puigcerver"
-   ],
-   "ceo": [],
-   "hq": [
-    "Севилья",
-    "Campus Palmas Altas (Sevilla)"
-   ],
-   "popularity": 14,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Севилья",
-    "hq_en": "Seville"
-   },
-   "source": "https://www.wikidata.org/wiki/Q319039",
    "sector_group": null,
    "problems": [
     "сектор не определён: отрасль не указана"
@@ -6494,51 +4590,6 @@
     "возможно, не компания: stock market index",
     "сектор не определён: отрасль не указана",
     "незнакомая биржа: Buenos Aires Stock Exchange"
-   ]
-  },
-  {
-   "id": "Q4499024",
-   "name": "Rosseti",
-   "name_ru": "Россети",
-   "aliases": [
-    "OAO Rosseti",
-    "RSTI",
-    "МРСК Холдинг",
-    "Россети",
-    "Российские сети",
-    "Холдинг МРСК",
-    "Холдинг межрегиональных распределительных сетевых компаний"
-   ],
-   "country": "Россия",
-   "region": "Европа",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 2008,
-   "exchange": "Мосбиржа",
-   "ticker": "RSTI",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Москва"
-   ],
-   "popularity": 14,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Москва",
-    "hq_en": "Moscow"
-   },
-   "source": "https://www.wikidata.org/wiki/Q4499024",
-   "revenue_usd": 12074832941,
-   "revenue_date": "2020-01-01",
-   "revenue_old": true,
-   "employees": 188800,
-   "employees_date": null,
-   "employees_old": true,
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -6751,45 +4802,6 @@
    ]
   },
   {
-   "id": "Q1328252",
-   "name": "Axia Energia",
-   "name_ru": null,
-   "aliases": [
-    "AXIA3",
-    "AXIA5",
-    "AXIA6",
-    "XAXIA"
-   ],
-   "country": "Бразилия",
-   "region": "Южная Америка",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1962,
-   "exchange": "Сан-Паулу",
-   "ticker": "AXIA3",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Рио-де-Жанейро"
-   ],
-   "popularity": 13,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Рио-де-Жанейро",
-    "hq_en": "Rio de Janeiro"
-   },
-   "source": "https://www.wikidata.org/wiki/Q1328252",
-   "employees": 12018,
-   "employees_date": "2021-01-01",
-   "employees_old": true,
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
    "id": "Q1412968",
    "name": "NRJ",
    "name_ru": "NRJ Group",
@@ -6864,78 +4876,6 @@
    "employees": 3000,
    "employees_date": "2006-01-01",
    "employees_old": true,
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q385775",
-   "name": "Osaka Gas",
-   "name_ru": "Osaka Gas",
-   "aliases": [
-    "9532",
-    "Osaka Gas Co., Ltd.",
-    "Ōsaka Gasu Kabushiki-gaisha"
-   ],
-   "country": "Япония",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1897,
-   "exchange": "Токио",
-   "ticker": "9532",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Osaka Gas Building"
-   ],
-   "popularity": 13,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Osaka Gas Building",
-    "hq_en": "Osaka Gas Building"
-   },
-   "source": "https://www.wikidata.org/wiki/Q385775",
-   "employees": 21250,
-   "employees_date": null,
-   "employees_old": true,
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q442018",
-   "name": "Andritz",
-   "name_ru": "Andritz AG",
-   "aliases": [
-    "ANDR",
-    "Andritz AG"
-   ],
-   "country": "Австрия",
-   "region": "Европа",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1852,
-   "exchange": "Вена",
-   "ticker": "ANDR",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Грац"
-   ],
-   "popularity": 13,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Грац",
-    "hq_en": "Graz"
-   },
-   "source": "https://www.wikidata.org/wiki/Q442018",
    "sector_group": null,
    "problems": [
     "сектор не определён: отрасль не указана"
@@ -7091,45 +5031,6 @@
    ]
   },
   {
-   "id": "Q690011",
-   "name": "dormakaba",
-   "name_ru": "Dormakaba Holding AG",
-   "aliases": [
-    "DOKA",
-    "DRRKF",
-    "Dormakaba Holding AG",
-    "Kaba Group",
-    "Kaba Holding AG",
-    "dormakaba Group",
-    "dormakaba Holding AG"
-   ],
-   "country": "Швейцария",
-   "region": "Европа",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1862,
-   "exchange": "Цюрих",
-   "ticker": "DOKA",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Рюмланг"
-   ],
-   "popularity": 13,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Рюмланг",
-    "hq_en": "Rümlang"
-   },
-   "source": "https://www.wikidata.org/wiki/Q690011",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
    "id": "Q719628",
    "name": "Amuse",
    "name_ru": "Amuse",
@@ -7170,43 +5071,6 @@
    "sector_group": null,
    "problems": [
     "сектор не определён: tertiary sector of the economy"
-   ]
-  },
-  {
-   "id": "Q820970",
-   "name": "Hexagon AB",
-   "name_ru": "Hexagon AB",
-   "aliases": [
-    "HXGBF",
-    "Hexagon"
-   ],
-   "country": "Швеция",
-   "region": "Европа",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1975,
-   "exchange": "Стокгольм",
-   "ticker": null,
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Стокгольм"
-   ],
-   "popularity": 13,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Стокгольм",
-    "hq_en": "Stockholm"
-   },
-   "source": "https://www.wikidata.org/wiki/Q820970",
-   "sector_group": null,
-   "notes": [
-    "в Wikidata есть только внебиржевой рынок США (OTC) — биржа взята по стране компании, проверить"
-   ],
-   "problems": [
-    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -7316,152 +5180,6 @@
    ]
   },
   {
-   "id": "Q11512295",
-   "name": "Meiji",
-   "name_ru": null,
-   "aliases": [
-    "2269",
-    "Meiji Holdings",
-    "Meiji Holdings Co., Ltd."
-   ],
-   "country": "Япония",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 2009,
-   "exchange": "Токио",
-   "ticker": "2269",
-   "founders": [
-    "Meiji Seika",
-    "Meiji Corporation"
-   ],
-   "ceo": [],
-   "hq": [
-    "Тюо"
-   ],
-   "popularity": 12,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Тюо",
-    "hq_en": "Chūō"
-   },
-   "source": "https://www.wikidata.org/wiki/Q11512295",
-   "revenue_usd": 7835788462,
-   "revenue_date": "2020-01-01",
-   "revenue_old": true,
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q1194143",
-   "name": "Pizza Pizza",
-   "name_ru": null,
-   "aliases": [],
-   "country": "Канада",
-   "region": "Северная Америка",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1967,
-   "exchange": "Торонто",
-   "ticker": null,
-   "founders": [
-    "Michael Overs"
-   ],
-   "ceo": [],
-   "hq": [
-    "Торонто"
-   ],
-   "popularity": 12,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Торонто",
-    "hq_en": "Toronto"
-   },
-   "source": "https://www.wikidata.org/wiki/Q1194143",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q13715273",
-   "name": "Atotech",
-   "name_ru": "Atotech",
-   "aliases": [
-    "ATC"
-   ],
-   "country": "Германия",
-   "region": "Европа",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1993,
-   "exchange": "NYSE",
-   "ticker": "ATC",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Берлин"
-   ],
-   "popularity": 12,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Берлин",
-    "hq_en": "Berlin"
-   },
-   "source": "https://www.wikidata.org/wiki/Q13715273",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q1423176",
-   "name": "Mitsubishi Materials",
-   "name_ru": "Mitsubishi Materials",
-   "aliases": [
-    "5711",
-    "Mitsubishi Materiaru Kabushiki-gaisha"
-   ],
-   "country": "Япония",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1871,
-   "exchange": "Токио",
-   "ticker": "5711",
-   "founders": [
-    "Ивасаки Ятаро"
-   ],
-   "ceo": [],
-   "hq": [
-    "Токио"
-   ],
-   "popularity": 12,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Токио",
-    "hq_en": "Tokyo"
-   },
-   "source": "https://www.wikidata.org/wiki/Q1423176",
-   "sector_group": null,
-   "notes": [
-    "в Wikidata несколько годов (1871, 1950) — взят год из карточки Википедии: 1871"
-   ],
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
    "id": "Q1435010",
    "name": "Luxoft",
    "name_ru": "Luxoft",
@@ -7537,47 +5255,6 @@
    "sector_group": "Технологии",
    "problems": [
     "незнакомая биржа: Damascus Securities Exchange"
-   ]
-  },
-  {
-   "id": "Q1688845",
-   "name": "DMG Mori Seiki",
-   "name_ru": "Mori Seiki",
-   "aliases": [
-    "DMG MORI CO., LTD.",
-    "DMG MORI Co.,Ltd.",
-    "DMG Mori Seiki Kabushiki-gaisha",
-    "MRSKF",
-    "Mori Seiki",
-    "Mori Seiki Co., Ltd"
-   ],
-   "country": "Япония",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1946,
-   "exchange": "Токио",
-   "ticker": null,
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Накамура"
-   ],
-   "popularity": 12,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Накамура",
-    "hq_en": "Nakamura-ku"
-   },
-   "source": "https://www.wikidata.org/wiki/Q1688845",
-   "sector_group": null,
-   "notes": [
-    "в Wikidata есть только внебиржевой рынок США (OTC) — биржа взята по стране компании, проверить"
-   ],
-   "problems": [
-    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -7763,41 +5440,6 @@
    "sector_group": null,
    "problems": [
     "сектор не определён: holding company"
-   ]
-  },
-  {
-   "id": "Q2387094",
-   "name": "Tadano",
-   "name_ru": null,
-   "aliases": [
-    "6395",
-    "TADANO LTD.",
-    "Tadano Limited"
-   ],
-   "country": "Япония",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1948,
-   "exchange": "Токио",
-   "ticker": "6395",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Такамацу"
-   ],
-   "popularity": 12,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Такамацу",
-    "hq_en": "Takamatsu"
-   },
-   "source": "https://www.wikidata.org/wiki/Q2387094",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -7994,45 +5636,6 @@
    ]
   },
   {
-   "id": "Q47498532",
-   "name": "Epiroc",
-   "name_ru": "Epiroc AB",
-   "aliases": [
-    "EPI",
-    "Epiroc AB"
-   ],
-   "country": "Швеция",
-   "region": "Европа",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 2017,
-   "exchange": "Стокгольм",
-   "ticker": "EPI",
-   "founders": [],
-   "ceo": [
-    "Per Lindberg",
-    "Helena Hedblom"
-   ],
-   "hq": [
-    "Накка"
-   ],
-   "popularity": 12,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Накка",
-    "hq_en": "Nacka Municipality",
-    "ceo_ru": "Helena Hedblom",
-    "ceo_en": "Helena Hedblom"
-   },
-   "source": "https://www.wikidata.org/wiki/Q47498532",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
    "id": "Q499104",
    "name": "Serco",
    "name_ru": "Serco Group",
@@ -8137,39 +5740,6 @@
     "hq_en": "Plymouth"
    },
    "source": "https://www.wikidata.org/wiki/Q638036",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q657663",
-   "name": "Lucas Bols",
-   "name_ru": null,
-   "aliases": [
-    "CEDC"
-   ],
-   "country": "Нидерланды",
-   "region": "Европа",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1575,
-   "exchange": "NASDAQ",
-   "ticker": "CEDC",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Амстердам"
-   ],
-   "popularity": 12,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Амстердам",
-    "hq_en": "Amsterdam"
-   },
-   "source": "https://www.wikidata.org/wiki/Q657663",
    "sector_group": null,
    "problems": [
     "сектор не определён: отрасль не указана"
@@ -8339,45 +5909,6 @@
    ]
   },
   {
-   "id": "Q820239",
-   "name": "MinebeaMitsumi",
-   "name_ru": null,
-   "aliases": [
-    "6479",
-    "Minebea",
-    "Minebea Kabushiki-gaisha",
-    "Nippon Miniature Bearing"
-   ],
-   "country": "Япония",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1951,
-   "exchange": "Токио",
-   "ticker": "6479",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Токио"
-   ],
-   "popularity": 12,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Токио",
-    "hq_en": "Tokyo"
-   },
-   "source": "https://www.wikidata.org/wiki/Q820239",
-   "employees": 54768,
-   "employees_date": null,
-   "employees_old": true,
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
    "id": "Q939816",
    "name": "Movado",
    "name_ru": null,
@@ -8535,78 +6066,6 @@
    ]
   },
   {
-   "id": "Q1131297",
-   "name": "Lion",
-   "name_ru": null,
-   "aliases": [
-    "4912",
-    "Lion Corporation"
-   ],
-   "country": "Япония",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1918,
-   "exchange": "Токио",
-   "ticker": "4912",
-   "founders": [
-    "Томидзиро Кобаяси"
-   ],
-   "ceo": [],
-   "hq": [
-    "Kuramae"
-   ],
-   "popularity": 11,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Kuramae",
-    "hq_en": "Kuramae"
-   },
-   "source": "https://www.wikidata.org/wiki/Q1131297",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q1192654",
-   "name": "Spansion",
-   "name_ru": "Spansion",
-   "aliases": [
-    "CODE",
-    "Spansion LLC"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 2003,
-   "exchange": "NYSE",
-   "ticker": "CODE",
-   "founders": [
-    "Advanced Micro Devices"
-   ],
-   "ceo": [],
-   "hq": [
-    "Саннивейл"
-   ],
-   "popularity": 11,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Саннивейл",
-    "hq_en": "Sunnyvale"
-   },
-   "source": "https://www.wikidata.org/wiki/Q1192654",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
    "id": "Q12580836",
    "name": "CU",
    "name_ru": null,
@@ -8670,40 +6129,6 @@
    ]
   },
   {
-   "id": "Q13479653",
-   "name": "Okuma",
-   "name_ru": null,
-   "aliases": [
-    "6103",
-    "Okuma Corporation"
-   ],
-   "country": "Япония",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1918,
-   "exchange": "Токио",
-   "ticker": "6103",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Огути"
-   ],
-   "popularity": 11,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Огути",
-    "hq_en": "Oguchi"
-   },
-   "source": "https://www.wikidata.org/wiki/Q13479653",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
    "id": "Q1579151",
    "name": "Itaúsa",
    "name_ru": "Itaúsa",
@@ -8744,40 +6169,6 @@
    "sector_group": null,
    "problems": [
     "сектор не определён: holding company"
-   ]
-  },
-  {
-   "id": "Q1669309",
-   "name": "Noritake",
-   "name_ru": "Noritake",
-   "aliases": [
-    "5331",
-    "Noritake Co., Ltd."
-   ],
-   "country": "Япония",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1904,
-   "exchange": "Токио",
-   "ticker": "5331",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Нагоя"
-   ],
-   "popularity": 11,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Нагоя",
-    "hq_en": "Nagoya"
-   },
-   "source": "https://www.wikidata.org/wiki/Q1669309",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -8907,42 +6298,6 @@
    ]
   },
   {
-   "id": "Q1977666",
-   "name": "Paysafe",
-   "name_ru": null,
-   "aliases": [
-    "Optimal Payments",
-    "Optimal Payments PLC",
-    "PSFE",
-    "Paysafe Group"
-   ],
-   "country": "Великобритания",
-   "region": "Европа",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1996,
-   "exchange": "NYSE",
-   "ticker": "PSFE",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Великобритания"
-   ],
-   "popularity": 11,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Великобритания",
-    "hq_en": "United Kingdom"
-   },
-   "source": "https://www.wikidata.org/wiki/Q1977666",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
    "id": "Q2204387",
    "name": "S&P/ASX 50",
    "name_ru": "S&P/ASX 50",
@@ -8971,117 +6326,6 @@
     "возможно, не компания: stock market index",
     "сектор не определён: отрасль не указана",
     "нет года основания"
-   ]
-  },
-  {
-   "id": "Q2424396",
-   "name": "Brocade Communications Systems",
-   "name_ru": "Brocade Communications Systems",
-   "aliases": [
-    "BRCD",
-    "Brocade",
-    "Brocade Communications Systems, Inc",
-    "Brocade Communications Systems, Inc."
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1995,
-   "exchange": "NASDAQ",
-   "ticker": "BRCD",
-   "founders": [
-    "Kumar Malavalli"
-   ],
-   "ceo": [],
-   "hq": [
-    "Сан-Хосе"
-   ],
-   "popularity": 11,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Сан-Хосе",
-    "hq_en": "San Jose"
-   },
-   "source": "https://www.wikidata.org/wiki/Q2424396",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q2648305",
-   "name": "Allen-Bradley",
-   "name_ru": "Аллен-Брэдли",
-   "aliases": [
-    "Allen-Bradley Attractions",
-    "Аллен-Брэдли"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1903,
-   "exchange": "NYSE",
-   "ticker": null,
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Милуоки"
-   ],
-   "popularity": 11,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Милуоки",
-    "hq_en": "Milwaukee"
-   },
-   "source": "https://www.wikidata.org/wiki/Q2648305",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q3038414",
-   "name": "Doğan",
-   "name_ru": "Doğan Holding",
-   "aliases": [
-    "Doğan Holding",
-    "Doğan Holding Company"
-   ],
-   "country": "Турция",
-   "region": "Европа",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1980,
-   "exchange": "Стамбул",
-   "ticker": null,
-   "founders": [
-    "Айдын Доган"
-   ],
-   "ceo": [],
-   "hq": [
-    "Стамбул"
-   ],
-   "popularity": 11,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Стамбул",
-    "hq_en": "Istanbul"
-   },
-   "source": "https://www.wikidata.org/wiki/Q3038414",
-   "employees": 16467,
-   "employees_date": null,
-   "employees_old": true,
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -9125,79 +6369,6 @@
    "sector_group": null,
    "problems": [
     "сектор не определён: Q112166151"
-   ]
-  },
-  {
-   "id": "Q397223",
-   "name": "Agrium",
-   "name_ru": null,
-   "aliases": [
-    "AGU",
-    "Agrium Inc."
-   ],
-   "country": "Канада",
-   "region": "Северная Америка",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1931,
-   "exchange": "Торонто",
-   "ticker": null,
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Калгари"
-   ],
-   "popularity": 11,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Калгари",
-    "hq_en": "Calgary"
-   },
-   "source": "https://www.wikidata.org/wiki/Q397223",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q4207443",
-   "name": "RHB Bank",
-   "name_ru": null,
-   "aliases": [
-    "1066",
-    "RHB BANK BERHAD",
-    "RHB Bank Berhad",
-    "Rhb Bank Berhad",
-    "Rhb Bank Bhd."
-   ],
-   "country": "Малайзия",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1997,
-   "exchange": "Куала-Лумпур",
-   "ticker": "1066",
-   "founders": [
-    "Rashed Hossain"
-   ],
-   "ceo": [],
-   "hq": [
-    "Куала-Лумпур"
-   ],
-   "popularity": 11,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Куала-Лумпур",
-    "hq_en": "Kuala Lumpur"
-   },
-   "source": "https://www.wikidata.org/wiki/Q4207443",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -9265,124 +6436,6 @@
    ]
   },
   {
-   "id": "Q51570147",
-   "name": "Lotte",
-   "name_ru": null,
-   "aliases": [
-    "004990",
-    "Lotte Corporation"
-   ],
-   "country": "Республика Корея",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1967,
-   "exchange": "Сеул",
-   "ticker": "004990",
-   "founders": [
-    "Син Гёкхо"
-   ],
-   "ceo": [],
-   "hq": [
-    "Сонпхагу"
-   ],
-   "popularity": 11,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Сонпхагу",
-    "hq_en": "Songpa District"
-   },
-   "source": "https://www.wikidata.org/wiki/Q51570147",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q5500950",
-   "name": "freelancer.com",
-   "name_ru": null,
-   "aliases": [
-    "FLN",
-    "FLNCF",
-    "FREELANCER LIMITED",
-    "Freelancer"
-   ],
-   "country": "Австралия",
-   "region": "Австралия и Океания",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 2009,
-   "exchange": "Сидней",
-   "ticker": "FLN",
-   "founders": [
-    "Matt Barrie"
-   ],
-   "ceo": [
-    "Matt Barrie"
-   ],
-   "hq": [
-    "Сидней"
-   ],
-   "popularity": 11,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Сидней",
-    "hq_en": "Sydney",
-    "ceo_ru": "Matt Barrie",
-    "ceo_en": "Matt Barrie"
-   },
-   "source": "https://www.wikidata.org/wiki/Q5500950",
-   "market_cap_usd": 233194488,
-   "market_cap_date": "2021-11-18",
-   "market_cap_currency": "AUD",
-   "market_cap_stale": true,
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q5509800",
-   "name": "Furukawa Electric",
-   "name_ru": null,
-   "aliases": [
-    "5801",
-    "Furukawa Denki Kōgyō"
-   ],
-   "country": "Япония",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1884,
-   "exchange": "Токио",
-   "ticker": "5801",
-   "founders": [
-    "Итибээ Фурукава"
-   ],
-   "ceo": [],
-   "hq": [
-    "大手町"
-   ],
-   "popularity": 11,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "大手町",
-    "hq_en": "Ōtemachi"
-   },
-   "source": "https://www.wikidata.org/wiki/Q5509800",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
    "id": "Q5647768",
    "name": "Hanesbrands",
    "name_ru": "Hanesbrands",
@@ -9413,40 +6466,6 @@
     "hq_en": "Winston-Salem"
    },
    "source": "https://www.wikidata.org/wiki/Q5647768",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q626459",
-   "name": "Makino",
-   "name_ru": "Makino (компания)",
-   "aliases": [
-    "6135",
-    "Makino (компания)"
-   ],
-   "country": "Япония",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1937,
-   "exchange": "Токио",
-   "ticker": "6135",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Мэгуро"
-   ],
-   "popularity": 11,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Мэгуро",
-    "hq_en": "Meguro"
-   },
-   "source": "https://www.wikidata.org/wiki/Q626459",
    "sector_group": null,
    "problems": [
     "сектор не определён: отрасль не указана"
@@ -9495,117 +6514,6 @@
    "sector_group": null,
    "problems": [
     "сектор не определён: business and other management consultancy activities"
-   ]
-  },
-  {
-   "id": "Q6813052",
-   "name": "Mellanox Technologies",
-   "name_ru": "Mellanox",
-   "aliases": [
-    "MLNX",
-    "Mellanox",
-    "Mellanox Technologies Ltd.",
-    "Mellanox Technologies, Ltd."
-   ],
-   "country": "Израиль",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1999,
-   "exchange": "NASDAQ",
-   "ticker": "MLNX",
-   "founders": [
-    "Эяль Вальдман",
-    "Михаил Каган (инженер)"
-   ],
-   "ceo": [],
-   "hq": [
-    "Хайфа"
-   ],
-   "popularity": 11,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Хайфа",
-    "hq_en": "Haifa"
-   },
-   "source": "https://www.wikidata.org/wiki/Q6813052",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q839552",
-   "name": "SMC",
-   "name_ru": "SMC Corporation",
-   "aliases": [
-    "SMC Corporation",
-    "SMC Kabushiki-gaisha",
-    "SMECF"
-   ],
-   "country": "Япония",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1959,
-   "exchange": "Токио",
-   "ticker": null,
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Токио",
-    "Токио"
-   ],
-   "popularity": 11,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Токио",
-    "hq_en": "Tokyo"
-   },
-   "source": "https://www.wikidata.org/wiki/Q839552",
-   "sector_group": null,
-   "notes": [
-    "в Wikidata есть только внебиржевой рынок США (OTC) — биржа взята по стране компании, проверить"
-   ],
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q906943",
-   "name": "Grasim Industries",
-   "name_ru": null,
-   "aliases": [
-    "GRASIM"
-   ],
-   "country": "Индия",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1948,
-   "exchange": "Мумбаи (NSE)",
-   "ticker": "GRASIM",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Индия"
-   ],
-   "popularity": 11,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Индия",
-    "hq_en": "India"
-   },
-   "source": "https://www.wikidata.org/wiki/Q906943",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -9841,128 +6749,6 @@
    ]
   },
   {
-   "id": "Q1115350",
-   "name": "Dusit International",
-   "name_ru": null,
-   "aliases": [
-    "DUSIT",
-    "Dusit Hotels and Resorts",
-    "Dusit Thani",
-    "Dusit Thani Group",
-    "Dusit Thani Public Co., Ltd.",
-    "Dusit Thani Public Company Limited"
-   ],
-   "country": "Таиланд",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1948,
-   "exchange": "Бангкок",
-   "ticker": "DUSIT",
-   "founders": [
-    "Chanut Piyaoui"
-   ],
-   "ceo": [],
-   "hq": [
-    "Бангкок"
-   ],
-   "popularity": 10,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Бангкок",
-    "hq_en": "Bangkok"
-   },
-   "source": "https://www.wikidata.org/wiki/Q1115350",
-   "sector_group": null,
-   "notes": [
-    "в Wikidata несколько годов (1948, 1966) — взят год из карточки Википедии: 1948"
-   ],
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q1121202",
-   "name": "Companhia Energética de Minas Gerais",
-   "name_ru": null,
-   "aliases": [
-    "CEMIG",
-    "CIG",
-    "CMIG3",
-    "CMIG4",
-    "Companhia Energetica de Minas Gerais S.A.",
-    "Companhia Energética de Minas Gerais S.A.",
-    "Energy Company of Minas Gerais",
-    "XCMIG"
-   ],
-   "country": "Бразилия",
-   "region": "Южная Америка",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1952,
-   "exchange": "Сан-Паулу",
-   "ticker": "CMIG3",
-   "founders": [
-    "Жуселину Кубичек"
-   ],
-   "ceo": [],
-   "hq": [
-    "Белу-Оризонти"
-   ],
-   "popularity": 10,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Белу-Оризонти",
-    "hq_en": "Belo Horizonte"
-   },
-   "source": "https://www.wikidata.org/wiki/Q1121202",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q1274362",
-   "name": "EDP Renewables",
-   "name_ru": null,
-   "aliases": [
-    "EDP Renováveis",
-    "EDRVF"
-   ],
-   "country": "Испания",
-   "region": "Европа",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 2007,
-   "exchange": "Мадрид",
-   "ticker": null,
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Мадрид"
-   ],
-   "popularity": 10,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Мадрид",
-    "hq_en": "Madrid"
-   },
-   "source": "https://www.wikidata.org/wiki/Q1274362",
-   "sector_group": null,
-   "notes": [
-    "в Wikidata есть только внебиржевой рынок США (OTC) — биржа взята по стране компании, проверить"
-   ],
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
    "id": "Q129645",
    "name": "Sabeco",
    "name_ru": null,
@@ -10001,47 +6787,6 @@
    ]
   },
   {
-   "id": "Q142187621",
-   "name": "Graham",
-   "name_ru": null,
-   "aliases": [
-    "Graham Holdings"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1947,
-   "exchange": "NYSE",
-   "ticker": "GHC",
-   "founders": [],
-   "ceo": [
-    "Donald E. Graham"
-   ],
-   "hq": [],
-   "popularity": 10,
-   "level": "эксперт",
-   "idx": [
-    "SP400"
-   ],
-   "card": {
-    "ceo_ru": "Donald E. Graham",
-    "ceo_en": "Donald E. Graham"
-   },
-   "source": "https://www.wikidata.org/wiki/Q142187621",
-   "sector_group": null,
-   "notes": [
-    "страны в Wikidata нет — взята страна индекса",
-    "год основания взят из карточки Википедии",
-    "биржа взята из SEC по тикеру индекса",
-    "добавлена из индекса (SP400)"
-   ],
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
    "id": "Q142246158",
    "name": null,
    "name_ru": null,
@@ -10050,8 +6795,10 @@
    ],
    "country": "Франция",
    "region": "Европа",
-   "sector": null,
-   "sectors": [],
+   "sector": "Продукты питания",
+   "sectors": [
+    "Продукты питания"
+   ],
    "industries": [],
    "founded": 1956,
    "exchange": "Париж",
@@ -10069,43 +6816,12 @@
     "hq_en": "Viroflay"
    },
    "source": "https://www.wikidata.org/wiki/Q142246158",
-   "sector_group": null,
+   "sector_group": "Потребительские товары",
+   "notes": [
+    "сектор по отрасли из карточки Википедии: Dairy"
+   ],
    "problems": [
-    "сектор не определён: отрасль не указана",
     "нет названия"
-   ]
-  },
-  {
-   "id": "Q1439493",
-   "name": "Fostex",
-   "name_ru": "Fostex",
-   "aliases": [
-    "6794"
-   ],
-   "country": "Япония",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1973,
-   "exchange": "Токио",
-   "ticker": "6794",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Акисима"
-   ],
-   "popularity": 10,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Акисима",
-    "hq_en": "Akishima"
-   },
-   "source": "https://www.wikidata.org/wiki/Q1439493",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -10199,44 +6915,6 @@
    ]
   },
   {
-   "id": "Q2087612",
-   "name": "Tucows",
-   "name_ru": "Tucows",
-   "aliases": [
-    "TC",
-    "TCX",
-    "Tucows Inc.",
-    "Tucowsdomains"
-   ],
-   "country": "Канада",
-   "region": "Северная Америка",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1993,
-   "exchange": "Торонто",
-   "ticker": "TC",
-   "founders": [
-    "Скотт Сведорски"
-   ],
-   "ceo": [],
-   "hq": [
-    "Торонто"
-   ],
-   "popularity": 10,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Торонто",
-    "hq_en": "Toronto"
-   },
-   "source": "https://www.wikidata.org/wiki/Q2087612",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
    "id": "Q2090767",
    "name": "Wallenius Wilhelmsen",
    "name_ru": null,
@@ -10277,86 +6955,6 @@
    ]
   },
   {
-   "id": "Q22234667",
-   "name": "BOE Technology",
-   "name_ru": "BOE Technology Group",
-   "aliases": [
-    "000725",
-    "200725",
-    "BEIJING BOE OPTOELECTRONICS TECHNOLOGY CO., LTD.     (Beijing)",
-    "BEIJING BOE TECHNOLOGY DEVELOPMENT CO., LTD.",
-    "BEIJING BOE TECHNOLOGY DEVELOPMENT CO., LTD.     (Beijing)",
-    "BOE",
-    "BOE Technology Group",
-    "BOE Technology Group (China)",
-    "Beijing BOE Technology Development Co., Ltd.     (Beijing)",
-    "Boe Technology Group Co., Ltd."
-   ],
-   "country": "Китай",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1993,
-   "exchange": "Шэньчжэнь",
-   "ticker": "000725",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Дасин"
-   ],
-   "popularity": 10,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Дасин",
-    "hq_en": "Daxing District"
-   },
-   "source": "https://www.wikidata.org/wiki/Q22234667",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q2742556",
-   "name": "G City",
-   "name_ru": null,
-   "aliases": [
-    "G City Ltd",
-    "GCT"
-   ],
-   "country": "Израиль",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1982,
-   "exchange": "Тель-Авив",
-   "ticker": "GCT",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Тель-Авив"
-   ],
-   "popularity": 10,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Тель-Авив",
-    "hq_en": "Tel Aviv"
-   },
-   "source": "https://www.wikidata.org/wiki/Q2742556",
-   "market_cap_usd": 696385297,
-   "market_cap_date": "2022-11-15",
-   "market_cap_currency": "ILS",
-   "market_cap_stale": true,
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
    "id": "Q285931",
    "name": "GlassBridge Enterprises",
    "name_ru": null,
@@ -10393,72 +6991,6 @@
    "sector_group": "Финансы",
    "problems": [
     "незнакомая биржа: OTC"
-   ]
-  },
-  {
-   "id": "Q3066841",
-   "name": "Janome",
-   "name_ru": "Janome",
-   "aliases": [
-    "6445"
-   ],
-   "country": "Япония",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1921,
-   "exchange": "Токио",
-   "ticker": "6445",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Токио"
-   ],
-   "popularity": 10,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Токио",
-    "hq_en": "Tokyo"
-   },
-   "source": "https://www.wikidata.org/wiki/Q3066841",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q3069294",
-   "name": "Ledo",
-   "name_ru": "Ledo",
-   "aliases": [
-    "LEDO"
-   ],
-   "country": "Хорватия",
-   "region": "Европа",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1976,
-   "exchange": "Загреб",
-   "ticker": "LEDO",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Загреб"
-   ],
-   "popularity": 10,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Загреб",
-    "hq_en": "Zagreb"
-   },
-   "source": "https://www.wikidata.org/wiki/Q3069294",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -10532,42 +7064,6 @@
    },
    "source": "https://www.wikidata.org/wiki/Q4050342",
    "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q459976",
-   "name": "Ambuja Cements",
-   "name_ru": null,
-   "aliases": [
-    "AMBUJACEM"
-   ],
-   "country": "Индия",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1983,
-   "exchange": "Мумбаи (NSE)",
-   "ticker": "AMBUJACEM",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Мумбаи"
-   ],
-   "popularity": 10,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Мумбаи",
-    "hq_en": "Mumbai"
-   },
-   "source": "https://www.wikidata.org/wiki/Q459976",
-   "sector_group": null,
-   "notes": [
-    "в Wikidata несколько годов (1986, 1987) — взят год из карточки Википедии: 1983"
-   ],
    "problems": [
     "сектор не определён: отрасль не указана"
    ]
@@ -10651,40 +7147,6 @@
    ]
   },
   {
-   "id": "Q5331498",
-   "name": "Ebara",
-   "name_ru": null,
-   "aliases": [
-    "6361",
-    "Ebara Corporation"
-   ],
-   "country": "Япония",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1920,
-   "exchange": "Токио",
-   "ticker": "6361",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Ота"
-   ],
-   "popularity": 10,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Ота",
-    "hq_en": "Ota"
-   },
-   "source": "https://www.wikidata.org/wiki/Q5331498",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
    "id": "Q5378747",
    "name": "Engro",
    "name_ru": "Engro Corporation",
@@ -10720,231 +7182,6 @@
    "sector_group": "Промышленность",
    "problems": [
     "незнакомая биржа: Karachi Stock Exchange"
-   ]
-  },
-  {
-   "id": "Q5871641",
-   "name": "Hitachi Construction Machinery",
-   "name_ru": null,
-   "aliases": [
-    "6305"
-   ],
-   "country": "Япония",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1951,
-   "exchange": "Токио",
-   "ticker": "6305",
-   "founders": [
-    "Hitachi"
-   ],
-   "ceo": [],
-   "hq": [
-    "Токио"
-   ],
-   "popularity": 10,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Токио",
-    "hq_en": "Tokyo"
-   },
-   "source": "https://www.wikidata.org/wiki/Q5871641",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q61740994",
-   "name": "TeamViewer",
-   "name_ru": null,
-   "aliases": [
-    "TMV",
-    "TeamViewer AG",
-    "TeamViewer GmbH",
-    "TeamViewer SE"
-   ],
-   "country": "Германия",
-   "region": "Европа",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 2005,
-   "exchange": "Франкфурт",
-   "ticker": "TMV",
-   "founders": [],
-   "ceo": [
-    "Oliver Steil"
-   ],
-   "hq": [
-    "Гёппинген"
-   ],
-   "popularity": 10,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Гёппинген",
-    "hq_en": "Göppingen",
-    "ceo_ru": "Oliver Steil",
-    "ceo_en": "Oliver Steil"
-   },
-   "source": "https://www.wikidata.org/wiki/Q61740994",
-   "revenue_usd": 732319975,
-   "revenue_date": "2024-01-01",
-   "revenue_old": true,
-   "employees": 1586,
-   "employees_date": "2024-01-01",
-   "employees_old": true,
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q6648506",
-   "name": "RS Public",
-   "name_ru": null,
-   "aliases": [
-    "RS",
-    "RS Group",
-    "RS Promotion",
-    "RS Public Company Limited",
-    "RS Sound",
-    "Rs",
-    "Rs Public Co., Ltd.",
-    "Rs Public Company Limited"
-   ],
-   "country": "Таиланд",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1976,
-   "exchange": "Бангкок",
-   "ticker": "RS",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Бангкок"
-   ],
-   "popularity": 10,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Бангкок",
-    "hq_en": "Bangkok"
-   },
-   "source": "https://www.wikidata.org/wiki/Q6648506",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q753801",
-   "name": "Hongkong Land",
-   "name_ru": null,
-   "aliases": [
-    "Hongkong Land Holdings Limited"
-   ],
-   "country": "Бермудские Острова",
-   "region": "Северная Америка",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1889,
-   "exchange": "Лондон",
-   "ticker": null,
-   "founders": [
-    "Пол Чатер"
-   ],
-   "ceo": [],
-   "hq": [
-    "Гамильтон"
-   ],
-   "popularity": 10,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Гамильтон",
-    "hq_en": "Hamilton"
-   },
-   "source": "https://www.wikidata.org/wiki/Q753801",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q795243",
-   "name": "Rinnai",
-   "name_ru": "Корпорация Риннай",
-   "aliases": [
-    "5947",
-    "Корпорация Риннай"
-   ],
-   "country": "Япония",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1920,
-   "exchange": "Токио",
-   "ticker": "5947",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Айти"
-   ],
-   "popularity": 10,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Айти",
-    "hq_en": "Aichi Prefecture"
-   },
-   "source": "https://www.wikidata.org/wiki/Q795243",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q7968118",
-   "name": "Want Want China",
-   "name_ru": "Want Want China",
-   "aliases": [
-    "0151",
-    "Want Want",
-    "Want Want China Holdings Limited"
-   ],
-   "country": "Китай",
-   "region": "Азия",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 2007,
-   "exchange": "Гонконг",
-   "ticker": "0151",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Шанхай"
-   ],
-   "popularity": 10,
-   "level": "эксперт",
-   "idx": [],
-   "card": {
-    "hq_ru": "Шанхай",
-    "hq_en": "Shanghai"
-   },
-   "source": "https://www.wikidata.org/wiki/Q7968118",
-   "sector_group": null,
-   "problems": [
-    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -10998,9 +7235,9 @@
    ],
    "country": "Китай",
    "region": "Азия",
-   "sector": "Инвестиции и биржи",
+   "sector": "Недвижимость",
    "sectors": [
-    "Инвестиции и биржи"
+    "Недвижимость"
    ],
    "industries": [],
    "founded": 2005,
@@ -11023,7 +7260,7 @@
    "source": "https://www.wikidata.org/wiki/Q837533",
    "sector_group": "Финансы",
    "notes": [
-    "сектор определён по типу объекта в Wikidata: real estate investment trust, public company, business"
+    "сектор по отрасли из карточки Википедии: Real estate"
    ],
    "problems": [
     "возможно, не компания: real estate investment trust"
@@ -11167,45 +7404,6 @@
    ]
   },
   {
-   "id": "Q16846299",
-   "name": "Breville",
-   "name_ru": null,
-   "aliases": [
-    "BREVILLE GROUP LIMITED",
-    "BRG",
-    "Breville Group"
-   ],
-   "country": "Австралия",
-   "region": "Австралия и Океания",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1957,
-   "exchange": "Сидней",
-   "ticker": "BRG",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 8,
-   "level": "эксперт",
-   "idx": [
-    "ASX200"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q16846299",
-   "market_cap_usd": 2805915678,
-   "market_cap_date": "2021-11-18",
-   "market_cap_currency": "AUD",
-   "market_cap_stale": true,
-   "sector_group": null,
-   "notes": [
-    "добавлена из индекса (ASX200)"
-   ],
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
    "id": "Q344839",
    "name": "Acushnet",
    "name_ru": null,
@@ -11335,191 +7533,6 @@
    ]
   },
   {
-   "id": "Q188087",
-   "name": "Unipro",
-   "name_ru": "Юнипро",
-   "aliases": [
-    "E.ON Russia",
-    "The Fourth Generation Company of the Wholesale Electricity Market, OGK-4",
-    "UPRO",
-    "ОАО \"Э.ОН Россия\"",
-    "ПАО \"Юнипро\"",
-    "Э.ОН Россия",
-    "Юнипро"
-   ],
-   "country": "Россия",
-   "region": "Европа",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 2005,
-   "exchange": "Мосбиржа",
-   "ticker": "UPRO",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Сургут"
-   ],
-   "popularity": 7,
-   "level": "эксперт",
-   "idx": [
-    "MOEXBMI"
-   ],
-   "card": {
-    "hq_ru": "Сургут",
-    "hq_en": "Surgut"
-   },
-   "source": "https://www.wikidata.org/wiki/Q188087",
-   "market_cap_usd": 2126138004,
-   "market_cap_date": "2020-01-01",
-   "market_cap_currency": "RUB",
-   "market_cap_stale": true,
-   "revenue_usd": 1619242733,
-   "revenue_date": "2025-01-01",
-   "sector_group": null,
-   "notes": [
-    "добавлена из индекса (MOEXBMI)"
-   ],
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q290680",
-   "name": "ADT",
-   "name_ru": null,
-   "aliases": [
-    "ADT Inc.",
-    "ADT Security Services",
-    "ADT fire and security",
-    "ADT, Inc",
-    "ADTfire & security",
-    "Adt fire & security",
-    "Adt fire and security",
-    "American District Telegraph"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1874,
-   "exchange": "NYSE",
-   "ticker": "ADT",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Бока-Ратон"
-   ],
-   "popularity": 7,
-   "level": "эксперт",
-   "idx": [
-    "SP600"
-   ],
-   "card": {
-    "hq_ru": "Бока-Ратон",
-    "hq_en": "Boca Raton"
-   },
-   "source": "https://www.wikidata.org/wiki/Q290680",
-   "sector_group": null,
-   "notes": [
-    "добавлена из индекса (SP600)"
-   ],
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q3538015",
-   "name": "Transurban",
-   "name_ru": "Transurban",
-   "aliases": [
-    "TCL",
-    "TRANSURBAN GROUP",
-    "Transurban Group"
-   ],
-   "country": "Австралия",
-   "region": "Австралия и Океания",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1995,
-   "exchange": "Сидней",
-   "ticker": "TCL",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Мельбурн"
-   ],
-   "popularity": 7,
-   "level": "эксперт",
-   "idx": [
-    "ASX200"
-   ],
-   "card": {
-    "hq_ru": "Мельбурн",
-    "hq_en": "Melbourne"
-   },
-   "source": "https://www.wikidata.org/wiki/Q3538015",
-   "market_cap_usd": 27984921781,
-   "market_cap_date": "2021-11-18",
-   "market_cap_currency": "AUD",
-   "market_cap_stale": true,
-   "sector_group": null,
-   "notes": [
-    "добавлена из индекса (ASX200)"
-   ],
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q97164583",
-   "name": "SharkNinja",
-   "name_ru": null,
-   "aliases": [
-    "Euro Pro",
-    "Euro-Pro Operating LLC",
-    "Ninja",
-    "Shark",
-    "SharkNinja Operating LLC",
-    "SharkNinja, Inc."
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1994,
-   "exchange": "NYSE",
-   "ticker": "SN",
-   "founders": [
-    "Mark Rosenzweig"
-   ],
-   "ceo": [],
-   "hq": [
-    "Нидем"
-   ],
-   "popularity": 7,
-   "level": "эксперт",
-   "idx": [
-    "SP400"
-   ],
-   "card": {
-    "hq_ru": "Нидем",
-    "hq_en": "Needham"
-   },
-   "source": "https://www.wikidata.org/wiki/Q97164583",
-   "sector_group": null,
-   "notes": [
-    "биржа взята из SEC по тикеру индекса",
-    "добавлена из индекса (SP400)"
-   ],
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
    "id": "Q200687",
    "name": "Brambles",
    "name_ru": null,
@@ -11611,44 +7624,6 @@
    ],
    "problems": [
     "найдена по названию с сайта Мосбиржи (в Wikidata нет тикера) — проверить, та ли компания"
-   ]
-  },
-  {
-   "id": "Q5009635",
-   "name": "CCL Industries",
-   "name_ru": null,
-   "aliases": [
-    "Connecticut Chemicals"
-   ],
-   "country": "Канада",
-   "region": "Северная Америка",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1951,
-   "exchange": "Торонто",
-   "ticker": null,
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Торонто"
-   ],
-   "popularity": 6,
-   "level": "эксперт",
-   "idx": [
-    "TSX60"
-   ],
-   "card": {
-    "hq_ru": "Торонто",
-    "hq_en": "Toronto"
-   },
-   "source": "https://www.wikidata.org/wiki/Q5009635",
-   "sector_group": null,
-   "notes": [
-    "добавлена из индекса (TSX60)"
-   ],
-   "problems": [
-    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -11818,7 +7793,7 @@
    "source": "https://www.wikidata.org/wiki/Q96386259",
    "sector_group": "Потребительские товары",
    "notes": [
-    "сектор взят из таблицы индекса: Apparel, Accessories & Luxury Goods",
+    "сектор по отрасли из карточки Википедии: Clothing",
     "добавлена из индекса (SP600)"
    ],
    "problems": [
@@ -11914,7 +7889,7 @@
    "employees_old": true,
    "sector_group": "Финансы",
    "notes": [
-    "сектор определён по типу объекта в Wikidata: bank, business",
+    "сектор по отрасли из карточки Википедии: Financial services",
     "биржа — основная биржа страны индекса",
     "добавлена из индекса (MOEXBMI)"
    ],
@@ -12118,44 +8093,6 @@
    ]
   },
   {
-   "id": "Q5484477",
-   "name": "Franco-Nevada",
-   "name_ru": null,
-   "aliases": [
-    "FNV"
-   ],
-   "country": "Канада",
-   "region": "Северная Америка",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 2007,
-   "exchange": "Торонто",
-   "ticker": null,
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Торонто"
-   ],
-   "popularity": 5,
-   "level": "эксперт",
-   "idx": [
-    "TSX60"
-   ],
-   "card": {
-    "hq_ru": "Торонто",
-    "hq_en": "Toronto"
-   },
-   "source": "https://www.wikidata.org/wiki/Q5484477",
-   "sector_group": null,
-   "notes": [
-    "добавлена из индекса (TSX60)"
-   ],
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
    "id": "Q132559920",
    "name": "Lion Finance",
    "name_ru": null,
@@ -12273,7 +8210,8 @@
    "source": "https://www.wikidata.org/wiki/Q30635731",
    "sector_group": "Финансы",
    "notes": [
-    "сектор взят из таблицы индекса: Financial Exchanges & Data",
+    "сектор по отрасли из карточки Википедии: Financial services",
+    "сектор по таблице индекса (Financial Exchanges & Data) вместо Wikidata (Банки)",
     "добавлена из индекса (SP500)"
    ],
    "problems": [
@@ -12372,73 +8310,24 @@
    ]
   },
   {
-   "id": "Q5303114",
-   "name": "Downer",
+   "id": "Q7385191",
+   "name": "Ryman Healthcare",
    "name_ru": null,
    "aliases": [
-    "DOW",
-    "DOWNER EDI LIMITED",
-    "Downer EDi",
-    "Downer Group"
+    "RYHTY"
    ],
-   "country": "Австралия",
+   "country": "Новая Зеландия",
    "region": "Австралия и Океания",
    "sector": null,
    "sectors": [],
    "industries": [],
-   "founded": 1933,
-   "exchange": "Сидней",
-   "ticker": "DOW",
-   "founders": [
-    "Arnold Fielder Downer"
-   ],
-   "ceo": [],
-   "hq": [
-    "Сидней"
-   ],
-   "popularity": 4,
-   "level": "эксперт",
-   "idx": [
-    "ASX200"
-   ],
-   "card": {
-    "hq_ru": "Сидней",
-    "hq_en": "Sydney"
-   },
-   "source": "https://www.wikidata.org/wiki/Q5303114",
-   "market_cap_usd": 2759348009,
-   "market_cap_date": "2021-11-18",
-   "market_cap_currency": "AUD",
-   "market_cap_stale": true,
-   "sector_group": null,
-   "notes": [
-    "добавлена из индекса (ASX200)"
-   ],
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q5972875",
-   "name": "IOOF",
-   "name_ru": null,
-   "aliases": [
-    "IFL",
-    "IOOF HOLDINGS LIMITED",
-    "IOOF Holdings Limited"
-   ],
-   "country": "Австралия",
-   "region": "Австралия и Океания",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1846,
-   "exchange": "Сидней",
-   "ticker": "IFL",
+   "founded": 1984,
+   "exchange": "Окленд",
+   "ticker": null,
    "founders": [],
    "ceo": [],
    "hq": [
-    "Мельбурн"
+    "Крайстчерч"
    ],
    "popularity": 4,
    "level": "эксперт",
@@ -12446,17 +8335,16 @@
     "ASX200"
    ],
    "card": {
-    "hq_ru": "Мельбурн",
-    "hq_en": "Melbourne"
+    "hq_ru": "Крайстчерч",
+    "hq_en": "Christchurch"
    },
-   "source": "https://www.wikidata.org/wiki/Q5972875",
-   "market_cap_usd": 1670916266,
-   "market_cap_date": "2021-11-18",
-   "market_cap_currency": "AUD",
-   "market_cap_stale": true,
+   "source": "https://www.wikidata.org/wiki/Q7385191",
+   "employees": 3500,
+   "employees_date": null,
+   "employees_old": true,
    "sector_group": null,
    "notes": [
-    "страна компании (США) не совпадает со страной штаб-квартиры (Австралия) — взята страна штаб-квартиры",
+    "в Wikidata есть только внебиржевой рынок США (OTC) — биржа взята по стране компании, проверить",
     "добавлена из индекса (ASX200)"
    ],
    "problems": [
@@ -12804,82 +8692,6 @@
    ]
   },
   {
-   "id": "Q109625753",
-   "name": "PERSEUS MINING LIMITED",
-   "name_ru": null,
-   "aliases": [
-    "PRU"
-   ],
-   "country": "Австралия",
-   "region": "Австралия и Океания",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 2003,
-   "exchange": "Сидней",
-   "ticker": "PRU",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 2,
-   "level": "эксперт",
-   "idx": [
-    "ASX200"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q109625753",
-   "market_cap_usd": 1472807940,
-   "market_cap_date": "2021-11-18",
-   "market_cap_currency": "AUD",
-   "market_cap_stale": true,
-   "sector_group": null,
-   "notes": [
-    "год основания взят из карточки Википедии",
-    "добавлена из индекса (ASX200)"
-   ],
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q112074473",
-   "name": "DroneShield",
-   "name_ru": null,
-   "aliases": [],
-   "country": "Австралия",
-   "region": "Австралия и Океания",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 2014,
-   "exchange": "Сидней",
-   "ticker": "DRO",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Сидней"
-   ],
-   "popularity": 2,
-   "level": "эксперт",
-   "idx": [
-    "ASX200"
-   ],
-   "card": {
-    "hq_ru": "Сидней",
-    "hq_en": "Sydney"
-   },
-   "source": "https://www.wikidata.org/wiki/Q112074473",
-   "sector_group": null,
-   "notes": [
-    "год основания взят из карточки Википедии",
-    "биржа — основная биржа страны индекса",
-    "добавлена из индекса (ASX200)"
-   ],
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
    "id": "Q113275222",
    "name": "ЭсЭфАй",
    "name_ru": "ЭсЭфАй",
@@ -12925,9 +8737,9 @@
    "aliases": [],
    "country": "США",
    "region": "Северная Америка",
-   "sector": "Банки",
+   "sector": "Инвестиции и биржи",
    "sectors": [
-    "Банки"
+    "Инвестиции и биржи"
    ],
    "industries": [],
    "founded": 1986,
@@ -12950,7 +8762,7 @@
    "source": "https://www.wikidata.org/wiki/Q115281068",
    "sector_group": "Финансы",
    "notes": [
-    "сектор взят из таблицы индекса: Asset Management & Custody Banks",
+    "сектор по отрасли из карточки Википедии: Investment Management",
     "год основания взят из карточки Википедии",
     "добавлена из индекса (SP600)"
    ],
@@ -13053,45 +8865,6 @@
    ]
   },
   {
-   "id": "Q23073728",
-   "name": "Metcash",
-   "name_ru": null,
-   "aliases": [
-    "METCASH LIMITED",
-    "MTS",
-    "Metcash Limited"
-   ],
-   "country": "Австралия",
-   "region": "Австралия и Океания",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1927,
-   "exchange": "Сидней",
-   "ticker": "MTS",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 2,
-   "level": "эксперт",
-   "idx": [
-    "ASX200"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q23073728",
-   "market_cap_usd": 2645149575,
-   "market_cap_date": "2021-11-18",
-   "market_cap_currency": "AUD",
-   "market_cap_stale": true,
-   "sector_group": null,
-   "notes": [
-    "добавлена из индекса (ASX200)"
-   ],
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
    "id": "Q27150187",
    "name": "Banc of California",
    "name_ru": null,
@@ -13174,52 +8947,6 @@
    ]
   },
   {
-   "id": "Q5028003",
-   "name": "ALS",
-   "name_ru": null,
-   "aliases": [
-    "ALQ",
-    "ALS LIMITED",
-    "ALS Limited",
-    "Australian Laboratory Services",
-    "Campbell Brothers"
-   ],
-   "country": "Австралия",
-   "region": "Австралия и Океания",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1863,
-   "exchange": "Сидней",
-   "ticker": "ALQ",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Брисбен"
-   ],
-   "popularity": 2,
-   "level": "эксперт",
-   "idx": [
-    "ASX200"
-   ],
-   "card": {
-    "hq_ru": "Брисбен",
-    "hq_en": "Brisbane"
-   },
-   "source": "https://www.wikidata.org/wiki/Q5028003",
-   "market_cap_usd": 4356244990,
-   "market_cap_date": "2021-11-18",
-   "market_cap_currency": "AUD",
-   "market_cap_stale": true,
-   "sector_group": null,
-   "notes": [
-    "добавлена из индекса (ASX200)"
-   ],
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
    "id": "Q5035257",
    "name": "Capella Education",
    "name_ru": null,
@@ -13298,50 +9025,6 @@
    ],
    "problems": [
     "нет года основания"
-   ]
-  },
-  {
-   "id": "Q7521234",
-   "name": "Sims Metal Management",
-   "name_ru": null,
-   "aliases": [
-    "SGM",
-    "SIMS LIMITED"
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1917,
-   "exchange": "Сидней",
-   "ticker": "SGM",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Нью-Йорк"
-   ],
-   "popularity": 2,
-   "level": "эксперт",
-   "idx": [
-    "ASX200"
-   ],
-   "card": {
-    "hq_ru": "Нью-Йорк",
-    "hq_en": "New York"
-   },
-   "source": "https://www.wikidata.org/wiki/Q7521234",
-   "market_cap_usd": 1926677754,
-   "market_cap_date": "2021-11-18",
-   "market_cap_currency": "AUD",
-   "market_cap_stale": true,
-   "sector_group": null,
-   "notes": [
-    "страна компании (Австралия) не совпадает со страной штаб-квартиры (США) — взята страна штаб-квартиры",
-    "добавлена из индекса (ASX200)"
-   ],
-   "problems": [
-    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -13470,46 +9153,6 @@
    ]
   },
   {
-   "id": "Q106241087",
-   "name": "Auckland International Airport",
-   "name_ru": null,
-   "aliases": [
-    "AIA",
-    "AUCKLAND INTERNATIONAL AIRPORT LIMITED",
-    "Auckland International Airport Limited"
-   ],
-   "country": "Новая Зеландия",
-   "region": "Австралия и Океания",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1988,
-   "exchange": "Сидней",
-   "ticker": "AIA",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "ASX200"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q106241087",
-   "market_cap_usd": 7764716451,
-   "market_cap_date": "2021-11-18",
-   "market_cap_currency": "AUD",
-   "market_cap_stale": true,
-   "sector_group": null,
-   "notes": [
-    "год основания взят из карточки Википедии",
-    "добавлена из индекса (ASX200)"
-   ],
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
    "id": "Q107176279",
    "name": "Eagers Automotive",
    "name_ru": null,
@@ -13622,223 +9265,13 @@
    "sector_group": "Здоровье",
    "notes": [
     "страны в Wikidata нет — взята страна индекса",
-    "сектор взят из таблицы индекса: Pharmaceuticals",
+    "сектор по отрасли из карточки Википедии: Animal health and nutrition",
+    "сектор по таблице индекса (Pharmaceuticals) вместо Wikidata (Медтехника и клиники)",
     "добавлена из индекса (SP600)"
    ],
    "problems": [
     "нет года основания",
     "нет биржи"
-   ]
-  },
-  {
-   "id": "Q109625728",
-   "name": "GQG Partners",
-   "name_ru": null,
-   "aliases": [
-    "GQG",
-    "GQG Partners Inc."
-   ],
-   "country": "США",
-   "region": "Северная Америка",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 2016,
-   "exchange": "Сидней",
-   "ticker": "GQG",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "ASX200"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q109625728",
-   "market_cap_usd": 3740346528,
-   "market_cap_date": "2021-11-18",
-   "market_cap_currency": "AUD",
-   "market_cap_stale": true,
-   "sector_group": null,
-   "notes": [
-    "год основания взят из карточки Википедии",
-    "добавлена из индекса (ASX200)"
-   ],
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q109625752",
-   "name": "Pinnacle Investment Management",
-   "name_ru": null,
-   "aliases": [
-    "PNI",
-    "Pinnacle Investment Management Group Limited"
-   ],
-   "country": "Австралия",
-   "region": "Австралия и Океания",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 2006,
-   "exchange": "Сидней",
-   "ticker": "PNI",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "ASX200"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q109625752",
-   "market_cap_usd": 2355286062,
-   "market_cap_date": "2021-11-18",
-   "market_cap_currency": "AUD",
-   "market_cap_stale": true,
-   "sector_group": null,
-   "notes": [
-    "страны в Wikidata нет — взята страна индекса",
-    "год основания взят из карточки Википедии",
-    "добавлена из индекса (ASX200)"
-   ],
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q109627116",
-   "name": "Regis Resources",
-   "name_ru": null,
-   "aliases": [
-    "Johnson's Well Resources",
-    "RRL",
-    "Regis Resources Limited",
-    "Regis Resources NL"
-   ],
-   "country": "Австралия",
-   "region": "Австралия и Океания",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1986,
-   "exchange": "Сидней",
-   "ticker": "RRL",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "ASX200"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q109627116",
-   "market_cap_usd": 1053948953,
-   "market_cap_date": "2021-11-18",
-   "market_cap_currency": "AUD",
-   "market_cap_stale": true,
-   "sector_group": null,
-   "notes": [
-    "год основания взят из карточки Википедии",
-    "добавлена из индекса (ASX200)"
-   ],
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q109627117",
-   "name": "Resolute Mining",
-   "name_ru": null,
-   "aliases": [
-    "RESOLUTE MINING LIMITED",
-    "RSG"
-   ],
-   "country": "Австралия",
-   "region": "Австралия и Океания",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 2001,
-   "exchange": "Сидней",
-   "ticker": "RSG",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Перт"
-   ],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "ASX200"
-   ],
-   "card": {
-    "hq_ru": "Перт",
-    "hq_en": "Perth"
-   },
-   "source": "https://www.wikidata.org/wiki/Q109627117",
-   "market_cap_usd": 311959217,
-   "market_cap_date": "2021-11-18",
-   "market_cap_currency": "AUD",
-   "market_cap_stale": true,
-   "sector_group": null,
-   "notes": [
-    "год основания взят из карточки Википедии",
-    "добавлена из индекса (ASX200)"
-   ],
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q109627151",
-   "name": "Westgold Resources",
-   "name_ru": null,
-   "aliases": [
-    "Gold and resource Holdings NL",
-    "Jenwood Resources NL",
-    "Poverty Gold NL",
-    "WGX",
-    "Westgold Resources Limited"
-   ],
-   "country": "Австралия",
-   "region": "Австралия и Океания",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1987,
-   "exchange": "Сидней",
-   "ticker": "WGX",
-   "founders": [],
-   "ceo": [],
-   "hq": [
-    "Перт"
-   ],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "ASX200"
-   ],
-   "card": {
-    "hq_ru": "Перт",
-    "hq_en": "Perth"
-   },
-   "source": "https://www.wikidata.org/wiki/Q109627151",
-   "market_cap_usd": 613956234,
-   "market_cap_date": "2021-11-18",
-   "market_cap_currency": "AUD",
-   "market_cap_stale": true,
-   "sector_group": null,
-   "notes": [
-    "год основания взят из карточки Википедии",
-    "добавлена из индекса (ASX200)"
-   ],
-   "problems": [
-    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -14100,49 +9533,12 @@
    "sector_group": "Промышленность",
    "notes": [
     "страны в Wikidata нет — взята страна индекса",
-    "сектор взят из таблицы индекса: Aerospace & Defense",
+    "сектор по отрасли из карточки Википедии: Aerospace, Arms industry",
     "биржа взята из SEC по тикеру индекса",
     "добавлена из индекса (SP600)"
    ],
    "problems": [
     "нет года основания"
-   ]
-  },
-  {
-   "id": "Q135643389",
-   "name": "Capstone Copper",
-   "name_ru": null,
-   "aliases": [
-    "CS",
-    "CSC",
-    "CSCCF"
-   ],
-   "country": "Австралия",
-   "region": "Австралия и Океания",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 2022,
-   "exchange": "Сидней",
-   "ticker": "CSC",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "ASX200"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q135643389",
-   "sector_group": null,
-   "notes": [
-    "страны в Wikidata нет — взята страна индекса",
-    "год основания взят из карточки Википедии",
-    "добавлена из индекса (ASX200)"
-   ],
-   "problems": [
-    "сектор не определён: отрасль не указана"
    ]
   },
   {
@@ -14333,62 +9729,25 @@
    ]
   },
   {
-   "id": "Q17515468",
-   "name": "Challenger",
+   "id": "Q22909162",
+   "name": "Summerset",
    "name_ru": null,
    "aliases": [
-    "CGF",
-    "Challenger Limited"
+    "SUM",
+    "Summerset Holdings"
    ],
-   "country": "Австралия",
+   "country": "Новая Зеландия",
    "region": "Австралия и Океания",
    "sector": null,
    "sectors": [],
    "industries": [],
-   "founded": 1985,
-   "exchange": "Сидней",
-   "ticker": "CGF",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "ASX200"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q17515468",
-   "sector_group": null,
-   "notes": [
-    "страны в Wikidata нет — взята страна индекса",
-    "год основания взят из карточки Википедии",
-    "добавлена из индекса (ASX200)"
-   ],
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
-   "id": "Q28183400",
-   "name": "EVT",
-   "name_ru": null,
-   "aliases": [
-    "EVT Limited",
-    "Entertainment Ventures Travel",
-    "Event Hospitality and Entertainment"
-   ],
-   "country": "Австралия",
-   "region": "Австралия и Океания",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1962,
-   "exchange": "Сидней",
-   "ticker": "EVT",
+   "founded": 1996,
+   "exchange": "Окленд",
+   "ticker": "SUM",
    "founders": [],
    "ceo": [],
    "hq": [
-    "Сидней"
+    "Веллингтон"
    ],
    "popularity": 1,
    "level": "эксперт",
@@ -14396,14 +9755,10 @@
     "ASX200"
    ],
    "card": {
-    "hq_ru": "Сидней",
-    "hq_en": "Sydney"
+    "hq_ru": "Веллингтон",
+    "hq_en": "Wellington"
    },
-   "source": "https://www.wikidata.org/wiki/Q28183400",
-   "market_cap_usd": 1711748337,
-   "market_cap_date": "2021-11-18",
-   "market_cap_currency": "AUD",
-   "market_cap_stale": true,
+   "source": "https://www.wikidata.org/wiki/Q22909162",
    "sector_group": null,
    "notes": [
     "добавлена из индекса (ASX200)"
@@ -14669,46 +10024,6 @@
    ]
   },
   {
-   "id": "Q56064084",
-   "name": "Carsales.com",
-   "name_ru": null,
-   "aliases": [
-    "CAR",
-    "CARSALES.COM LIMITED.",
-    "CSXXY",
-    "Carsales.com Ltd"
-   ],
-   "country": "Австралия",
-   "region": "Австралия и Океания",
-   "sector": null,
-   "sectors": [],
-   "industries": [],
-   "founded": 1997,
-   "exchange": "Сидней",
-   "ticker": "CAR",
-   "founders": [],
-   "ceo": [],
-   "hq": [],
-   "popularity": 1,
-   "level": "эксперт",
-   "idx": [
-    "ASX200"
-   ],
-   "card": {},
-   "source": "https://www.wikidata.org/wiki/Q56064084",
-   "market_cap_usd": 4823378263,
-   "market_cap_date": "2021-11-18",
-   "market_cap_currency": "AUD",
-   "market_cap_stale": true,
-   "sector_group": null,
-   "notes": [
-    "добавлена из индекса (ASX200)"
-   ],
-   "problems": [
-    "сектор не определён: отрасль не указана"
-   ]
-  },
-  {
    "id": "Q6772994",
    "name": "Marriott Vacations Worldwide",
    "name_ru": null,
@@ -14879,8 +10194,8 @@
    "sector_group": "Финансы",
    "notes": [
     "страны в Wikidata нет — взята страна индекса",
-    "сектор определён по типу объекта в Wikidata: mobile app, business",
-    "сектор по таблице индекса (Consumer Finance) вместо Wikidata (Интернет-сервисы)",
+    "сектор по отрасли из карточки Википедии: Financial technology, Financial services",
+    "сектор по таблице индекса (Consumer Finance) вместо Wikidata (Платежи и финтех)",
     "биржа взята из SEC по тикеру индекса",
     "добавлена из индекса (SP600)"
    ],
@@ -15634,10 +10949,8 @@
    ],
    "country": "Австралия",
    "region": "Австралия и Океания",
-   "sector": "Медтехника и клиники",
-   "sectors": [
-    "Медтехника и клиники"
-   ],
+   "sector": null,
+   "sectors": [],
    "industries": [],
    "founded": null,
    "exchange": "Сидней",
@@ -15656,13 +10969,13 @@
    "market_cap_date": "2021-11-18",
    "market_cap_currency": "AUD",
    "market_cap_stale": true,
-   "sector_group": "Здоровье",
+   "sector_group": null,
    "notes": [
     "страны в Wikidata нет — взята страна индекса",
-    "сектор взят из таблицы индекса: Healthcare",
     "добавлена из индекса (ASX200)"
    ],
    "problems": [
+    "сектор не определён: отрасль не указана",
     "нет года основания"
    ]
   },
@@ -16459,10 +11772,8 @@
    ],
    "country": "Австралия",
    "region": "Австралия и Океания",
-   "sector": "Медтехника и клиники",
-   "sectors": [
-    "Медтехника и клиники"
-   ],
+   "sector": null,
+   "sectors": [],
    "industries": [],
    "founded": null,
    "exchange": "Сидней",
@@ -16481,13 +11792,13 @@
    "market_cap_date": "2021-11-18",
    "market_cap_currency": "AUD",
    "market_cap_stale": true,
-   "sector_group": "Здоровье",
+   "sector_group": null,
    "notes": [
     "страны в Wikidata нет — взята страна индекса",
-    "сектор взят из таблицы индекса: Healthcare",
     "добавлена из индекса (ASX200)"
    ],
    "problems": [
+    "сектор не определён: отрасль не указана",
     "нет года основания"
    ]
   },

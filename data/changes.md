@@ -1,177 +1,185 @@
 # Изменения базы компаний — 2026-12-01
 
-В игре: **3287** компаний. На ручной проверке: **427** (data/review.json).
+В игре: **3407** компаний. На ручной проверке: **307** (data/review.json).
 
-## Добавлены (105)
-- Duolingo — США, Программы и облачные сервисы, NASDAQ
-- Aston Martin Lagonda — Великобритания, Автомобили и автодетали, Лондон
-- Bloomsbury Publishing — Великобритания, Медиа и стриминг, Лондон
-- Naturgy — Испания, Электроэнергетика, Мадрид
-- FaZe Clan — США, Видеоигры, NASDAQ
-- Traton — Германия, Автомобили и автодетали, Франкфурт
-- Prosus — Нидерланды, Инвестиции и биржи, Амстердам
-- Erste Bank Polska — Польша, Банки, Варшава
-- Swire — Великобритания, Промышленное оборудование, Лондон
-- Kyndryl — США, Программы и облачные сервисы, NYSE
-- Haleon — Великобритания, Фармацевтика, Лондон
-- Magnum Ice Cream — Нидерланды, Продукты питания, Амстердам
-- MNC — Индонезия, Медиа и стриминг, Джакарта
-- Sea — Сингапур, Электронная торговля, NYSE
-- LG Energy Solution — Республика Корея, Электроника и компьютеры, Сеул
-- TRW Automotive — США, Автомобили и автодетали, NYSE
-- Versant — США, Медиа и стриминг, NASDAQ
-- Hilton Grand Vacations — США, Туризм и отели, NYSE
-- Endeavour Mining — Канада, Металлы и добыча, Торонто
-- BWX Technologies — США, Авиация, космос и оборона, NYSE
-- Constellation Software — Канада, Программы и облачные сервисы, Торонто
-- Meridian Energy — Новая Зеландия, Электроэнергетика, Сидней
-- Avantor — США, Биотехнологии, NYSE
-- TD SYNNEX — США, Электроника и компьютеры, NYSE
-- Brookfield Asset Management — США, Инвестиции и биржи, Торонто
-- Life360 — США, Программы и облачные сервисы, NASDAQ
-- Reece — Австралия, Розничные сети, Сидней
-- MKS Instruments — США, Полупроводники, NASDAQ
-- Western Alliance Bancorporation — США, Банки, NYSE
-- Celsius — США, Напитки, NASDAQ
-- Medical Properties Trust — США, Недвижимость, NYSE
-- East West Bancorp — США, Банки, NASDAQ
-- Life Time — США, Туризм и отели, NYSE
-- MDU Resources — США, Строительство и материалы, NYSE
-- W. P. Carey — США, Недвижимость, NYSE
-- Northern Star Resources — Австралия, Металлы и добыча, Сидней
-- Lovisa — Австралия, Розничные сети, Сидней
-- Mineral Resources — США, Металлы и добыча, Сидней
-- Zip Co — Австралия, Платежи и финтех, Сидней
-- Acadia Healthcare — США, Медтехника и клиники, NASDAQ
-- Brighthouse Financial — США, Страхование, NASDAQ
-- Liquidity Services — США, Бизнес-услуги, NASDAQ
-- Beach Energy — Австралия, Нефть и газ, Сидней
-- Bright Horizons — США, Розничные сети, NYSE
-- Park Hotels & Resorts — США, Недвижимость, NYSE
-- Pilbara Minerals — Австралия, Металлы и добыча, Сидней
-- Floor & Decor — США, Розничные сети, NYSE
-- Hecla Mining — США, Металлы и добыча, NYSE
-- Hexcel — США, Авиация, космос и оборона, NYSE
-- Watsco — США, Промышленное оборудование, NYSE
-- MP Materials — США, Металлы и добыча, NYSE
-- Endeavour — Австралия, Розничные сети, Сидней
-- ArcBest — США, Перевозки и логистика, NASDAQ
-- EBOS GROUP LIMITED — Новая Зеландия, Медтехника и клиники, Сидней
-- Tourmaline Oil — Канада, Нефть и газ, Торонто
-- Corebridge Financial — США, Банки, NYSE
-- Hamilton Lane — США, Банки, NASDAQ
-- ACM Research — США, Полупроводники, NASDAQ
-- Worthington Steel — США, Металлы и добыча, NYSE
-- Heartland Express — США, Перевозки и логистика, NASDAQ
-- Marten Transport — США, Перевозки и логистика, NASDAQ
-- Solstice Advanced Materials — США, Химия и удобрения, NASDAQ
-- Alkermes — Ирландия, Фармацевтика, NASDAQ
-- Argo Investments — Австралия, Инвестиции и биржи, Сидней
-- Yancoal Australia — Австралия, Металлы и добыча, Сидней
-- Berkshire Bank — США, Банки, NYSE
-- Corporate Office Properties Trust — США, Недвижимость, NYSE
-- First BanCorp — США, Банки, NYSE
-- Integrated Electrical Services — США, Строительство и материалы, NASDAQ
-- Advanced Drainage Systems — США, Строительство и материалы, NYSE
-- New Jersey Resources — США, Электроэнергетика, NYSE
-- Old Republic International — США, Страхование, NYSE
-- Powell Industries — США, Промышленное оборудование, NASDAQ
-- Whitehaven Coal — Австралия, Нефть и газ, Сидней
-- 4DMEDICAL LIMITED — Австралия, Медтехника и клиники, Сидней
-- NRW — Австралия, Строительство и материалы, Сидней
-- Resideo — США, Промышленное оборудование, NYSE
-- Dorman products — США, Автомобили и автодетали, NASDAQ
-- Cohen & Steers — США, Банки, NYSE
-- Charter Hall — Австралия, Недвижимость, Сидней
-- Azenta Life Sciences — США, Биотехнологии, NASDAQ
-- CONMED — США, Медтехника и клиники, NASDAQ
-- Vita Coco — США, Напитки, NASDAQ
-- ADDUS — США, Медтехника и клиники, NASDAQ
-- FormFactor — США, Полупроводники, NASDAQ
-- Rithm Capital — США, Недвижимость, NYSE
-- Progyny — США, Медтехника и клиники, NASDAQ
-- NCR Atleos — США, Платежи и финтех, NYSE
-- Sphere Entertainment — США, Медиа и стриминг, NYSE
-- Nextracker — США, Промышленное оборудование, NASDAQ
-- Watts Water Technologies — США, Строительство и материалы, NYSE
-- LifeStance Health — США, Медтехника и клиники, NASDAQ
-- NVent Electric — США, Промышленное оборудование, NYSE
-- Cavco Industries — США, Строительство и материалы, NASDAQ
-- Mueller Industries — США, Промышленное оборудование, NYSE
-- Amneal Pharmaceuticals — США, Фармацевтика, NYSE
-- Mesoblast — Австралия, Медтехника и клиники, Сидней
-- Standex International — США, Промышленное оборудование, NYSE
-- Cousins Properties — США, Недвижимость, NYSE
-- RadNet — США, Медтехника и клиники, NASDAQ
-- California Resources — США, Нефть и газ, NYSE
-- Regis Healthcare — Австралия, Медтехника и клиники, Сидней
-- Donnelley Financial Solutions — США, Инвестиции и биржи, NYSE
-- The Andersons — США, Продукты питания, NASDAQ
-- Contura Energy — США, Металлы и добыча, NYSE
+## Добавлены (122)
+- Christian Dior — Франция, Роскошь, Париж
+- Vivendi — Франция, Инвестиции и биржи, Париж
+- Kering — Франция, Промышленное оборудование, Париж
+- Legrand — Франция, Промышленное оборудование, Париж
+- Makita — Япония, Промышленное оборудование, Токио
+- Arm — Великобритания, Полупроводники, NASDAQ
+- Richemont — Швейцария, Роскошь, Йоханнесбург
+- Sohu — Китай, Интернет-сервисы, NASDAQ
+- Kadokawa — Япония, Медиа и стриминг, Токио
+- Shochiku — Япония, Медиа и стриминг, Токио
+- FNC Entertainment — Республика Корея, Медиа и стриминг, Сеул
+- Mitsubishi Estate — Япония, Недвижимость, Токио
+- Merida Bikes — Китайская Республика, Промышленное оборудование, Тайбэй
+- Dun & Bradstreet — США, Бизнес-услуги, NYSE
+- Sumitomo Heavy Industries — Япония, Промышленное оборудование, Токио
+- Hanwha — Республика Корея, Промышленное оборудование, Сеул
+- Liberty Global — Великобритания, Телеком, NASDAQ
+- UNISOC — Китай, Полупроводники, NASDAQ
+- Icl — Израиль, Химия и удобрения, Тель-Авив
+- TiVo — США, Медиа и стриминг, NASDAQ
+- Callaway Golf — США, Одежда и обувь, NYSE
+- China Communications Construction — Китай, Строительство и материалы, Гонконг
+- Qimonda — Германия, Полупроводники, NYSE
+- CJ ENM Entertainment Division — Республика Корея, Медиа и стриминг, Сеул
+- Imagination Technologies — Великобритания, Программы и облачные сервисы, Лондон
+- Mitsui Fudosan — Япония, Недвижимость, Токио
+- HKS — Япония, Автомобили и автодетали, Токио
+- Madras Rubber Factory — Индия, Автомобили и автодетали, Мумбаи (NSE)
+- Pacific Gas and Electric — США, Нефть и газ, NYSE
+- HiteJinro — Республика Корея, Напитки, Сеул
+- Murata Manufacturing — Япония, Электроника и компьютеры, Токио
+- Keppel — Сингапур, Инвестиции и биржи, Сингапур
+- HellermannTyton — Великобритания, Электроника и компьютеры, Лондон
+- Trelleborg AB — Швеция, Промышленное оборудование, Стокгольм
+- Maxim Integrated — США, Полупроводники, NASDAQ
+- GAIL — Индия, Нефть и газ, Мумбаи (NSE)
+- Ted Baker Plc — Великобритания, Одежда и обувь, Лондон
+- Shoei — Япония, Автомобили и автодетали, Токио
+- Nidec — Япония, Электроника и компьютеры, Токио
+- Changhong — Китай, Электроника и компьютеры, Шанхай
+- Korea Gas — Республика Корея, Нефть и газ, Сеул
+- Nongfu Spring — Китай, Напитки, Гонконг
+- Outotec — Финляндия, Промышленное оборудование, Хельсинки
+- KONČAR – Elektroindustrija d.d. — Хорватия, Электроника и компьютеры, Загреб
+- Holcim — Швейцария, Строительство и материалы, Цюрих
+- Yaskawa Electric — Япония, Промышленное оборудование, Токио
+- French Connection — Великобритания, Одежда и обувь, Лондон
+- Abengoa — Испания, Строительство и материалы, Мадрид
+- Rosseti — Россия, Электроэнергетика, Мосбиржа
+- Axia Energia — Бразилия, Электроэнергетика, Сан-Паулу
+- Osaka Gas — Япония, Нефть и газ, Токио
+- Andritz — Австрия, Промышленное оборудование, Вена
+- dormakaba — Швейцария, Программы и облачные сервисы, Цюрих
+- Hexagon AB — Швеция, Программы и облачные сервисы, Стокгольм
+- Meiji — Япония, Продукты питания, Токио
+- Pizza Pizza — Канада, Рестораны, Торонто
+- Atotech — Германия, Химия и удобрения, NYSE
+- Mitsubishi Materials — Япония, Металлы и добыча, Токио
+- DMG Mori Seiki — Япония, Промышленное оборудование, Токио
+- Tadano — Япония, Промышленное оборудование, Токио
+- Epiroc — Швеция, Металлы и добыча, Стокгольм
+- Lucas Bols — Нидерланды, Напитки, NASDAQ
+- MinebeaMitsumi — Япония, Авиация, космос и оборона, Токио
+- Lion — Япония, Бытовая химия и косметика, Токио
+- Spansion — США, Полупроводники, NYSE
+- Okuma — Япония, Промышленное оборудование, Токио
+- Noritake — Япония, Строительство и материалы, Токио
+- Paysafe — Великобритания, Платежи и финтех, NYSE
+- Brocade Communications Systems — США, Электроника и компьютеры, NASDAQ
+- Allen-Bradley — США, Промышленное оборудование, NYSE
+- Doğan — Турция, Электроэнергетика, Стамбул
+- Agrium — Канада, Продукты питания, Торонто
+- RHB Bank — Малайзия, Банки, Куала-Лумпур
+- Lotte — Республика Корея, Промышленное оборудование, Сеул
+- freelancer.com — Австралия, Бизнес-услуги, Сидней
+- Furukawa Electric — Япония, Промышленное оборудование, Токио
+- Makino — Япония, Промышленное оборудование, Токио
+- Mellanox Technologies — Израиль, Программы и облачные сервисы, NASDAQ
+- SMC — Япония, Промышленное оборудование, Токио
+- Grasim Industries — Индия, Химия и удобрения, Мумбаи (NSE)
+- Dusit International — Таиланд, Туризм и отели, Бангкок
+- Companhia Energética de Minas Gerais — Бразилия, Электроэнергетика, Сан-Паулу
+- EDP Renewables — Испания, Электроэнергетика, Мадрид
+- Graham — США, Промышленное оборудование, NYSE
+- Fostex — Япония, Промышленное оборудование, Токио
+- Tucows — Канада, Телеком, Торонто
+- BOE Technology — Китай, Электроника и компьютеры, Шэньчжэнь
+- G City — Израиль, Недвижимость, Тель-Авив
+- Janome — Япония, Промышленное оборудование, Токио
+- Ledo — Хорватия, Продукты питания, Загреб
+- Ambuja Cements — Индия, Строительство и материалы, Мумбаи (NSE)
+- Ebara — Япония, Промышленное оборудование, Токио
+- Hitachi Construction Machinery — Япония, Промышленное оборудование, Токио
+- TeamViewer — Германия, Программы и облачные сервисы, Франкфурт
+- RS Public — Таиланд, Медиа и стриминг, Бангкок
+- Hongkong Land — Бермудские Острова, Недвижимость, Лондон
+- Rinnai — Япония, Электроника и компьютеры, Токио
+- Want Want China — Китай, Продукты питания, Гонконг
+- Breville — Австралия, Электроника и компьютеры, Сидней
+- Unipro — Россия, Электроэнергетика, Мосбиржа
+- ADT — США, Электроника и компьютеры, NYSE
+- Transurban — Австралия, Строительство и материалы, Сидней
+- SharkNinja — США, Электроника и компьютеры, NYSE
+- CCL Industries — Канада, Упаковка и бумага, Торонто
+- Franco-Nevada — Канада, Нефть и газ, Торонто
+- Downer — Австралия, Строительство и материалы, Сидней
+- IOOF — Австралия, Банки, Сидней
+- PERSEUS MINING LIMITED — Австралия, Металлы и добыча, Сидней
+- DroneShield — Австралия, Авиация, космос и оборона, Сидней
+- Metcash — Австралия, Розничные сети, Сидней
+- ALS — Австралия, Бизнес-услуги, Сидней
+- Sims Metal Management — США, Металлы и добыча, Сидней
+- Auckland International Airport — Новая Зеландия, Перевозки и логистика, Сидней
+- GQG Partners — США, Инвестиции и биржи, Сидней
+- Pinnacle Investment Management — Австралия, Инвестиции и биржи, Сидней
+- Regis Resources — Австралия, Металлы и добыча, Сидней
+- Resolute Mining — Австралия, Металлы и добыча, Сидней
+- Westgold Resources — Австралия, Металлы и добыча, Сидней
+- Capstone Copper — Австралия, Металлы и добыча, Сидней
+- Challenger — Австралия, Банки, Сидней
+- EVT — Австралия, Туризм и отели, Сидней
+- Carsales.com — Австралия, Электронная торговля, Сидней
 
-## Убраны (0)
-—
+## Убраны (2)
+- Ryman Healthcare
+- Summerset
 
-## Изменились (57)
-- Disney: name: Walt Disney → Disney
-- Ford: name: Ford Motor → Ford
-- Lufthansa: founded: 1926 → 1953
-- Yamaha Motor: sectors: ['Автомобили и автодетали'] → ['Автомобили и автодетали', 'Промышленное оборудование']
-- Suzuki: name: Suzuki Motor → Suzuki
-- Hyundai: name: Hyundai Motor → Hyundai
-- American Airlines: founded: 1926 → 1930
-- Saudi Aramco: founded: 1932 → 1933
-- Kodak: founded: 1880 → 1892
-- JPMorgan Chase: founded: 1968 → 2000
-- UBS: founded: 1854 → 1998
-- Citigroup: founded: 1812 → 1998
-- Morgan Stanley: founded: 1924 → 1935
-- Kawasaki Heavy Industries: founded: 1878 → 1896
-- State Bank of India: founded: 1806 → 1955
-- Rheinmetall: sectors: ['Авиация, космос и оборона'] → ['Авиация, космос и оборона', 'Автомобили и автодетали']
-- Eli Lilly: founded: 1875 → 1876
-- DHL: founded: 1989 → 1995
-- SABMiller: founded: 1895 → 1999
-- Teva Pharmaceutical Industries: founded: 1901 → 1935
-- Beiersdorf: founded: 1880 → 1882
-- Barnes & Noble: founded: 1873 → 1886
-- DirecTV: founded: 1985 → 1994
-- Mizuho Financial: founded: 1999 → 2000
-- Ørsted: founded: 1972 → 2006
-- TVS Motor: founded: 1978 → 1911
-- National Australia Bank: founded: 1893 → 1981
-- Strabag: founded: 1923 → 1835
-- Aeon: founded: 1758 → 1926
-- Foot Locker: founded: 1974 → 1879
-- Telkom Indonesia: founded: 1884 → 1856
-- Norfolk Southern Railway: founded: 1894 → 1980
-- PTT Public: founded: 1977 → 1978
-- ITV: founded: 1955 → 2004
-- Resona: founded: 2001 → 1918
-- Owens-Illinois: founded: 1903 → 1929
-- Bharat Electronics: sectors: ['Авиация, космос и оборона'] → ['Авиация, космос и оборона', 'Программы и облачные сервисы']
-- Elevance Health: founded: 1940 → 1946
-- Millicom: founded: 1979 → 1990
-- Sociedad Química y Minera de Chile: founded: 1926 → 1968
-- Airports of Thailand: founded: 1903 → 1979
-- Vicat: founded: 1900 → 1853
-- Manitou: founded: 1953 → 1957
-- Amorepacific: founded: 1932 → 1945
-- IG Port: founded: 1987 → 1990
-- Fluor: founded: 1890 → 1912
-- Tryg: founded: 1911 → 2002
-- CITIC: founded: 1985 → 1990
-- China Coal Energy: founded: 1999 → 2006
-- Discover Financial: founded: 1960 → 1985
-- ICR Inbursa: founded: 1965 → 1992
-- Church & Dwight: founded: 1846 → 1847
-- Roper Technologies: founded: 1800 → 1890
-- Edwards Lifesciences: founded: 1956 → 1958
-- Bunzl: founded: 1940 → 1854
-- Parsons: sector: Авиация, космос и оборона → Программы и облачные сервисы; sectors: ['Авиация, космос и оборона'] → ['Программы и облачные сервисы', 'Промышленное оборудование']
-- Itron: founded: 1972 → 1977
+## Изменились (47)
+- easyJet: sector: Туризм и отели → Перевозки и логистика; sectors: ['Туризм и отели'] → ['Перевозки и логистика']
+- BlackRock: sector: Банки → Инвестиции и биржи; sectors: ['Банки'] → ['Инвестиции и биржи']
+- Bank of Montreal: sector: Инвестиции и биржи → Банки; sectors: ['Инвестиции и биржи'] → ['Банки']
+- Blackstone: sector: Банки → Инвестиции и биржи; sectors: ['Банки'] → ['Инвестиции и биржи']
+- Royal Bank of Canada: sector: Инвестиции и биржи → Банки; sectors: ['Инвестиции и биржи'] → ['Банки']
+- Toronto-Dominion Bank: sector: Инвестиции и биржи → Банки; sectors: ['Инвестиции и биржи'] → ['Банки']
+- Kohlberg Kravis Roberts: sector: Банки → Инвестиции и биржи; sectors: ['Банки'] → ['Инвестиции и биржи']
+- State Street: sector: Банки → Инвестиции и биржи; sectors: ['Банки'] → ['Инвестиции и биржи']
+- Scotiabank: sector: Инвестиции и биржи → Банки; sectors: ['Инвестиции и биржи'] → ['Банки']
+- The Bank of New York Mellon: sector: Банки → Инвестиции и биржи; sectors: ['Банки'] → ['Инвестиции и биржи']
+- Carlyle: sector: Банки → Инвестиции и биржи; sectors: ['Банки'] → ['Инвестиции и биржи']
+- Canadian Imperial Bank of Commerce: sector: Инвестиции и биржи → Банки; sectors: ['Инвестиции и биржи'] → ['Банки']
+- Rumble: sector: Медиа и стриминг → Интернет-сервисы; sectors: ['Медиа и стриминг'] → ['Интернет-сервисы']
+- Franklin Templeton Investments: sector: Банки → Инвестиции и биржи; sectors: ['Банки'] → ['Инвестиции и биржи']
+- Manulife Financial: sector: Инвестиции и биржи → Страхование; sectors: ['Инвестиции и биржи'] → ['Страхование']
+- National Bank of Canada: sector: Инвестиции и биржи → Банки; sectors: ['Инвестиции и биржи'] → ['Банки']
+- J. Walter Thompson: sector: Медиа и стриминг → Бизнес-услуги; sectors: ['Медиа и стриминг'] → ['Бизнес-услуги']
+- Apollo Global Management: sector: Банки → Инвестиции и биржи; sectors: ['Банки'] → ['Инвестиции и биржи']
+- Qianjiang Motorcycle: sector: Автомобили и автодетали → Перевозки и логистика; sectors: ['Автомобили и автодетали'] → ['Перевозки и логистика']
+- T. Rowe Price: sector: Банки → Инвестиции и биржи; sectors: ['Банки'] → ['Инвестиции и биржи']
+- Kyowa Kirin: sector: Фармацевтика → Биотехнологии; sectors: ['Фармацевтика'] → ['Биотехнологии']
+- Northern Trust: sector: Банки → Инвестиции и биржи; sectors: ['Банки'] → ['Инвестиции и биржи']
+- Ameriprise Financial: sector: Банки → Инвестиции и биржи; sectors: ['Банки'] → ['Инвестиции и биржи']
+- Electricity Generating Authority of Thailand: sector: Электроэнергетика → Нефть и газ; sectors: ['Электроэнергетика'] → ['Нефть и газ']
+- Invesco: sector: Банки → Инвестиции и биржи; sectors: ['Банки'] → ['Инвестиции и биржи']
+- Power Corporation of Canada: sector: Инвестиции и биржи → Промышленное оборудование; sectors: ['Инвестиции и биржи'] → ['Промышленное оборудование']
+- Fairfax Financial: sector: Инвестиции и биржи → Страхование; sectors: ['Инвестиции и биржи'] → ['Страхование']
+- CSL: sector: Медтехника и клиники → Биотехнологии; sectors: ['Медтехника и клиники'] → ['Биотехнологии']
+- Ansell: sector: Медтехника и клиники → Промышленное оборудование; sectors: ['Медтехника и клиники'] → ['Промышленное оборудование']
+- Affiliated Managers: sector: Банки → Инвестиции и биржи; sectors: ['Банки'] → ['Инвестиции и биржи']
+- Intact Financial: sector: Инвестиции и биржи → Страхование; sectors: ['Инвестиции и биржи'] → ['Страхование']
+- Equitable: sector: Инвестиции и биржи → Страхование; sectors: ['Инвестиции и биржи'] → ['Страхование']
+- Cochlear: sector: Медтехника и клиники → Промышленное оборудование; sectors: ['Медтехника и клиники'] → ['Промышленное оборудование']
+- Ares Management: sector: Банки → Инвестиции и биржи; sectors: ['Банки'] → ['Инвестиции и биржи']
+- WisdomTree Investments: sector: Банки → Инвестиции и биржи; sectors: ['Банки'] → ['Инвестиции и биржи']
+- Federated Hermes: sector: Банки → Инвестиции и биржи; sectors: ['Банки'] → ['Инвестиции и биржи']
+- Victory Capital: sector: Банки → Инвестиции и биржи; sectors: ['Банки'] → ['Инвестиции и биржи']
+- Liquidity Services: sector: Бизнес-услуги → Электронная торговля; sectors: ['Бизнес-услуги'] → ['Электронная торговля']
+- Artisan Partners: sector: Банки → Инвестиции и биржи; sectors: ['Банки'] → ['Инвестиции и биржи']
+- Sigma Healthcare: sector: Медтехника и клиники → Розничные сети; sectors: ['Медтехника и клиники'] → ['Розничные сети']
+- Corebridge Financial: sector: Банки → Инвестиции и биржи; sectors: ['Банки'] → ['Инвестиции и биржи']
+- Hamilton Lane: sector: Банки → Инвестиции и биржи; sectors: ['Банки'] → ['Инвестиции и биржи']
+- StepStone: sector: Банки → Инвестиции и биржи; sectors: ['Банки'] → ['Инвестиции и биржи']
+- SEI Investments: sector: Банки → Инвестиции и биржи; sectors: ['Банки'] → ['Инвестиции и биржи']
+- Cohen & Steers: sector: Банки → Инвестиции и биржи; sectors: ['Банки'] → ['Инвестиции и биржи']
+- Mesoblast: sector: Медтехника и клиники → Фармацевтика; sectors: ['Медтехника и клиники'] → ['Фармацевтика']
+- Virtus Investment Partners: sector: Банки → Инвестиции и биржи; sectors: ['Банки'] → ['Инвестиции и биржи']
 
-## Ручные правки (overrides.json): применено 38
+## Ручные правки (overrides.json): применено 39
 
 ## Правки не применены: ID и название не совпали (0)
 —
@@ -255,7 +263,7 @@
 
 - Капитализация (Wikidata, в долларах по курсу ЕЦБ): свежая, не старше года — **81**; старше года (в игре не показывается) — 367; валюта без курса ЕЦБ — 3; нет данных — 3263.
 - Сотрудники (Wikidata): не старше двух лет — **141**; старше двух лет (с пометкой) — 783; без даты (с пометкой) — 319; нет данных — 2471.
-- Выручка за год (Wikidata, в долларах): не старше двух лет — **161**; старше двух лет — 843; валюта без курса ЕЦБ — 22; нет данных — 2688. Из SEC (США): 1205.
+- Выручка за год (Wikidata, в долларах): не старше двух лет — **161**; старше двух лет — 843; валюта без курса ЕЦБ — 22; нет данных — 2688. Из SEC (США): 1209.
 
 ## Индексы
 
@@ -268,7 +276,7 @@
 - **S&P/TSX 60**: в составе 60, сопоставлено 60, из них новых для базы — 18; не найдено в Wikidata — 0
 - **S&P/ASX 200**: в составе 200, сопоставлено 188, из них новых для базы — 153; не найдено в Wikidata — 12: Abacus Storage King (ASK), Catalyst Metals (CYL), Dyno Nobel (DNL), Freightways Group (FRW), Generation Development Group (GDG), Greatland Resources (GGP), L1 Group (L1G), Ora Banda Mining (OBM), Redox (RDX), Region Group (RGN), Stanmore Resources (SMR), Vault Minerals (VAU)
 - **Индекс KASE**: в составе 8, сопоставлено 7, из них новых для базы — 5; не найдено в Wikidata — 1: Bank CenterCredit
-- Сектор взят из таблицы индекса (в Wikidata отрасли нет): 362
+- Сектор взят из таблицы индекса (в Wikidata отрасли нет): 165
 
 ## Сектор заменён по таблице индекса (GICS / ICB надёжнее Wikidata) (151)
 - McDonald's — Продукты питания → Рестораны (Restaurants)
@@ -280,9 +288,7 @@
 - Cisco — Телеком → Электроника и компьютеры (Communications Equipment)
 - Visa Inc. — Банки → Платежи и финтех (Transaction & Payment Processing Services)
 - Mastercard — Банки → Платежи и финтех (Transaction & Payment Processing Services)
-- easyJet — Перевозки и логистика → Туризм и отели (Travel and Leisure)
 - Goldman Sachs — Банки → Инвестиции и биржи (Investment Banking & Brokerage)
-- BlackRock — Инвестиции и биржи → Банки (Asset Management & Custody Banks)
 - GSK — Биотехнологии → Фармацевтика (Pharmaceuticals, Biotechnology and Marijuana Producers)
 - Berkshire Hathaway — Авиация, космос и оборона → Инвестиции и биржи (Multi-Sector Holdings)
 - Comcast — Телеком → Медиа и стриминг (Cable & Satellite)
@@ -302,26 +308,25 @@
 - Tripadvisor — Туризм и отели → Интернет-сервисы (Interactive Media & Services)
 - Moody's Corporation — Банки → Инвестиции и биржи (Financial Exchanges & Data)
 - Dolby — Электроника и компьютеры → Программы и облачные сервисы (Application Software)
-- Bank of Montreal — Банки → Инвестиции и биржи (Financial Services)
 - Gilead Sciences — Фармацевтика → Биотехнологии (Biotechnology)
+- Blackstone Inc. — Банки → Инвестиции и биржи (Asset Management & Custody Banks)
+- Otis Worldwide Corporation — Перевозки и логистика → Промышленное оборудование (Industrial Machinery & Supplies & Components)
 - NXP Semiconductors — Электроника и компьютеры → Полупроводники (Semiconductors)
 - Abercrombie & Fitch — Розничные сети → Одежда и обувь (Apparel Retail)
-- Royal Bank of Canada — Банки → Инвестиции и биржи (Financial Services)
 - Crocs, Inc. — Розничные сети → Одежда и обувь (Footwear)
 - Nasdaq, Inc. — Платежи и финтех → Инвестиции и биржи (Financial Exchanges & Data)
 - Gartner — Бизнес-услуги → Программы и облачные сервисы (IT Consulting & Other Services)
 - Hewlett Packard Enterprise — Программы и облачные сервисы → Электроника и компьютеры (Technology Hardware, Storage & Peripherals)
 - Akamai Technologies — Интернет-сервисы → Программы и облачные сервисы (Internet Services & Infrastructure)
-- Toronto-Dominion Bank — Банки → Инвестиции и биржи (Financial Services)
 - Amgen — Фармацевтика → Биотехнологии (Biotechnology)
 - Energizer Holdings, Inc. — Электроника и компьютеры → Бытовая химия и косметика (Household Products)
-- Kohlberg Kravis Roberts — Инвестиции и биржи → Банки (Asset Management & Custody Banks)
 - WPP plc — Бизнес-услуги → Медиа и стриминг (Media)
-- IHG Hotels & Resorts — Напитки → Туризм и отели (Travel and Leisure)
 - PACCAR — Автомобили и автодетали → Промышленное оборудование (Construction Machinery & Heavy Transportation Equipment)
-- Scotiabank — Банки → Инвестиции и биржи (Financial Services)
+- State Street Corporation — Банки → Инвестиции и биржи (Asset Management & Custody Banks)
+- NetApp — Программы и облачные сервисы → Электроника и компьютеры (Technology Hardware, Storage & Peripherals)
 - Oshkosh Corporation — Автомобили и автодетали → Промышленное оборудование (Construction Machinery & Heavy Transportation Equipment)
 - Corning Inc. — Биотехнологии → Электроника и компьютеры (Electronic Components)
+- The Bank of New York Mellon — Банки → Инвестиции и биржи (Asset Management & Custody Banks)
 - CVS Health — Розничные сети → Медтехника и клиники (Health Care Services)
 - S&P Global — Банки → Инвестиции и биржи (Financial Exchanges & Data)
 - Textron — Автомобили и автодетали → Авиация, космос и оборона (Aerospace & Defense)
@@ -329,11 +334,12 @@
 - Centrica — Нефть и газ → Электроэнергетика (Gas, Water and Multi-utilities)
 - Charter Communications — Телеком → Медиа и стриминг (Cable & Satellite)
 - Agilent Technologies — Электроника и компьютеры → Биотехнологии (Life Sciences Tools & Services)
+- The Carlyle Group — Банки → Инвестиции и биржи (Asset Management & Custody Banks)
 - Robinhood — Банки → Инвестиции и биржи (Investment Banking & Brokerage)
-- Canadian Imperial Bank of Commerce — Банки → Инвестиции и биржи (Financial Services)
 - Aon plc — Бизнес-услуги → Страхование (Insurance Brokers)
 - Morningstar, Inc. — Банки → Инвестиции и биржи (Financial Exchanges & Data)
 - Interactive Brokers — Банки → Инвестиции и биржи (Investment Banking & Brokerage)
+- Johnson Controls — Промышленное оборудование → Строительство и материалы (Building Products)
 - Stanley Black & Decker — Розничные сети → Промышленное оборудование (Industrial Machinery & Supplies & Components)
 - CNH Industrial — Автомобили и автодетали → Промышленное оборудование (Agricultural & Farm Machinery)
 - Babcock International — Промышленное оборудование → Авиация, космос и оборона (Aerospace and Defense)
@@ -344,11 +350,10 @@
 - Charles Schwab Corporation — Банки → Инвестиции и биржи (Investment Banking & Brokerage)
 - First Solar — Электроэнергетика → Полупроводники (Semiconductors)
 - Exelon — Нефть и газ → Электроэнергетика (Electric Utilities)
-- Manulife Financial — Страхование → Инвестиции и биржи (Financial Services)
+- Franklin Templeton Investments — Банки → Инвестиции и биржи (Asset Management & Custody Banks)
 - F5, Inc. — Программы и облачные сервисы → Электроника и компьютеры (Communications Equipment)
 - London Stock Exchange Group — Банки → Инвестиции и биржи (Finance and Credit Services)
 - KLA Corporation — Электроника и компьютеры → Полупроводники (Semiconductor Materials & Equipment)
-- National Bank of Canada — Банки → Инвестиции и биржи (Financial Services)
 - Lazard — Банки → Инвестиции и биржи (Diversified Capital Markets)
 - Lululemon Athletica — Розничные сети → Одежда и обувь (Apparel, Accessories & Luxury Goods)
 - Regeneron Pharmaceuticals — Фармацевтика → Биотехнологии (Biotechnology)
@@ -358,16 +363,19 @@
 - TJX Companies — Розничные сети → Одежда и обувь (Apparel Retail)
 - Ross Dress for Less — Розничные сети → Одежда и обувь (Apparel Retail)
 - IG Group — Банки → Инвестиции и биржи (Investment Banking and Brokerage Services)
+- Mettler Toledo — Промышленное оборудование → Биотехнологии (Life Sciences Tools & Services)
 - Ashland Inc. — Промышленное оборудование → Химия и удобрения (Diversified Chemicals)
 - Danaher Corporation — Промышленное оборудование → Биотехнологии (Life Sciences Tools & Services)
 - Fiserv — Банки → Платежи и финтех (Transaction & Payment Processing Services)
+- Trimble — Продукты питания → Программы и облачные сервисы (Application Software)
 - Actavis — Фармацевтика → Инвестиции и биржи (Commercial & Residential Mortgage Finance)
 - Urban Outfitters — Розничные сети → Одежда и обувь (Apparel Retail)
 - Lumen Technologies — Программы и облачные сервисы → Телеком (Alternative Carriers)
 - KBR, Inc. — Строительство и материалы → Бизнес-услуги (Diversified Support Services)
-- Apollo Global Management — Инвестиции и биржи → Банки (Asset Management & Custody Banks)
 - Ulta Beauty — Бытовая химия и косметика → Розничные сети (Other Specialty Retail)
 - Humana — Страхование → Медтехника и клиники (Managed Health Care)
+- Keysight Technologies — Программы и облачные сервисы → Электроника и компьютеры (Electronic Equipment & Instruments)
+- 3i — Банки → Инвестиции и биржи (Investment Banking and Brokerage Services)
 - Sysco — Розничные сети → Продукты питания (Food Distributors)
 - Next plc — Одежда и обувь → Розничные сети (Retailers)
 - Arista Networks — Программы и облачные сервисы → Электроника и компьютеры (Communications Equipment)
@@ -385,43 +393,43 @@
 - Wabtec — Перевозки и логистика → Промышленное оборудование (Construction Machinery & Heavy Transportation Equipment)
 - Teledyne Technologies — Промышленное оборудование → Электроника и компьютеры (Electronic Equipment & Instruments)
 - NextEra Energy — Нефть и газ → Электроэнергетика (Multi-Utilities)
+- Diebold Nixdorf — Розничные сети → Электроника и компьютеры (Electronic Equipment & Instruments)
 - Synaptics — Электроника и компьютеры → Полупроводники (Semiconductors)
 - Weyerhaeuser — Упаковка и бумага → Недвижимость (Timber REITs)
 - Jacobs Engineering Group — Бизнес-услуги → Строительство и материалы (Construction & Engineering)
-- T. Rowe Price — Инвестиции и биржи → Банки (Asset Management & Custody Banks)
 - SSE plc — Нефть и газ → Электроэнергетика (Electricity)
+- The J.M. Smucker Company — Напитки → Продукты питания (Packaged Foods & Meats)
 - AutoNation — Розничные сети → Автомобили и автодетали (Automotive Retail)
 - Viasat — Телеком → Электроника и компьютеры (Communications Equipment)
+- Northern Trust — Банки → Инвестиции и биржи (Asset Management & Custody Banks)
 - Genpact — Бизнес-услуги → Программы и облачные сервисы (Data Processing & Outsourced Services)
+- Kyndryl — Бизнес-услуги → Программы и облачные сервисы (IT Consulting & Other Services)
+- Haleon — Бытовая химия и косметика → Фармацевтика (Pharmaceuticals, Biotechnology and Marijuana Producers)
 - Six Flags — Медиа и стриминг → Туризм и отели (Leisure Facilities)
 - Iron Mountain Incorporated — Электроника и компьютеры → Недвижимость (Other Specialized REITs)
 - FactSet — Программы и облачные сервисы → Инвестиции и биржи (Financial Exchanges & Data)
 - Smiths Group — Авиация, космос и оборона → Промышленное оборудование (General Industrials)
+- Ameriprise Financial — Банки → Инвестиции и биржи (Asset Management & Custody Banks)
 - MSA Safety — Промышленное оборудование → Бизнес-услуги (Office Services & Supplies)
 - Ball Corporation — Промышленное оборудование → Упаковка и бумага (Metal, Glass & Plastic Containers)
+- Invesco — Банки → Инвестиции и биржи (Asset Management & Custody Banks)
 - Euronet Worldwide — Банки → Платежи и финтех (Transaction & Payment Processing Services)
 - Aramark — Продукты питания → Розничные сети (Distributors)
 - Dominion Energy — Нефть и газ → Электроэнергетика (Multi-Utilities)
 - Realty Income Corporation — Инвестиции и биржи → Недвижимость (Retail REITs)
-- Power Corporation of Canada — Промышленное оборудование → Инвестиции и биржи (Financial Services)
 - Ecolab — Промышленное оборудование → Химия и удобрения (Specialty Chemicals)
-- Fairfax Financial — Страхование → Инвестиции и биржи (Financial Services)
 - US Foods — Рестораны → Продукты питания (Food Distributors)
+- Constellation Energy — Нефть и газ → Электроэнергетика (Electric Utilities)
 - Brink's — Перевозки и логистика → Бизнес-услуги (Security & Alarm Services)
+- Cognex Corporation — Программы и облачные сервисы → Электроника и компьютеры (Electronic Equipment & Instruments)
 - Weir Group — Металлы и добыча → Промышленное оборудование (Industrial Engineering)
 - Melrose Industries — Банки → Авиация, космос и оборона (Aerospace and Defense)
 - O'Reilly Auto Parts — Розничные сети → Автомобили и автодетали (Automotive Retail)
 - The Mosaic Company — Продукты питания → Химия и удобрения (Fertilizers & Agricultural Chemicals)
-- CSL Limited — Биотехнологии → Медтехника и клиники (Healthcare)
 - Waters Corporation — Промышленное оборудование → Биотехнологии (Life Sciences Tools & Services)
 - Versant — Телеком → Медиа и стриминг (Cable & Satellite)
 - Houlihan Lokey — Банки → Инвестиции и биржи (Investment Banking & Brokerage)
-- GEO Group — Инвестиции и биржи → Бизнес-услуги (Environmental & Facilities Services)
-- Metlen Energy & Metals — Промышленное оборудование → Электроэнергетика (Gas, Water and Multi-utilities)
-- Ingersoll Rand — Промышленное оборудование → Строительство и материалы (Building Products)
-- Prologis — Инвестиции и биржи → Недвижимость (Industrial REITs)
-- SolarEdge — Электроэнергетика → Полупроводники (Semiconductor Materials & Equipment)
-- … и ещё 174
+- … и ещё 232
 
 ## Карточка компании
 
@@ -587,6 +595,7 @@
 - … и ещё 6
 
 Год взят из карточки Википедии там, где в Wikidata его не было: 135
+Сектор определён по отрасли из карточки Википедии (в Wikidata отрасли нет): 366
 
 ## Проверить год основания: в Wikidata годы расходятся больше чем на 10 лет, взят ранний (7)
 - Discovery (Q621592) — взят 1982, в Wikidata: 1982, 1994
