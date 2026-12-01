@@ -1,42 +1,18 @@
-# Изменения базы компаний — 2026-11-30
+# Изменения базы компаний — 2026-12-01
 
-В игре: **2242** компаний. На ручной проверке: **418** (data/review.json).
+В игре: **2246** компаний. На ручной проверке: **1401** (data/review.json).
 
-## Добавлены (0)
-—
+## Добавлены (4)
+- Coinbase — США, Платежи и финтех, NASDAQ
+- Bank of Montreal — Канада, Банки, Торонто
+- First Solar — США, Электроэнергетика, NASDAQ
+- Digital Realty Trust — США, Инвестиции и биржи, NYSE
 
 ## Убраны (0)
 —
 
-## Изменились (28)
-- Tata Motors: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 544569 → TMCV
-- Infosys limited: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 500209 → INFY
-- State Bank of India: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 500112 → SBIN
-- Reliance Industries: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 500325 → RELIANCE
-- Bajaj Auto: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 532977 → BAJAJ-AUTO
-- Hindustan Aeronautics: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 541154 → HAL
-- ICICI Bank: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 532174 → ICICIBANK
-- Tata Steel: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 500470 → TATASTEEL
-- Wipro: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 507685 → WIPRO
-- Axis Bank: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 532215 → AXISBANK
-- Sun Pharmaceutical: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 524715 → SUNPHARMA
-- Life Insurance Corporation of India: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 543526 → LICI
-- Kotak Mahindra Bank: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 500247 → KOTAKBANK
-- HCL Technologies: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 532281 → HCLTECH
-- Bharat Dynamics: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 541143 → BDL
-- Bandhan Bank: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 541153 → BANDHANBNK
-- Jio Platforms: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 545004 → JPL
-- IDBI Bank: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 500116 → IDBI
-- Reliance Infrastructure: exchange: Мумбаи (BSE) → Мумбаи (NSE)
-- South Indian Bank: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 532218 → SOUTHBANK
-- Tata Chemicals: exchange: Мумбаи (BSE) → Мумбаи (NSE)
-- Hyundai Motor India: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 544274 → HYUNDAI
-- Vodafone Idea: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 532822 → IDEA
-- Balkrishna Industries: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 502355 → BALKRISIND
-- Dhanlaxmi Bank: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 532180 → DHANBANK
-- DLF: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 532868 → DLF
-- Vedanta: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 500295 → VEDL
-- Idea Cellular: exchange: Мумбаи (BSE) → Мумбаи (NSE); ticker: 532822 → IDEA
+## Изменились (1)
+- Time Warner Cable: founded: 1989 → 1992
 
 ## Ручные правки (overrides.json): применено 34
 
@@ -49,12 +25,11 @@
 ## Убраны автором (статус no) (0)
 —
 
-## Возможно, не компании — отправлены на проверку (68)
+## Возможно, не компании — отправлены на проверку (64)
 - Chainlink (Q100804984) — cryptocurrency, торгуется только на криптобиржах
 - CROBEX (Q1024301) — stock market index
 - Stoxx Europe 600 Index (Q10366645) — stock market index
 - Krasnoyarsk Dam (Q1120899) — dam, hydroelectric power station
-- First Solar (Q1138888) — Natur-Aktien-Index
 - Belgrade Nikola Tesla Airport (Q127955) — international airport, airport
 - FC Porto (Q128446) — association football club
 - S.L. Benfica (Q131499) — association football club
@@ -67,7 +42,6 @@
 - S&P 100 (Q1546793) — stock market index
 - DAX (Q155718) — stock market index
 - Ethereum (Q16783523) — cryptocurrency
-- Coinbase (Q16972754) — cryptocurrency exchange
 - SSE Composite Index (Q174453) — stock market index
 - PSE Composite Index (Q1754476) — stock market index
 - Dow Jones Industrial Average (Q180816) — stock market index
@@ -98,7 +72,6 @@
 - CAC Next 20 (Q477139) — stock market index
 - S&P/TSX 60 (Q503065) — stock market index
 - Nikkei 225 (Q507338) — stock market index
-- Digital Realty Trust (Q5275969) — real estate investment trust
 - Tezos (Q55290870) — cryptocurrency
 - KOSPI (Q561968) — stock market index
 - MDAX (Q595622) — stock market index
@@ -113,24 +86,40 @@
 - OMX Stockholm 30 (Q767273) — stock market index
 - BEL 20 (Q795831) — stock market index
 - S&P BSE Sensex (Q796994) — stock market index
-- Bank of Montreal (Q806693) — central bank
 - Link REIT (Q837533) — real estate investment trust
 - Shenzhen Bao'an International Airport (Q842297) — international airport, airport
 - Índice Bovespa (Q895360) — stock market index
 - IBEX 35 (Q938032) — stock market index
 
-## Кандидаты на второй сектор (решить в таблице) (3)
+## Кандидаты на второй сектор (решить в таблице) (4)
 - Yamaha Motor (Q158888) — Автомобили и автодетали или Промышленное оборудование
 - Rheinmetall (Q161544) — Авиация, космос и оборона или Автомобили и автодетали
 - Bharat Electronics (Q3630918) — Авиация, космос и оборона или Программы и облачные сервисы
+- Parsons (Q3896512) — Программы и облачные сервисы или Промышленное оборудование
 
 ## Капитализация и сотрудники
 
-- Капитализация (Wikidata, в долларах по курсу ЕЦБ): свежая, не старше года — **77**; старше года (в игре не показывается) — 216; валюта без курса ЕЦБ — 17; нет данных — 2350.
-- Сотрудники (Wikidata): не старше двух лет — **133**; старше двух лет (с пометкой) — 748; без даты (с пометкой) — 281; нет данных — 1498.
-- Выручка за год (Wikidata, в долларах): не старше двух лет — **115**; старше двух лет — 722; валюта без курса ЕЦБ — 91; нет данных — 1732. Из SEC (США): 468.
+- Капитализация (Wikidata, в долларах по курсу ЕЦБ): свежая, не старше года — **81**; старше года (в игре не показывается) — 366; валюта без курса ЕЦБ — 3; нет данных — 3197.
+- Сотрудники (Wikidata): не старше двух лет — **140**; старше двух лет (с пометкой) — 776; без даты (с пометкой) — 316; нет данных — 2415.
+- Выручка за год (Wikidata, в долларах): не старше двух лет — **149**; старше двух лет — 834; валюта без курса ЕЦБ — 22; нет данных — 2642. Из SEC (США): 471.
 
-## Проверить год основания: в Wikidata годы расходятся больше чем на 10 лет, взят ранний (109)
+## Индексы
+
+- **S&P 500**: в составе 503, сопоставлено 498, из них новых для базы (на проверку) — 158; не найдено в Wikidata — 1: | Insulet Corporation (|)
+- **S&P 400**: в составе 400, сопоставлено 361, из них новых для базы (на проверку) — 275; не найдено в Wikidata — 38: Agree Realty (ADC), AGNC Investment (AGNC), American Healthcare REIT (AHR), APi Group (APG), BrightSpring Health Services (BTSG), Chemed Corp. (CHE), Columbia Banking System (COLB), CareTrust REIT (CTRE), Darling Ingredients (DAR), DT Midstream (DTM), Dycom Industries (DY), EastGroup Properties (EGP), Equity Lifestyle Properties (ELS), Ensign Group (ENSG), Essent Group Ltd. (ESNT), First Financial Bankshares (FFIN), Fabrinet (FN), First Industrial Realty Trust (FR), Glaukos (GKOS), Healthcare Realty Trust (HR), Independence Realty Trust (IRT), Kinsale Capital Group (KNSL), Kilroy Realty Corp (KRC), Kite Realty Group Trust (KRG), Matador Resources (MTDR), Novanta (NOVT), Omega Healthcare Investors (OHI), Option Care Health (OPCH), RBC Bearings (RBC), Rexford Industrial Realty (REXR), Ryan Specialty (RYAN), Sabra Health Care REIT (SBRA), Sotera Health (SHC), Selective Insurance Group (SIGI), Sensata Technologies (ST), STAG Industrial (STAG), Sterling Infrastructure (STRL), Viper Energy (VNOM)
+- **S&P 600**: в составе 603, сопоставлено 444, из них новых для базы (на проверку) — 385; не найдено в Wikidata — 158: American Assets Trust (AAT), Arbor Realty Trust (ABR), Arcosa, Inc. (ACA), Adamas Trust, Inc. (ADAM), Atlas Energy Solutions, Inc. (AESI), Assured Guaranty Ltd. (AGO), Alignment Healthcare, Inc. (ALHC), Amn Healthcare Services, Inc. (AMN), Amerisafe, Inc. (AMSF), ANI Pharmaceuticals, Inc. (ANIP), Apple Hospitality REIT, Inc. (APLE), Apogee Enterprises, Inc. (APOG), Archrock, Inc. (AROC), Armour Residential REIT (ARR), Astec Industries, Inc. (ASTE), Astrana Health, Inc. (ASTH), Atmus Filtration Technologies Inc. (ATMU), AZZ, Inc. (AZZ), Balchem Corporation (BCPC), Saul Centers, Inc. (BFS), BioLife Solutions, Inc. (BLFS), Badger Meter, Inc. (BMI), Broadstone Net Lease, Inc. (BNL), Blackstone Mortgage Trust, Inc. (BXMT), Century Communities, Inc. (CCS), Central Garden & Pet Company (CENT), Central Garden & Pet Company (Class A) (CENTA), Certara, Inc. (CERT), City Holding Company (CHCO), Chefs' Warehouse, Inc. (CHEF), Cohu, Inc. (COHU), Collegium Pharmaceutical, Inc. (COLL), Concentra Group Holdings Parent, Inc. (CON), Crescent Energy Company (CRGY), Comstock Resources, Inc. (CRK), Centerspace Trust (CSR), CTS Corporation (CTS), Customers Bancorp, Inc. (CUBI), Curbline Properties Corp. (CURB), CVB Financial Corp. (CVBF) …
+- Индекс МосБиржи: не загрузился (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)>) — пропущен
+- Индекс широкого рынка МосБиржи: не загрузился (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)>) — пропущен
+- FTSE 100: найдено только 0 строк — похоже, страница изменилась; индекс пропущен
+- **S&P/TSX 60**: в составе 60, сопоставлено 60, из них новых для базы (на проверку) — 18; не найдено в Wikidata — 0
+- **S&P/ASX 200**: в составе 200, сопоставлено 188, из них новых для базы (на проверку) — 153; не найдено в Wikidata — 12: Abacus Storage King (ASK), Catalyst Metals (CYL), Dyno Nobel (DNL), Freightways Group (FRW), Generation Development Group (GDG), Greatland Resources (GGP), L1 Group (L1G), Ora Banda Mining (OBM), Redox (RDX), Region Group (RGN), Stanmore Resources (SMR), Vault Minerals (VAU)
+- **Индекс KASE**: в составе 8, сопоставлено 7, из них новых для базы (на проверку) — 5; не найдено в Wikidata — 1: Bank CenterCredit
+
+## Карточка компании
+
+- Город штаб-квартиры есть у 3428, действующий CEO — у 789 компаний (файл data/cards.json).
+
+## Проверить год основания: в Wikidata годы расходятся больше чем на 10 лет, взят ранний (117)
 - Nintendo (Q8093) — взят 1889, в Wikidata: 1889, 1947
 - Adidas (Q3895) — взят 1924, в Wikidata: 1924, 1949
 - Lufthansa (Q9325) — взят 1926, в Wikidata: 1926, 1953
@@ -240,3 +229,11 @@
 - ICR Inbursa (Q731123) — взят 1965, в Wikidata: 1965, 1992
 - Thai Union (Q7709167) — взят 1977, в Wikidata: 1977, 1988
 - Newcrest Mining (Q836945) — взят 1921, в Wikidata: 1921, 1980
+- Armstrong World Industries (Q689446) — взят 1860, в Wikidata: 1860, 1891
+- General American Transportation (Q940421) — взят 1898, в Wikidata: 1898, 1902, 1916, 1933
+- Consol Energy (Q945521) — взят 1864, в Wikidata: 1864, 1991
+- Ingredion (Q8273105) — взят 1906, в Wikidata: 1906, 1959, 1969, 1997
+- Koppers (Q1784126) — взят 1912, в Wikidata: 1912, 1988
+- American Water Works (Q467238) — взят 1886, в Wikidata: 1886, 1914, 1947
+- Medibank Private (Q6806228) — взят 1975, в Wikidata: 1975, 1997
+- Hubbell (Q21036456) — взят 1888, в Wikidata: 1888, 1905
