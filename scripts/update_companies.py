@@ -668,6 +668,9 @@ def parse_wiki_tables(wt):
 # --- Сектор из таблицы индекса (классификация GICS / FTSE ICB) → наши 34 сектора ---
 # Используется только если по Wikidata сектор не определился.
 GICS_SUB = [  # (регулярное выражение по подотрасли GICS или ICB, наш сектор) — от узких к общим
+    # Слишком общие названия (уровень сектора GICS / ICB) — не угадываем: «Financial Services» у TSX — это и банки,
+    # и страховщики; ICB «Travel and Leisure» — и авиакомпании, и отели; «Health Care» — и фарма, и клиники
+    (r"^(financials?|financial services|health ?care|travel and leisure|consumer (discretionary|staples)|industrials|materials|information technology|communication services)$", None),
     (r"personal care, drug and grocery", None),   # ICB: в одной группе Tesco и Unilever — не угадываем
     (r"reit|real estate", "Недвижимость"),
     (r"drug retail|food retail", "Розничные сети"),
@@ -684,7 +687,7 @@ GICS_SUB = [  # (регулярное выражение по подотрасл
     (r"internet & direct marketing|internet retail", "Электронная торговля"),
     (r"restaurant", "Рестораны"),
     (r"automobile|automotive|tires|motorcycle", "Автомобили и автодетали"),
-    (r"hotels|cruise|casinos|leisure facilities|travel and leisure", "Туризм и отели"),
+    (r"hotels|cruise|casinos|leisure facilities", "Туризм и отели"),
     (r"apparel|footwear|textiles|personal goods", "Одежда и обувь"),
     (r"homebuilding|home construction|construction and materials", "Строительство и материалы"),
     (r"soft drinks|brewers|distillers|vintners|beverages", "Напитки"),
@@ -696,9 +699,9 @@ GICS_SUB = [  # (регулярное выражение по подотрасл
     (r"retail|department stores|specialty stores|^distributors$", "Розничные сети"),
     (r"coal|uranium", "Металлы и добыча"),
     (r"transaction & payment|payment", "Платежи и финтех"),
+    (r"asset management|investment banking|exchanges|capital markets|multi-sector holdings|specialized finance|mortgage finance|finance and credit|closed end investments", "Инвестиции и биржи"),
     (r"banks|consumer finance|thrifts", "Банки"),
     (r"insurance|reinsurance", "Страхование"),
-    (r"asset management|investment banking|exchanges|capital markets|multi-sector holdings|specialized finance|mortgage finance|financial services|finance and credit|closed end investments", "Инвестиции и биржи"),
     (r"pharmaceutical", "Фармацевтика"),
     (r"biotechnology|life sciences", "Биотехнологии"),
     (r"health care|healthcare|managed health|medical", "Медтехника и клиники"),
@@ -968,6 +971,20 @@ def fetch_en_titles(ids):
 INFOBOX_FOUNDED = re.compile(r"\n\s*\|\s*(?:founded|foundation|established|formation)[ \t]*=[ \t]*([^\n]*)", re.I)
 
 
+INFOBOX_INDUSTRY = re.compile(r"\n\s*\|\s*industry[ \t]*=[ \t]*([^\n]*(?:\n(?!\s*\|)[^\n]*)*)", re.I)
+
+
+def _industry_labels(raw):
+    raw = re.sub(r"<ref[^>]*/>|<ref[^>]*>.*?</ref>|<!--.*?-->", "", raw, flags=re.S)
+    raw = re.sub(r"\{\{\s*(?:ubl|unbulleted list|plainlist|flatlist|hlist|plain list)\s*\|", "", raw, flags=re.I)
+    raw = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", raw)
+    raw = re.sub(r"\{\{|\}\}|<br\s*/?>|\n\*|\*", "|", raw)
+    return [x.strip(" ,;'") for x in re.split(r"[|,;]", raw) if x.strip(" ,;'") and len(x.strip()) > 2][:8]
+
+
+INFOBOX_INDUSTRIES = {}   # название статьи → отрасли из карточки (заполняется infobox_years)
+
+
 def infobox_years(titles):
     """Название статьи → год из поля «Founded» карточки (инфобокса) английской Википедии.
     По этому правилу автор сам выбирал годы (Adidas 1949, Coca-Cola 1892, Mercedes-Benz 1926)."""
@@ -989,6 +1006,14 @@ def infobox_years(titles):
             if not revs:
                 continue
             text = revs[0].get("slots", {}).get("main", {}).get("content", "")
+            ind = INFOBOX_INDUSTRY.search(text[:20000])
+            if ind:
+                labs = _industry_labels(ind.group(1))
+                if labs:
+                    t = pg["title"]
+                    INFOBOX_INDUSTRIES[t] = labs
+                    while t in back:
+                        t = back[t]; INFOBOX_INDUSTRIES[t] = labs
             m = INFOBOX_FOUNDED.search(text[:20000])
             if not m:
                 continue
@@ -1062,6 +1087,17 @@ def wikidata_by_ticker(tickers, country):
     return out
 
 
+def names_agree(row_name, nm):
+    """Первое значимое слово названия из таблицы индекса встречается в названиях компании из Wikidata."""
+    if not nm:
+        return True
+    words = [w for w in re.findall(r"[a-z0-9]+", (row_name or "").lower()) if w not in ("the", "inc", "corp", "co", "plc")]
+    if not words:
+        return True
+    names = " ".join(re.findall(r"[a-z0-9]+", " ".join(x for x in (nm.get("en"), nm.get("mul"), nm.get("ru")) if x).lower()))
+    return words[0] in names.split() or words[0][:5] in names
+
+
 def norm_ticker(t):
     return re.sub(r"(\.L|\.TO|\.AX|\.ME|:[A-Z]+)$", "", (t or "").upper().strip()).replace(" ", "")
 
@@ -1120,6 +1156,9 @@ def fetch_indexes(listed, names_hint=None):
                 hit = tick.get((ix["country"], norm_ticker(r["ticker"])))
                 if hit and len(hit) == 1:
                     q = next(iter(hit))
+                    # тикер мог перейти к другой компании (Actavis → Rithm): для таблиц Википедии сверяем название
+                    if ix["kind"] == "wiki" and not names_agree(r["name"], (names_hint or {}).get(q)):
+                        q = None
             if not q and r["title"]:
                 q = title_q.get(r["title"])
                 # ссылка ведёт на объект вне базы, а по названию в базе есть ровно одна компания — берём её (бренд ≠ компания)
@@ -1301,15 +1340,18 @@ def build():
     overrides, name_ov_bad = resolve_name_overrides(overrides, ids, names)
     kind = fetch_prop(ids, "P31", lang="en,mul")
     country = fetch_prop(ids, "P17")
-    industry = fetch_prop(ids, "P452", lang="en,mul")
     inception = fetch_prop(ids, "P571", literal=True)
     # Год из карточки английской Википедии — для тех, у кого в Wikidata года нет или их несколько
     need_year = [i for i in ids if len({y for y in (year_of(s) for s in inception.get(i, [])) if y}) != 1]
-    wiki_year = {}
+    wiki_year, wiki_industry = {}, {}
+    industry = fetch_prop(ids, "P452", lang="en,mul")
     try:
-        en_titles = fetch_en_titles(need_year)
+        # и год, и отрасль из карточки: для тех, у кого в Wikidata нет года (или их несколько) или нет отрасли
+        need = sorted(set(need_year) | {i for i in ids if not industry.get(i)})
+        en_titles = fetch_en_titles(need)
         by_title = infobox_years(list(en_titles.values()))
-        wiki_year = {i: by_title[t] for i, t in en_titles.items() if t in by_title}
+        wiki_year = {i: by_title[t] for i, t in en_titles.items() if t in by_title and i in need_year}
+        wiki_industry = {i: INFOBOX_INDUSTRIES[t] for i, t in en_titles.items() if t in INFOBOX_INDUSTRIES}
     except Exception as e:
         print(f"  ! годы из Википедии не собраны ({e})", file=sys.stderr)
     print(f"  год из карточки Википедии найден у {len(wiki_year)} из {len(need_year)}")
@@ -1405,6 +1447,11 @@ def build():
         # Сектор
         ind_labels = [x[1] for x in industry.get(i, [])]
         votes = sector_votes(ind_labels)
+        if not votes and wiki_industry.get(i):
+            votes = sector_votes(wiki_industry[i])
+            if votes:
+                notes.append("сектор по отрасли из карточки Википедии: " + ", ".join(wiki_industry[i]))
+                report["infobox_sector"] = report.get("infobox_sector", 0) + 1
         if not votes and kinds:
             votes = sector_votes(kinds)
             if votes: notes.append("сектор определён по типу объекта в Wikidata: " + ", ".join(kinds))
@@ -1636,7 +1683,8 @@ def write_changes(path, added, removed, changed, total, review_count, report):
     yw = sorted(report.get("year_wiki", []), key=lambda t: -t[0])
     block("Год основания по карточке английской Википедии (в Wikidata несколько годов)",
           ["- " + x for _, x in yw[:150]] + ([f"- … и ещё {len(yw) - 150}"] if len(yw) > 150 else []))
-    lines.extend([f"Год взят из карточки Википедии там, где в Wikidata его не было: {report.get('year_wiki_filled', 0)}", ""])
+    lines.extend([f"Год взят из карточки Википедии там, где в Wikidata его не было: {report.get('year_wiki_filled', 0)}",
+                  f"Сектор определён по отрасли из карточки Википедии (в Wikidata отрасли нет): {report.get('infobox_sector', 0)}", ""])
     block("Проверить год основания: в Wikidata годы расходятся больше чем на 10 лет, взят ранний",
           ["- " + x for _, x in sorted(report["year_check"], key=lambda t: -t[0])])
     open(path, "w", encoding="utf-8").write("\n".join(lines))
