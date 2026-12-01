@@ -1,0 +1,42 @@
+name: Собрать цитаты
+
+on:
+  schedule:
+    - cron: '17 3 * * 2'   # по вторникам, после сбора базы компаний в понедельник
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Общая очередь со сбором базы: два сбора одновременно не идут
+concurrency:
+  group: update-companies
+  cancel-in-progress: false
+
+jobs:
+  quotes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Собрать кандидатов в цитаты
+        env:
+          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
+        run: python scripts/collect_quotes.py
+      - name: Сохранить изменения
+        run: |
+          git config user.name "finanedly-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/quotes.json
+          if git diff --cached --quiet; then echo "Изменений нет"; exit 0; fi
+          git commit -m "Цитаты: новые кандидаты $(date +%F)"
+          for i in 1 2 3; do
+            if git pull --rebase -X theirs origin main && git push origin HEAD:main; then exit 0; fi
+            echo "Не получилось сохранить, попытка $i из 3 — жду 15 секунд"
+            git rebase --abort 2>/dev/null || true
+            sleep 15
+          done
+          exit 1
