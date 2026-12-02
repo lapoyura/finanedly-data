@@ -168,6 +168,1738 @@
   "name:IHG Hotels & Resorts": {
    "sector": "Туризм и отели",
    "comment": "гостиничная сеть; в Wikidata отрасль указана неверно"
+  },
+  "Q131723": {
+   "status": "no",
+   "comment": "Claude: криптовалюта",
+   "check": "Bitcoin"
+  },
+  "Q18656": {
+   "status": "no",
+   "comment": "Claude: футбольный клуб (решение 02.12: не берём)",
+   "check": "Manchester United F.C."
+  },
+  "Q1422": {
+   "status": "no",
+   "comment": "Claude: футбольный клуб (решение 02.12: не берём)",
+   "check": "Juventus FC"
+  },
+  "Q128446": {
+   "status": "no",
+   "comment": "Claude: футбольный клуб (решение 02.12: не берём)",
+   "check": "FC Porto"
+  },
+  "Q131499": {
+   "status": "no",
+   "comment": "Claude: футбольный клуб (решение 02.12: не берём)",
+   "check": "S.L. Benfica"
+  },
+  "Q242260": {
+   "status": "no",
+   "comment": "Claude: футбольный клуб (решение 02.12: не берём)",
+   "check": "Persepolis F.C."
+  },
+  "Q75729": {
+   "status": "no",
+   "comment": "Claude: футбольный клуб (решение 02.12: не берём)",
+   "check": "Sporting CP"
+  },
+  "Q19593": {
+   "status": "no",
+   "comment": "Claude: футбольный клуб (решение 02.12: не берём)",
+   "check": "Celtic F.C."
+  },
+  "Q16783523": {
+   "status": "no",
+   "comment": "Claude: криптовалюта",
+   "check": "Ethereum"
+  },
+  "Q188822": {
+   "status": "no",
+   "comment": "Claude: международный банк развития",
+   "check": "Asian Development Bank"
+  },
+  "Q180816": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "Dow Jones Industrial Average"
+  },
+  "Q75684": {
+   "status": "no",
+   "comment": "Claude: футбольный клуб (решение 02.12: не берём)",
+   "check": "S.C. Braga"
+  },
+  "Q127955": {
+   "status": "no",
+   "comment": "Claude: аэропорт",
+   "check": "Belgrade Nikola Tesla Airport"
+  },
+  "Q242345": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "S&P 500"
+  },
+  "Q466496": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "FTSE 100 Index"
+  },
+  "Q155718": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "DAX"
+  },
+  "Q211906": {
+   "status": "no",
+   "comment": "Claude: футбольный клуб (решение 02.12: не берём)",
+   "check": "Brøndby IF"
+  },
+  "Q223127": {
+   "status": "ok",
+   "country": "Швейцария",
+   "comment": "Claude: штаб-квартира в Лозанне",
+   "check": "Logitech"
+  },
+  "Q455971": {
+   "status": "no",
+   "comment": "Claude: футбольный клуб (решение 02.12: не берём)",
+   "check": "Esteghlal F.C."
+  },
+  "Q648828": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "CAC 40"
+  },
+  "Q217599": {
+   "status": "ok",
+   "country": "Франция",
+   "sector": "Розничные сети",
+   "comment": "Claude: гипермаркеты, штаб-квартира во Франции",
+   "check": "Carrefour"
+  },
+  "Q34328146": {
+   "status": "no",
+   "comment": "Claude: криптовалюта",
+   "check": "Bitcoin Cash"
+  },
+  "Q333101": {
+   "status": "no",
+   "comment": "Claude: центробанк",
+   "check": "Bank of Japan"
+  },
+  "Q507338": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "Nikkei 225"
+  },
+  "Q842297": {
+   "status": "no",
+   "comment": "Claude: аэропорт",
+   "check": "Shenzhen Bao'an International Airport"
+  },
+  "Q597394": {
+   "status": "no",
+   "comment": "Claude: центробанк",
+   "check": "Swiss National Bank"
+  },
+  "Q821293": {
+   "status": "ok",
+   "comment": "Claude: страна по штаб-квартире (Лондон)",
+   "check": "Rio Tinto"
+  },
+  "Q1852556": {
+   "status": "ok",
+   "comment": "Claude: ок",
+   "check": "Philip Morris International"
+  },
+  "Q407237": {
+   "status": "ok",
+   "sector": "Перевозки и логистика",
+   "comment": "Claude: авиакомпании — как Lufthansa",
+   "check": "Air France-KLM"
+  },
+  "Q367412": {
+   "status": "no",
+   "comment": "Claude: ушла с биржи в 2022",
+   "check": "Razer"
+  },
+  "Q47528658": {
+   "status": "no",
+   "comment": "Claude: криптовалюта",
+   "check": "Tether"
+  },
+  "Q608518": {
+   "status": "ok",
+   "sector": "Недвижимость",
+   "comment": "Claude: ок",
+   "check": "Unibail Rodamco Westfield"
+  },
+  "Q685918": {
+   "status": "no",
+   "comment": "Claude: центробанк",
+   "check": "National Bank of Belgium"
+  },
+  "Q8774": {
+   "status": "ok",
+   "country": "Великобритания",
+   "exchange": "Лондон",
+   "comment": "Claude: штаб-квартира в Лондоне, входит в FTSE 100",
+   "check": "International Airlines"
+  },
+  "Q1045758": {
+   "status": "no",
+   "comment": "Claude: больше не существует: слилась с Raytheon в 2020",
+   "check": "United Technologies"
+  },
+  "Q1074666": {
+   "status": "no",
+   "comment": "Claude: ушла с биржи в 2015",
+   "check": "Chiquita Brands International"
+  },
+  "Q424846": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "Hang Seng Index"
+  },
+  "Q1195543": {
+   "status": "ok",
+   "comment": "Claude: Гонконг",
+   "check": "TVB"
+  },
+  "Q1260606": {
+   "status": "ok",
+   "comment": "Claude: ок",
+   "check": "Estée Lauder Companies"
+  },
+  "Q1974503": {
+   "status": "ok",
+   "sector": "Бизнес-услуги",
+   "comment": "Claude: инспекция и сертификация",
+   "check": "Bureau Veritas"
+  },
+  "Q682759": {
+   "status": "ok",
+   "country": "Великобритания",
+   "comment": "Claude: штаб-квартира в Уокинге (Великобритания), зарегистрирована в Ирландии",
+   "check": "Linde"
+  },
+  "Q74877": {
+   "status": "ok",
+   "sector": "Медиа и стриминг",
+   "comment": "Claude: наружная реклама — как WPP",
+   "check": "JCDecaux"
+  },
+  "Q773924": {
+   "status": "ok",
+   "sector": "Одежда и обувь",
+   "comment": "Claude: спортивные товары",
+   "check": "Yonex"
+  },
+  "Q30504331": {
+   "status": "no",
+   "comment": "Claude: криптовалюта",
+   "check": "IOTA"
+  },
+  "Q938032": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "IBEX 35"
+  },
+  "Q1044059": {
+   "status": "ok",
+   "comment": "Claude: ок",
+   "check": "Carnival"
+  },
+  "Q152517": {
+   "status": "ok",
+   "sector": "Авиация, космос и оборона; Промышленное оборудование",
+   "comment": "Claude: танки и поезда",
+   "check": "Hyundai Rotem"
+  },
+  "Q141644": {
+   "status": "ok",
+   "sector": "Промышленное оборудование",
+   "comment": "Claude: кабели",
+   "check": "Nexans"
+  },
+  "Q796994": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "S&P BSE Sensex"
+  },
+  "Q1203426": {
+   "status": "ok",
+   "sector": "Одежда и обувь",
+   "comment": "Claude: чемоданы и сумки",
+   "check": "Samsonite"
+  },
+  "Q2412906": {
+   "status": "ok",
+   "sector": "Медиа и стриминг",
+   "comment": "Claude: телеканал",
+   "check": "Groupe TF1"
+  },
+  "Q291539": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "AEX index"
+  },
+  "Q528468": {
+   "status": "ok",
+   "comment": "Claude: ок",
+   "check": "Sandoz"
+  },
+  "Q666714": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "Swiss Market Index"
+  },
+  "Q703557": {
+   "status": "ok",
+   "country": "Тайвань",
+   "sector": "Автомобили и автодетали",
+   "comment": "Claude: велосипеды — ближайший сектор",
+   "check": "Giant Bicycles"
+  },
+  "Q152695": {
+   "status": "ok",
+   "sector": "Одежда и обувь",
+   "exchange": "NYSE",
+   "comment": "Claude: спортивные товары; с 2024 торгуется на NYSE",
+   "check": "Amer Sports"
+  },
+  "Q238974": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "TOPIX"
+  },
+  "Q47134419": {
+   "status": "no",
+   "comment": "Claude: криптовалюта",
+   "check": "Tron"
+  },
+  "Q669620": {
+   "status": "ok",
+   "sector": "Бизнес-услуги",
+   "comment": "Claude: инспекция и сертификация",
+   "check": "SGS"
+  },
+  "Q767273": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "OMX Stockholm 30"
+  },
+  "Q1359526": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "OMX Helsinki 25"
+  },
+  "Q2020649": {
+   "status": "no",
+   "comment": "Claude: международный банк развития",
+   "check": "Nordic Investment Bank"
+  },
+  "Q3047407": {
+   "status": "ok",
+   "sector": "Платежи и финтех",
+   "comment": "Claude: подарочные и обеденные карты",
+   "check": "Edenred"
+  },
+  "Q1120899": {
+   "status": "no",
+   "comment": "Claude: ГЭС",
+   "check": "Krasnoyarsk Dam"
+  },
+  "Q174453": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "SSE Composite Index"
+  },
+  "Q293008": {
+   "status": "no",
+   "comment": "Claude: газеты Metro, давно не торгуется",
+   "check": "Metro International"
+  },
+  "Q8073715": {
+   "status": "ok",
+   "sector": "Интернет-сервисы",
+   "comment": "Claude: доставка еды; с 2025 называется Eternal",
+   "check": "Zomato"
+  },
+  "Q137803": {
+   "status": "ok",
+   "sector": "Химия и удобрения",
+   "comment": "Claude: ок",
+   "check": "Sumitomo Chemical"
+  },
+  "Q4653060": {
+   "status": "ok",
+   "country": "Китай",
+   "sector": "Одежда и обувь",
+   "comment": "Claude: Каймановы Острова — только регистрация",
+   "check": "Anta"
+  },
+  "Q672170": {
+   "status": "no",
+   "comment": "Claude: не торгуется на бирже (акции у сотрудников)",
+   "check": "Publix"
+  },
+  "Q1004175": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Groupe Bull"
+  },
+  "Q1157511": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Dai Nippon Printing"
+  },
+  "Q1389807": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "FTSE MIB"
+  },
+  "Q1450805": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Française des jeux"
+  },
+  "Q1992164": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Nilesat"
+  },
+  "Q806678": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Bank of Cyprus"
+  },
+  "Q1023876": {
+   "status": "ok",
+   "comment": "Claude: ок",
+   "check": "CME"
+  },
+  "Q1206060": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Whistler Blackcomb"
+  },
+  "Q1389790": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "FTSE 250 Index"
+  },
+  "Q1546793": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "S&P 100"
+  },
+  "Q29583124": {
+   "status": "no",
+   "comment": "Claude: криптовалюта",
+   "check": "Ethereum Classic"
+  },
+  "Q384302": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "OMX Copenhagen 25"
+  },
+  "Q561968": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "KOSPI"
+  },
+  "Q795831": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "BEL 20"
+  },
+  "Q1224697": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "DigitalGlobe"
+  },
+  "Q23014836": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": ""
+  },
+  "Q633280": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "OBX Index"
+  },
+  "Q1994975": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Ayala"
+  },
+  "Q2044697": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "PSI-20"
+  },
+  "Q2298492": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Vallourec"
+  },
+  "Q2469733": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Bank of Georgia"
+  },
+  "Q3082575": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Kabuki-za"
+  },
+  "Q5509271": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Funko"
+  },
+  "Q740553": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "bpost"
+  },
+  "Q920000": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "SCOR"
+  },
+  "Q1119857": {
+   "status": "ok",
+   "sector": "Банки",
+   "comment": "Claude: ок",
+   "check": "Rosbank"
+  },
+  "Q1889100": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "University of Phoenix"
+  },
+  "Q21233433": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Bumble"
+  },
+  "Q220874": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "State Printing"
+  },
+  "Q2567030": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "PX Index"
+  },
+  "Q517117": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Shimadzu"
+  },
+  "Q583822": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Ignitis"
+  },
+  "Q100804984": {
+   "status": "no",
+   "comment": "Claude: криптовалюта",
+   "check": "Chainlink"
+  },
+  "Q1101230": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Zojirushi"
+  },
+  "Q1533296": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Prosegur"
+  },
+  "Q1742118": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Kingdom"
+  },
+  "Q229764": {
+   "status": "ok",
+   "comment": "Claude: название правильное",
+   "check": "3i"
+  },
+  "Q2722179": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Advantest"
+  },
+  "Q341828": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Ackermans & van Haaren"
+  },
+  "Q356212": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Fossil"
+  },
+  "Q366943": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "MSCI Merval"
+  },
+  "Q608856": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "WIG20"
+  },
+  "Q815266": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Belaruskali"
+  },
+  "Q972966": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Groupe Bruxelles Lambert"
+  },
+  "Q1059709": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Ariston"
+  },
+  "Q120371": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Rapala"
+  },
+  "Q1412968": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "NRJ"
+  },
+  "Q2612238": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Mega Brands"
+  },
+  "Q4687934": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "AerCap"
+  },
+  "Q595622": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "MDAX"
+  },
+  "Q608377": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Bauer Hockey"
+  },
+  "Q672885": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Tyco International"
+  },
+  "Q719628": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Amuse"
+  },
+  "Q895360": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "Índice Bovespa"
+  },
+  "Q902908": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Potash Corporation of Saskatchewan"
+  },
+  "Q10366645": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "Stoxx Europe 600 Index"
+  },
+  "Q1435010": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Luxoft"
+  },
+  "Q1584130": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Syriatel"
+  },
+  "Q1737636": {
+   "status": "ok",
+   "exchange": "Алматы",
+   "comment": "Claude: KASE",
+   "check": "Kcell"
+  },
+  "Q1929466": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "WW International"
+  },
+  "Q1938876": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Stanley Gibbons"
+  },
+  "Q2104551": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Porsche Automobil"
+  },
+  "Q2502048": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "ISEQ 20"
+  },
+  "Q2749168": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Penalty"
+  },
+  "Q2819236": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Ayvens"
+  },
+  "Q319915": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Tarkett"
+  },
+  "Q4318867": {
+   "status": "ok",
+   "comment": "Claude: компания та (Нижнекамскнефтехим)",
+   "check": "Nizhnekamskneftekhim"
+  },
+  "Q499104": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Serco"
+  },
+  "Q55290870": {
+   "status": "no",
+   "comment": "Claude: криптовалюта",
+   "check": "Tezos"
+  },
+  "Q638036": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Arctic Cat"
+  },
+  "Q7268803": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Qualtrics"
+  },
+  "Q750619": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Chugai Pharmaceutical"
+  },
+  "Q7577375": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Spin Master"
+  },
+  "Q779252": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Mondi"
+  },
+  "Q939816": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Movado"
+  },
+  "Q1024301": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "CROBEX"
+  },
+  "Q1052186": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "CeWe"
+  },
+  "Q106239020": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Winner Medical"
+  },
+  "Q12580836": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "CU"
+  },
+  "Q1329524": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "Russell 2000"
+  },
+  "Q1579151": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Itaúsa"
+  },
+  "Q1700871": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Bausch Health"
+  },
+  "Q1754476": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "PSE Composite Index"
+  },
+  "Q18394878": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Canopy Growth"
+  },
+  "Q2204387": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "S&P/ASX 50"
+  },
+  "Q3347694": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Emeis"
+  },
+  "Q477139": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "CAC Next 20"
+  },
+  "Q503065": {
+   "status": "no",
+   "comment": "Claude: биржевой индекс",
+   "check": "S&P/TSX 60"
+  },
+  "Q5647768": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Hanesbrands"
+  },
+  "Q631507": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Arcadis"
+  },
+  "Q944760": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Almirall"
+  },
+  "Q998470": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Reed Elsevier"
+  },
+  "Q1032353": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Canadian Solar"
+  },
+  "Q1046154": {
+   "status": "ok",
+   "sector": "Телеком",
+   "exchange": "Алматы",
+   "comment": "Claude: KASE",
+   "check": "KazakhTelecom"
+  },
+  "Q1100868": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Clevo"
+  },
+  "Q111482806": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Industrie De Nora"
+  },
+  "Q129645": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Sabeco"
+  },
+  "Q142246158": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": ""
+  },
+  "Q1812489": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Odyssey Marine Exploration"
+  },
+  "Q19572998": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Capri"
+  },
+  "Q2090767": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Wallenius Wilhelmsen"
+  },
+  "Q285931": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "GlassBridge Enterprises"
+  },
+  "Q3560575": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Virbac"
+  },
+  "Q4050342": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Sumitomo Forestry"
+  },
+  "Q47488519": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Kakao Games"
+  },
+  "Q5270580": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Dialog"
+  },
+  "Q5378747": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Engro"
+  },
+  "Q830608": {
+   "status": "no",
+   "comment": "Claude: малоизвестная, не входит в индексы (решение 02.12)",
+   "check": "Elekta"
+  },
+  "Q837533": {
+   "status": "ok",
+   "comment": "Claude: Гонконг",
+   "check": "Link REIT"
+  },
+  "Q2306284": {
+   "status": "ok",
+   "comment": "Claude: компания та (СПБ Биржа)",
+   "check": "SPB Exchange - All Markets"
+  },
+  "Q689475": {
+   "status": "ok",
+   "sector": "Бизнес-услуги",
+   "comment": "Claude: образование — ближайший сектор",
+   "check": "Laureate Education"
+  },
+  "Q1339055": {
+   "status": "ok",
+   "sector": "Розничные сети",
+   "comment": "Claude: супермаркеты",
+   "check": "Coles"
+  },
+  "Q344839": {
+   "status": "ok",
+   "sector": "Одежда и обувь",
+   "comment": "Claude: товары для гольфа",
+   "check": "Acushnet"
+  },
+  "Q4426566": {
+   "status": "ok",
+   "comment": "Claude: компания та (Совкомбанк)",
+   "check": "Sovcombank"
+  },
+  "Q1812555": {
+   "status": "ok",
+   "sector": "Промышленное оборудование",
+   "comment": "Claude: мебельные и промышленные компоненты",
+   "check": "Leggett & Platt"
+  },
+  "Q200687": {
+   "status": "ok",
+   "sector": "Перевозки и логистика",
+   "comment": "Claude: поддоны и контейнеры",
+   "check": "Brambles"
+  },
+  "Q4038791": {
+   "status": "ok",
+   "country": "Россия",
+   "exchange": "Мосбиржа",
+   "comment": "Claude: бизнес в России, торгуется на Мосбирже",
+   "check": "Fix Price"
+  },
+  "Q56276186": {
+   "status": "ok",
+   "sector": "Электроника и компьютеры",
+   "comment": "Claude: тренажёры",
+   "check": "Peloton"
+  },
+  "Q5627799": {
+   "status": "ok",
+   "sector": "Бизнес-услуги",
+   "comment": "Claude: налоговые услуги",
+   "check": "H&R Block"
+  },
+  "Q835518": {
+   "status": "ok",
+   "comment": "Claude: компания та (ЭЛ5-Энерго)",
+   "check": "EL5-Energo"
+  },
+  "Q96386259": {
+   "status": "ok",
+   "founded": 2019,
+   "comment": "Claude: выделена из VF Corporation",
+   "check": "Kontoor Brands"
+  },
+  "Q1105518": {
+   "status": "ok",
+   "sector": "Электроника и компьютеры",
+   "comment": "Claude: ок",
+   "check": "Codan"
+  },
+  "Q1667422": {
+   "status": "ok",
+   "comment": "Claude: компания та (МТС-Банк)",
+   "check": "MTS-Bank"
+  },
+  "Q19604577": {
+   "status": "ok",
+   "sector": "Строительство и материалы",
+   "comment": "Claude: матрасы — ближайший сектор",
+   "check": "Tempur Sealy International"
+  },
+  "Q1967957": {
+   "status": "ok",
+   "sector": "Электроэнергетика",
+   "comment": "Claude: ТГК-1 — электростанции",
+   "check": "TGC-1"
+  },
+  "Q3274789": {
+   "status": "ok",
+   "sector": "Перевозки и логистика",
+   "comment": "Claude: платные дороги",
+   "check": "Atlas Arteria"
+  },
+  "Q4040469": {
+   "status": "ok",
+   "exchange": "Мосбиржа",
+   "comment": "Claude: компания та (hh.ru), торгуется на Мосбирже",
+   "check": "HeadHunter"
+  },
+  "Q132559920": {
+   "status": "ok",
+   "founded": 1994,
+   "comment": "Claude: Bank of Georgia; год основания примерный",
+   "check": "Lion Finance"
+  },
+  "Q22026369": {
+   "status": "ok",
+   "sector": "Одежда и обувь",
+   "comment": "Claude: термосы и снаряжение",
+   "check": "YETI"
+  },
+  "Q30635731": {
+   "status": "ok",
+   "exchange": "Cboe",
+   "comment": "Claude: своя биржа Cboe",
+   "check": "Cboe Global Markets"
+  },
+  "Q5038907": {
+   "status": "ok",
+   "name": "Perdoceo Education",
+   "sector": "Бизнес-услуги",
+   "comment": "Claude: образование — ближайший сектор",
+   "check": "Career Education"
+  },
+  "Q5244154": {
+   "status": "ok",
+   "founded": 1931,
+   "comment": "Claude: бывшая Adtalem (DeVry); год основания примерный",
+   "check": "Covista"
+  },
+  "Q7385191": {
+   "status": "ok",
+   "sector": "Медтехника и клиники",
+   "comment": "Claude: дома престарелых",
+   "check": "Ryman Healthcare"
+  },
+  "Q7894082": {
+   "status": "ok",
+   "sector": "Бизнес-услуги",
+   "comment": "Claude: образование — ближайший сектор",
+   "check": "Universal Technical Institute"
+  },
+  "Q113410919": {
+   "status": "ok",
+   "comment": "Claude: компания та (Промомед)",
+   "check": "Promoned"
+  },
+  "Q131361719": {
+   "status": "ok",
+   "sector": "Металлы и добыча",
+   "comment": "Claude: золото; компания та",
+   "check": "Южуралзолото"
+  },
+  "Q2297567": {
+   "status": "ok",
+   "comment": "Claude: компания та (Noventiq, бывший Softline)",
+   "check": "Noventiq"
+  },
+  "Q65066950": {
+   "status": "ok",
+   "founded": 1864,
+   "comment": "Claude: год основания примерный",
+   "check": "CNX Resources"
+  },
+  "Q7119849": {
+   "status": "ok",
+   "founded": 1917,
+   "comment": "Claude: бывшая PNM Resources; год основания примерный",
+   "check": "TXNM Energy"
+  },
+  "Q7276284": {
+   "status": "ok",
+   "sector": "Интернет-сервисы",
+   "comment": "Claude: сайты недвижимости",
+   "check": "REA"
+  },
+  "Q107185599": {
+   "status": "ok",
+   "sector": "Металлы и добыча",
+   "comment": "Claude: золото",
+   "check": "Evolution Mining"
+  },
+  "Q113275222": {
+   "status": "ok",
+   "sector": "Инвестиции и биржи",
+   "founded": 2008,
+   "comment": "Claude: год основания примерный",
+   "check": "ЭсЭфАй"
+  },
+  "Q115281068": {
+   "status": "ok",
+   "exchange": "NYSE",
+   "comment": "Claude: ок",
+   "check": "Acadian Asset Management"
+  },
+  "Q131290796": {
+   "status": "ok",
+   "founded": 2011,
+   "comment": "Claude: ок",
+   "check": "Liberty Energy"
+  },
+  "Q20858163": {
+   "status": "ok",
+   "sector": "Перевозки и логистика",
+   "comment": "Claude: железная дорога",
+   "check": "Norfolk Southern"
+  },
+  "Q27150187": {
+   "status": "ok",
+   "exchange": "NYSE",
+   "comment": "Claude: ок",
+   "check": "Banc of California"
+  },
+  "Q4393241": {
+   "status": "ok",
+   "sector": "Страхование",
+   "comment": "Claude: компания та",
+   "check": "Renaissance Insurance"
+  },
+  "Q5035257": {
+   "status": "no",
+   "comment": "Claude: с 2018 — часть Strategic Education",
+   "check": "Capella Education"
+  },
+  "Q7209022": {
+   "status": "ok",
+   "founded": 1996,
+   "comment": "Claude: ок",
+   "check": "Polar Capital Technology Trust"
+  },
+  "Q7558702": {
+   "status": "no",
+   "comment": "Claude: в базе человек, а не компания (ошибка сопоставления)",
+   "check": "Solomon Lew"
+  },
+  "Q7971893": {
+   "status": "ok",
+   "sector": "Инвестиции и биржи",
+   "comment": "Claude: инвестиционная компания",
+   "check": "Washington H. Soul Pattinson"
+  },
+  "Q7987101": {
+   "status": "ok",
+   "founded": 1972,
+   "comment": "Claude: год основания примерный",
+   "check": "Westamerica Bank"
+  },
+  "Q107176279": {
+   "status": "ok",
+   "sector": "Автомобили и автодетали",
+   "comment": "Claude: автосалоны",
+   "check": "Eagers Automotive"
+  },
+  "Q107261056": {
+   "status": "ok",
+   "country": "Австралия",
+   "sector": "Строительство и материалы",
+   "comment": "Claude: сантехника",
+   "check": "Reliance Worldwide"
+  },
+  "Q109255532": {
+   "status": "ok",
+   "founded": 1946,
+   "exchange": "NASDAQ",
+   "comment": "Claude: год основания примерный",
+   "check": "Phibro Animal Health"
+  },
+  "Q118965549": {
+   "status": "ok",
+   "founded": 1994,
+   "comment": "Claude: ок",
+   "check": "Corporate Travel Management"
+  },
+  "Q118965576": {
+   "status": "ok",
+   "sector": "Бизнес-услуги",
+   "comment": "Claude: обслуживание инфраструктуры",
+   "check": "Ventia"
+  },
+  "Q125181605": {
+   "status": "ok",
+   "comment": "Claude: компания та (Озон Фармацевтика)",
+   "check": "Ozon Pharmaceutica"
+  },
+  "Q125997166": {
+   "status": "ok",
+   "founded": 1956,
+   "comment": "Claude: ок",
+   "check": "Lantheus"
+  },
+  "Q131742884": {
+   "status": "no",
+   "comment": "Claude: в базе человек, а не компания (ошибка сопоставления)",
+   "check": "Richard White"
+  },
+  "Q131831102": {
+   "status": "ok",
+   "founded": 1914,
+   "comment": "Claude: бывшая Viad; год основания примерный",
+   "check": "Pursuit"
+  },
+  "Q132861262": {
+   "status": "ok",
+   "founded": 1976,
+   "comment": "Claude: год основания примерный",
+   "check": "Karman"
+  },
+  "Q138850035": {
+   "status": "ok",
+   "sector": "Строительство и материалы",
+   "founded": 2012,
+   "comment": "Claude: девелопер",
+   "check": "Группа «Самолет»"
+  },
+  "Q139892781": {
+   "status": "ok",
+   "sector": "Программы и облачные сервисы",
+   "founded": 2008,
+   "comment": "Claude: рекламные технологии",
+   "check": "DoubleVerify"
+  },
+  "Q140407863": {
+   "status": "ok",
+   "sector": "Туризм и отели",
+   "founded": 2022,
+   "comment": "Claude: лотереи — ближайший сектор; год основания примерный",
+   "check": "Lottery"
+  },
+  "Q16980616": {
+   "status": "ok",
+   "founded": 1986,
+   "comment": "Claude: ок",
+   "check": "Insperity"
+  },
+  "Q17074010": {
+   "status": "ok",
+   "exchange": "NYSE",
+   "comment": "Claude: ок",
+   "check": "Park National Bank"
+  },
+  "Q22909162": {
+   "status": "ok",
+   "sector": "Медтехника и клиники",
+   "comment": "Claude: дома престарелых",
+   "check": "Summerset"
+  },
+  "Q30283982": {
+   "status": "ok",
+   "exchange": "NASDAQ",
+   "comment": "Claude: ок",
+   "check": "Integra LifeSciences"
+  },
+  "Q33129672": {
+   "status": "ok",
+   "sector": "Бизнес-услуги",
+   "comment": "Claude: образование — ближайший сектор",
+   "check": "Grand Canyon Education"
+  },
+  "Q39046209": {
+   "status": "ok",
+   "founded": 1984,
+   "comment": "Claude: год основания примерный",
+   "check": "Par Pacific"
+  },
+  "Q4056880": {
+   "status": "ok",
+   "sector": "Банки",
+   "comment": "Claude: госинститут развития жилья с банком",
+   "check": "ДОМ.РФ"
+  },
+  "Q4161073": {
+   "status": "ok",
+   "sector": "Программы и облачные сервисы",
+   "comment": "Claude: компания та",
+   "check": "Диасофт"
+  },
+  "Q4420254": {
+   "status": "ok",
+   "sector": "Напитки",
+   "comment": "Claude: водка Beluga, теперь Novabev",
+   "check": "Beluga"
+  },
+  "Q6772994": {
+   "status": "ok",
+   "founded": 1984,
+   "comment": "Claude: ок",
+   "check": "Marriott Vacations Worldwide"
+  },
+  "Q7538893": {
+   "status": "no",
+   "comment": "Claude: ушла с биржи в 2023",
+   "check": "Slater and Gordon"
+  },
+  "Q7820365": {
+   "status": "ok",
+   "exchange": "NYSE",
+   "comment": "Claude: ок",
+   "check": "Tompkins Financial"
+  },
+  "Q85755821": {
+   "status": "ok",
+   "sector": "Платежи и финтех",
+   "founded": 2016,
+   "comment": "Claude: ок",
+   "check": "Dave.com"
+  },
+  "Q106240682": {
+   "status": "ok",
+   "sector": "Инвестиции и биржи",
+   "founded": 1928,
+   "comment": "Claude: ок",
+   "check": "Australian Foundation Investment"
+  },
+  "Q106241909": {
+   "status": "ok",
+   "founded": 2009,
+   "comment": "Claude: ок",
+   "check": "Starwood Property Trust"
+  },
+  "Q106295136": {
+   "status": "ok",
+   "founded": 2009,
+   "comment": "Claude: ок",
+   "check": "eXp World"
+  },
+  "Q106295182": {
+   "status": "ok",
+   "founded": 2018,
+   "comment": "Claude: ок",
+   "check": "Envista"
+  },
+  "Q106301317": {
+   "status": "ok",
+   "founded": 1993,
+   "comment": "Claude: год основания примерный",
+   "check": "TG Therapeutics"
+  },
+  "Q106301506": {
+   "status": "ok",
+   "founded": 2016,
+   "comment": "Claude: ок",
+   "check": "Charter Hall Long WALE REIT"
+  },
+  "Q107095686": {
+   "status": "ok",
+   "sector": "Металлы и добыча",
+   "founded": 2011,
+   "comment": "Claude: уран",
+   "check": "NexGen Energy"
+  },
+  "Q109625713": {
+   "status": "ok",
+   "country": "Австралия",
+   "founded": 1998,
+   "comment": "Claude: ок",
+   "check": "BWP TRUST"
+  },
+  "Q109625715": {
+   "status": "ok",
+   "sector": "Металлы и добыча",
+   "founded": 2006,
+   "comment": "Claude: железная руда; год основания примерный",
+   "check": "CHAMPION IRON LIMITED"
+  },
+  "Q109625717": {
+   "status": "ok",
+   "founded": 2012,
+   "comment": "Claude: год основания примерный",
+   "check": "CENTURIA INDUSTRIAL REIT"
+  },
+  "Q109625720": {
+   "status": "ok",
+   "founded": 1995,
+   "comment": "Claude: год основания примерный",
+   "check": "CHARTER HALL RETAIL REIT"
+  },
+  "Q109625724": {
+   "status": "ok",
+   "sector": "Металлы и добыча",
+   "founded": 2020,
+   "comment": "Claude: роялти с месторождений",
+   "check": "DETERRA ROYALTIES LIMITED"
+  },
+  "Q109625733": {
+   "status": "ok",
+   "sector": "Инвестиции и биржи",
+   "founded": 2007,
+   "comment": "Claude: инвестиционная платформа",
+   "check": "HUB24 LIMITED"
+  },
+  "Q109625734": {
+   "status": "ok",
+   "sector": "Металлы и добыча",
+   "founded": 2000,
+   "comment": "Claude: литий и никель",
+   "check": "IGO LIMITED"
+  },
+  "Q109625740": {
+   "status": "ok",
+   "sector": "Металлы и добыча",
+   "founded": 2006,
+   "comment": "Claude: литий; год основания примерный",
+   "check": "LIONTOWN RESOURCES LIMITED"
+  },
+  "Q109625743": {
+   "status": "ok",
+   "sector": "Металлы и добыча",
+   "founded": 2007,
+   "comment": "Claude: никель; год основания примерный",
+   "check": "NICKEL MINES LIMITED"
+  },
+  "Q109625745": {
+   "status": "ok",
+   "sector": "Инвестиции и биржи",
+   "founded": 1999,
+   "comment": "Claude: инвестиционная платформа",
+   "check": "NETWEALTH GROUP LIMITED"
+  },
+  "Q109625746": {
+   "status": "ok",
+   "sector": "Упаковка и бумага",
+   "founded": 2013,
+   "comment": "Claude: ок",
+   "check": "ORORA LIMITED"
+  },
+  "Q109625750": {
+   "status": "ok",
+   "sector": "Медтехника и клиники",
+   "founded": 1983,
+   "comment": "Claude: ок",
+   "check": "PRO MEDICUS LIMITED"
+  },
+  "Q109625755": {
+   "status": "ok",
+   "sector": "Программы и облачные сервисы",
+   "founded": 2010,
+   "comment": "Claude: сделки с недвижимостью онлайн",
+   "check": "PEXA GROUP LIMITED"
+  },
+  "Q109625758": {
+   "status": "ok",
+   "sector": "Страхование",
+   "founded": 1996,
+   "comment": "Claude: ок",
+   "check": "STEADFAST GROUP LIMITED"
+  },
+  "Q109625759": {
+   "status": "ok",
+   "sector": "Металлы и добыча",
+   "founded": 2003,
+   "comment": "Claude: медь; год основания примерный",
+   "check": "Sandfire Resources"
+  },
+  "Q109625764": {
+   "status": "ok",
+   "country": "Зимбабве",
+   "sector": "Металлы и добыча",
+   "founded": 1998,
+   "comment": "Claude: платина; год основания примерный",
+   "check": "Zimplats"
+  },
+  "Q109626917": {
+   "status": "ok",
+   "sector": "Металлы и добыча",
+   "founded": 1969,
+   "comment": "Claude: золото; год основания примерный",
+   "check": "ALKANE RESOURCES LIMITED"
+  },
+  "Q109626930": {
+   "status": "ok",
+   "sector": "Страхование",
+   "founded": 1985,
+   "comment": "Claude: страховой брокер",
+   "check": "AUB GROUP LIMITED"
+  },
+  "Q109626939": {
+   "status": "ok",
+   "sector": "Металлы и добыча",
+   "founded": 2017,
+   "comment": "Claude: золото; год основания примерный",
+   "check": "BELLEVUE GOLD LIMITED"
+  },
+  "Q109626962": {
+   "status": "ok",
+   "sector": "Металлы и добыча",
+   "founded": 2006,
+   "comment": "Claude: золото; год основания примерный",
+   "check": "CAPRICORN METALS LTD"
+  },
+  "Q109626972": {
+   "status": "ok",
+   "sector": "Перевозки и логистика",
+   "founded": 2020,
+   "comment": "Claude: угольный терминал",
+   "check": "DALRYMPLE BAY INFRASTRUCTURE LIMITED"
+  },
+  "Q109626980": {
+   "status": "ok",
+   "sector": "Металлы и добыча",
+   "founded": 1985,
+   "comment": "Claude: уран; год основания примерный",
+   "check": "DEEP YELLOW LIMITED"
+  },
+  "Q109626988": {
+   "status": "ok",
+   "sector": "Металлы и добыча",
+   "founded": 1996,
+   "comment": "Claude: золото; год основания примерный",
+   "check": "EMERALD RESOURCES NL"
+  },
+  "Q109627003": {
+   "status": "ok",
+   "sector": "Металлы и добыча",
+   "founded": 2002,
+   "comment": "Claude: золото; год основания примерный",
+   "check": "Genesis Minerals"
+  },
+  "Q109627023": {
+   "status": "ok",
+   "sector": "Промышленное оборудование",
+   "founded": 1980,
+   "comment": "Claude: оборудование для бурения",
+   "check": "IMDEX LIMITED"
+  },
+  "Q109627041": {
+   "status": "ok",
+   "sector": "Инвестиции и биржи",
+   "founded": 2018,
+   "comment": "Claude: инвестфонд",
+   "check": "L1 LONG SHORT FUND LIMITED"
+  },
+  "Q109627047": {
+   "status": "ok",
+   "sector": "Инвестиции и биржи",
+   "founded": 2006,
+   "comment": "Claude: инвестфонд",
+   "check": "MFF CAPITAL INVESTMENTS LIMITED"
+  },
+  "Q109627054": {
+   "status": "ok",
+   "sector": "Строительство и материалы",
+   "founded": 1972,
+   "comment": "Claude: ок",
+   "check": "MONADELPHOUS GROUP LIMITED"
+  },
+  "Q109627059": {
+   "status": "ok",
+   "sector": "Инвестиции и биржи",
+   "founded": 2017,
+   "comment": "Claude: инвестфонд",
+   "check": "METRICS MASTER INCOME TRUST"
+  },
+  "Q109627082": {
+   "status": "ok",
+   "sector": "Металлы и добыча",
+   "founded": 2007,
+   "comment": "Claude: золото; год основания примерный",
+   "check": "PREDICTIVE DISCOVERY LIMITED"
+  },
+  "Q109627098": {
+   "status": "ok",
+   "sector": "Металлы и добыча",
+   "founded": 1987,
+   "comment": "Claude: услуги для горных компаний",
+   "check": "PERENTI GLOBAL LIMITED"
+  },
+  "Q109627115": {
+   "status": "ok",
+   "sector": "Металлы и добыча",
+   "founded": 1979,
+   "comment": "Claude: золото; год основания примерный",
+   "check": "RAMELIUS RESOURCES LIMITED"
+  },
+  "Q109627134": {
+   "status": "ok",
+   "sector": "Биотехнологии",
+   "founded": 2015,
+   "comment": "Claude: ок",
+   "check": "TELIX PHARMACEUTICALS LIMITED"
+  },
+  "Q109627136": {
+   "status": "ok",
+   "sector": "Телеком",
+   "founded": 2020,
+   "comment": "Claude: ок",
+   "check": "TUAS LIMITED"
+  },
+  "Q109627146": {
+   "status": "ok",
+   "sector": "Металлы и добыча",
+   "founded": 2006,
+   "comment": "Claude: золото; год основания примерный",
+   "check": "WEST AFRICAN RESOURCES LIMITED"
+  },
+  "Q109627147": {
+   "status": "ok",
+   "sector": "Инвестиции и биржи",
+   "founded": 1999,
+   "comment": "Claude: инвестфонд",
+   "check": "WAM CAPITAL LIMITED"
+  },
+  "Q109627153": {
+   "status": "ok",
+   "sector": "Инвестиции и биржи",
+   "founded": 2016,
+   "comment": "Claude: инвестфонд",
+   "check": "WAM LEADERS LIMITED"
+  },
+  "Q110220617": {
+   "status": "ok",
+   "sector": "Промышленное оборудование",
+   "founded": 1850,
+   "comment": "Claude: ок",
+   "check": "Matthews International"
+  },
+  "Q111384689": {
+   "status": "ok",
+   "founded": 1961,
+   "comment": "Claude: год основания примерный",
+   "check": "Argan"
+  },
+  "Q111384774": {
+   "status": "ok",
+   "founded": 2011,
+   "comment": "Claude: ок",
+   "check": "Cactus"
+  },
+  "Q111387671": {
+   "status": "ok",
+   "sector": "Бизнес-услуги",
+   "founded": 2018,
+   "comment": "Claude: сервисные контракты для дома",
+   "check": "Frontdoor"
+  },
+  "Q111387847": {
+   "status": "ok",
+   "founded": 1972,
+   "comment": "Claude: ок",
+   "check": "Gibraltar Industries"
+  },
+  "Q122947676": {
+   "status": "ok",
+   "founded": 2023,
+   "comment": "Claude: выделена из Aramark",
+   "check": "Vestis"
+  },
+  "Q124665205": {
+   "status": "ok",
+   "founded": 2016,
+   "comment": "Claude: ок",
+   "check": "Krystal Biotech"
+  },
+  "Q124724566": {
+   "status": "ok",
+   "founded": 2000,
+   "comment": "Claude: год основания примерный",
+   "check": "Employers"
+  },
+  "Q136565240": {
+   "status": "ok",
+   "founded": 2017,
+   "comment": "Claude: ок",
+   "check": "Simply Good"
+  },
+  "Q137915779": {
+   "status": "ok",
+   "founded": 2016,
+   "comment": "Claude: ок",
+   "check": "Warrior Met Coal"
+  },
+  "Q140056169": {
+   "status": "ok",
+   "founded": 2004,
+   "comment": "Claude: ок",
+   "check": "Liquidia"
+  },
+  "Q140175408": {
+   "status": "ok",
+   "founded": 2016,
+   "comment": "Claude: Centennial Resource Development; год основания примерный",
+   "check": "Permian Resources"
+  },
+  "Q30260263": {
+   "status": "ok",
+   "name": "ADMA Biologics",
+   "founded": 2004,
+   "comment": "Claude: ок",
+   "check": "ADMA Biologics (United States)"
+  },
+  "Q30298277": {
+   "status": "ok",
+   "founded": 2005,
+   "comment": "Claude: ок",
+   "check": "Mirion Technologies"
+  },
+  "Q56612564": {
+   "status": "ok",
+   "name": "Electro Optic Systems",
+   "sector": "Авиация, космос и оборона",
+   "comment": "Claude: ок",
+   "check": "Electro Optic Systems Pty"
   }
  }
 }
