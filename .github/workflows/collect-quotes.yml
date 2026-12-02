@@ -1,15 +1,11 @@
-name: Собрать цитаты
+name: quotes
 
 on:
-  schedule:
-    - cron: '17 3 * * 2'   # по вторникам, после сбора базы компаний в понедельник
   workflow_dispatch:
 
 permissions:
   contents: write
 
-# Своя очередь: в общей очереди GitHub держит только один ожидающий запуск и отменял сбор цитат,
-# если следом ставили сбор базы. Конфликт при сохранении решается повторной попыткой ниже.
 concurrency:
   group: collect-quotes
   cancel-in-progress: false
@@ -23,20 +19,19 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Собрать кандидатов в цитаты
+      - name: build
         env:
           SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
         run: python scripts/collect_quotes.py
-      - name: Сохранить изменения
+      - name: commit
         run: |
-          git config user.name "finanedly-bot"
+          git config user.name "bot"
           git config user.email "actions@users.noreply.github.com"
           git add data/quotes.json
-          if git diff --cached --quiet; then echo "Изменений нет"; exit 0; fi
-          git commit -m "Цитаты: новые кандидаты $(date +%F)"
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "quotes $(date +%F)"
           for i in 1 2 3; do
             if git pull --rebase -X theirs origin main && git push origin HEAD:main; then exit 0; fi
-            echo "Не получилось сохранить, попытка $i из 3 — жду 15 секунд"
             git rebase --abort 2>/dev/null || true
             sleep 15
           done
