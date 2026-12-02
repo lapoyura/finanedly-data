@@ -1,42 +1,20 @@
 #!/usr/bin/env python3
-"""
-finanedly · еженедельное обновление базы компаний.
-
-Источники:
-  • Wikidata (CC0) — компании с биржевым листингом: страна, отрасль, год основания,
-    биржа и тикер, основатели, CEO, штаб-квартира, названия, известность.
-  • SEC EDGAR (бесплатно, без ключа) — выручка и прибыль компаний из США.
-    Включается, если задана переменная окружения SEC_CONTACT (ваш e-mail).
-  • data/overrides.json — ручные правки автора (статус ok/no и верные значения).
-
-Результат:
-  data/companies.json — полная база
-  data/game.json      — облегчённая база для игр
-  data/review.json    — компании, которые не прошли проверку (на ручной разбор)
-  data/changes.md     — что изменилось с прошлого запуска
-
-Только стандартная библиотека Python 3.9+, ничего устанавливать не нужно.
-"""
 import json, os, re, sys, time, datetime, urllib.request, urllib.parse
 from collections import defaultdict
 
-# ---------------- Настройки ----------------
-MIN_SITELINKS = int(os.environ.get("MIN_SITELINKS", "10"))  # минимум статей в Википедиях
-BATCH = 250                                                   # компаний в одном запросе
+MIN_SITELINKS = int(os.environ.get("MIN_SITELINKS", "10"))
+BATCH = 250
 WIKIDATA_URL = "https://query.wikidata.org/sparql"
-USER_AGENT = "finanedly-data/1.0 (https://finanedly.com; " + os.environ.get("SEC_CONTACT", "contact not set") + ")"
+USER_AGENT = "finandly/1.0 (https://finandly.com; " + os.environ.get("SEC_CONTACT", "contact not set") + ")"
 SEC_CONTACT = os.environ.get("SEC_CONTACT", "").strip()
 OUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
-CAP_FRESH_DAYS = 365   # капитализация старше года в игре не показывается
-EMP_OLD_DAYS = 730     # число сотрудников старше двух лет помечается как устаревшее
-ECB_URL = "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"  # курсы ЕЦБ, бесплатно, можно публиковать
-YEAR_SPREAD_OK = 10  # годы основания расходятся сильнее — компания попадает в список «проверить год» в changes.md
+CAP_FRESH_DAYS = 365
+EMP_OLD_DAYS = 730
+ECB_URL = "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+YEAR_SPREAD_OK = 10
 
-# Уровни сложности по числу языковых версий статьи в Википедии
 LEVELS = [(80, "лёгкий"), (40, "средний"), (20, "сложный"), (0, "эксперт")]
 
-# ---------------- Биржи ----------------
-# Английское название в Wikidata → как показываем в игре
 EXCHANGES = {
     "new york stock exchange": "NYSE", "nyse american": "NYSE", "nyse arca": "NYSE",
     "nasdaq": "NASDAQ", "nasdaq stock market": "NASDAQ", "nasdaq global select market": "NASDAQ",
@@ -59,7 +37,6 @@ EXCHANGES = {
     "bolsa mexicana de valores": "Мехико", "saudi exchange": "Эр-Рияд", "tadawul": "Эр-Рияд",
     "stock exchange of thailand": "Бангкок", "indonesia stock exchange": "Джакарта",
     "bursa malaysia": "Куала-Лумпур", "new zealand exchange": "Окленд",
-    # варианты названий, найденные в review.json 27.11
     "korean stock exchange": "Сеул", "kosdaq": "Сеул", "nasdaq helsinki ltd": "Хельсинки",
     "italian stock exchange": "Милан", "stock exchange in milano": "Милан", "nasdaq copenhagen a/s": "Копенгаген",
     "nasdaq stockholm ab": "Стокгольм", "omx ab": "Стокгольм", "são paulo stock exchange": "Сан-Паулу",
@@ -77,19 +54,14 @@ EXCHANGES = {
     "bulgarian stock exchange": "София", "iex market": "NYSE", "london stock exchange - aim mtf": "Лондон",
     "luxembourg stock exchange": "Люксембург",
 }
-# Общие названия площадок, у которых биржа зависит от страны компании
 EXCHANGE_BY_COUNTRY = {
     "euronext": {"Q55": "Амстердам", "Q142": "Париж", "Q31": "Брюссель", "Q45": "Лиссабон", "Q27": "Дублин",
                  "Q20": "Осло", "Q38": "Милан", "_": "Париж"},
     "nasdaq nordic": {"Q34": "Стокгольм", "Q33": "Хельсинки", "Q35": "Копенгаген", "Q189": "Исландия", "_": "Стокгольм"},
 }
-# Внебиржевой рынок США: не основная биржа. Если других бирж нет — биржа берётся по стране компании.
 OTC = {"otc markets group", "otc markets", "otc pink", "otcqx", "otc bulletin board"}
-# Криптобиржи: листинг на них — признак криптовалюты, а не компании
 CRYPTO_EXCHANGES = {"binance", "coinbase", "kucoin exchange", "kucoin", "etoro", "kraken", "bitfinex", "okx",
                     "huobi", "bybit", "gate.io", "bitstamp", "gemini"}
-# Страна каждой биржи (Q-id Wikidata) — чтобы основной считалась биржа родной страны компании,
-# а не депозитарные расписки в США (иначе Toyota попадает на NYSE, Samsung — в Лондон).
 EXCHANGE_COUNTRY = {
     "NYSE": "Q30", "NASDAQ": "Q30", "Токио": "Q17", "Франкфурт": "Q183", "Лондон": "Q145", "Париж": "Q142",
     "Амстердам": "Q55", "Брюссель": "Q31", "Лиссабон": "Q45", "Дублин": "Q27", "Милан": "Q38",
@@ -104,7 +76,6 @@ EXCHANGE_COUNTRY = {
     "Ташкент": "Q265", "Берлин": "Q183", "Дубай": "Q878", "Сантьяго": "Q298", "София": "Q219",
     "Люксембург": "Q32", "Исландия": "Q189",
 }
-# Главная биржа страны — для компаний, у которых в Wikidata есть только OTC
 COUNTRY_HOME_EXCHANGE = {
     "Q145": "Лондон", "Q17": "Токио", "Q183": "Франкфурт", "Q142": "Париж", "Q55": "Амстердам", "Q31": "Брюссель",
     "Q45": "Лиссабон", "Q27": "Дублин", "Q38": "Милан", "Q148": "Гонконг", "Q884": "Сеул", "Q39": "Цюрих",
@@ -115,16 +86,12 @@ COUNTRY_HOME_EXCHANGE = {
     "Q252": "Джакарта", "Q833": "Куала-Лумпур", "Q664": "Окленд", "Q928": "Манила", "Q41": "Афины",
     "Q213": "Прага", "Q28": "Будапешт", "Q218": "Бухарест", "Q79": "Каир", "Q32": "Люксембург",
 }
-# Офшорные юрисдикции: если у компании есть и «настоящая» страна, офшор не учитываем
-OFFSHORE = {"Q5785", "Q25305", "Q23635", "Q781", "Q785", "Q25230", "Q9676"}  # Кайманы, БВО, Бермуды, Антигуа, Джерси, Гернси, Мэн
-# Если родной биржи нет (или их несколько) — какую считать основной
+OFFSHORE = {"Q5785", "Q25305", "Q23635", "Q781", "Q785", "Q25230", "Q9676"}
 EXCHANGE_PRIORITY = ["NYSE", "NASDAQ", "Токио", "Лондон", "Франкфурт", "Париж", "Гонконг", "Шанхай",
                      "Шэньчжэнь", "Сеул", "Цюрих", "Амстердам", "Торонто", "Мосбиржа",
                      "Мумбаи (NSE)", "Мумбаи (BSE)", "Алматы", "Астана"]
 US_EXCHANGES = {"NYSE", "NASDAQ"}
 
-# ---------------- Секторы (утверждены 27.11) ----------------
-# (сектор, короткое название для плашек «Классики», группа — одна группа даёт жёлтый)
 SECTORS = [
     ("Программы и облачные сервисы", "Софт и облака", "Технологии"),
     ("Интернет-сервисы", "Интернет", "Технологии"),
@@ -148,12 +115,12 @@ SECTORS = [
     ("Авиация, космос и оборона", "Авиакосмос", "Промышленность"),
     ("Промышленное оборудование", "Оборудование", "Промышленность"),
     ("Строительство и материалы", "Строительство", "Промышленность"),
-    ("Бизнес-услуги", "Услуги", "Промышленность"),            # добавлен 01.12
+    ("Бизнес-услуги", "Услуги", "Промышленность"),
     ("Нефть и газ", "Нефть и газ", "Энергетика и сырьё"),
     ("Электроэнергетика", "Электроэнергия", "Энергетика и сырьё"),
     ("Металлы и добыча", "Металлы", "Энергетика и сырьё"),
     ("Химия и удобрения", "Химия", "Энергетика и сырьё"),
-    ("Упаковка и бумага", "Упаковка", "Энергетика и сырьё"),  # добавлен 01.12
+    ("Упаковка и бумага", "Упаковка", "Энергетика и сырьё"),
     ("Банки", "Банки", "Финансы"),
     ("Платежи и финтех", "Платежи", "Финансы"),
     ("Страхование", "Страхование", "Финансы"),
@@ -165,10 +132,6 @@ SECTORS = [
 ]
 SECTOR_INFO = {s: {"short": sh, "group": g} for s, sh, g in SECTORS}
 
-# Отрасли Wikidata (английские названия) → наши секторы.
-# Ищем целые слова: «oil» не найдётся внутри «toiletries». Слово со * на конце — начало слова
-# («biotechnolog*» найдёт biotechnology). Порядок важен: каждая отрасль голосует за первое совпадение,
-# поэтому узкие правила стоят выше общих, а самые общие слова — в конце, с наименьшим приоритетом.
 SECTOR_RULES = [
     ("Табак", ["tobacco", "cigarette", "cigar"]),
     ("Видеоигры", ["online game", "video game", "video game developer", "video game publisher", "esports", "game console"]),
@@ -205,7 +168,6 @@ SECTOR_RULES = [
     ("Упаковка и бумага", ["packaging", "product packaging", "pulp and paper", "paper", "pulp", "paperboard", "corrugated", "forestry", "forest product", "wood industry", "timber", "glass container", "metal container", "paper container"]),
     ("Строительство и материалы", ["house-building", "construction", "building material", "cement", "civil engineering", "glass", "homebuilding", "infrastructure", "construction industry"]),
     ("Бизнес-услуги", ["professional service", "professional services industry", "employment", "employment agency", "staffing", "recruitment", "human resource*", "temporary work", "facility management", "facility service", "security service", "private security", "security company", "cash-in-transit", "management consulting", "consulting", "market research", "outsourcing", "business process outsourcing", "waste management", "recycling", "testing", "inspection", "certification", "pest control", "uniform", "business service", "corporate service", "auction", "funeral", "private prison", "marketing", "office supply"]),
-    # --- самые общие слова: голосуют, но проигрывают любому узкому правилу при равенстве ---
     ("Банки", ["financial services", "finance", "financial"]),
     ("Нефть и газ", ["energy", "energy industry"]),
     ("Программы и облачные сервисы", ["technology", "computer", "high tech*"]),
@@ -221,9 +183,6 @@ def _pattern(key):
 SECTOR_RE = [(sector, re.compile("|".join(_pattern(k) for k in keys))) for sector, keys in SECTOR_RULES]
 assert all(s in SECTOR_INFO for s, _ in SECTOR_RULES), "В SECTOR_RULES есть сектор, которого нет в SECTORS"
 
-# ---------------- Фильтр «не компания» ----------------
-# Если в Wikidata объект — электростанция, фонд, индекс, клуб и т. п., он не идёт в игру сразу,
-# а попадает на проверку с пометкой «возможно, не компания» (решение автора 27.11).
 NOT_COMPANY = re.compile("|".join(_pattern(k) for k in [
     "power station", "power plant", "hydroelectric power station", "dam", "exchange-traded fund",
     "mutual fund", "investment fund", "closed-end fund", "index fund", "stock market index", "unit trust",
@@ -232,7 +191,6 @@ NOT_COMPANY = re.compile("|".join(_pattern(k) for k in [
     "multilateral development bank", "development bank", "international financial institution",
 ]))
 
-# ---------------- Wikidata ----------------
 def sparql(query, retries=4):
     data = urllib.parse.urlencode({"query": query, "format": "json"}).encode()
     for attempt in range(retries):
@@ -252,7 +210,6 @@ def qid(uri): return uri.rsplit("/", 1)[-1]
 def val(b, k): return b[k]["value"] if k in b else None
 
 def fetch_listed():
-    """Компании с действующим биржевым листингом и известностью от MIN_SITELINKS."""
     q = f"""
     SELECT ?item ?exchange ?exchangeLabel ?ticker ?links WHERE {{
       ?item p:P414 ?st . ?st ps:P414 ?exchange .
@@ -277,7 +234,6 @@ def fetch_sitelinks(ids):
     return {qid(val(b, "item")): int(val(b, "links")) for b in sparql(q)}
 
 def fetch_prop(ids, prop, lang="ru,mul,en", literal=False):
-    """item -> список (qid значения, подпись) для свойства prop."""
     out = defaultdict(list)
     for i in range(0, len(ids), BATCH):
         chunk = ids[i:i + BATCH]
@@ -294,7 +250,6 @@ def fetch_prop(ids, prop, lang="ru,mul,en", literal=False):
     return out
 
 def fetch_quantity(ids, prop, with_unit=False):
-    """item -> список (число, дата или None, валюта-QID или None) для количественного свойства (P2226, P1128)."""
     out = defaultdict(list)
     for i in range(0, len(ids), BATCH):
         chunk = ids[i:i + BATCH]
@@ -313,7 +268,6 @@ def fetch_quantity(ids, prop, with_unit=False):
     return out
 
 def fetch_ecb_rates():
-    """Курсы ЕЦБ: код валюты → сколько её за 1 евро. При ошибке — пустой словарь (капитализация не пересчитается)."""
     try:
         req = urllib.request.Request(ECB_URL, headers={"User-Agent": USER_AGENT})
         with urllib.request.urlopen(req, timeout=60) as r:
@@ -326,7 +280,6 @@ def fetch_ecb_rates():
         return {}
 
 def latest(values):
-    """Самое свежее значение с датой; если дат нет ни у одного — (последнее значение, None)."""
     dated = [v for v in values if v[1]]
     if dated: return max(dated, key=lambda v: v[1])
     return values[-1] if values else None
@@ -336,7 +289,6 @@ def days_since(d):
     except Exception: return None
 
 def fetch_names(ids):
-    """Названия и синонимы на русском и английском."""
     out = defaultdict(lambda: {"ru": None, "en": None, "mul": None, "alt": set()})
     for i in range(0, len(ids), BATCH):
         chunk = ids[i:i + BATCH]
@@ -350,10 +302,7 @@ def fetch_names(ids):
         time.sleep(1)
     return out
 
-# ---------------- Нормализация ----------------
 def sector_votes(industry_labels):
-    """Каждая отрасль компании голосует за первый подходящий сектор.
-    Возвращает список (сектор, голосов) от победителя вниз; при равенстве выше тот, что выше в SECTOR_RULES."""
     votes = {}
     for l in (re.split(r",?\s+except\b", x.lower())[0] for x in industry_labels if x):
         for rank, (sector, rx) in enumerate(SECTOR_RE):
@@ -368,8 +317,6 @@ def map_sector(industry_labels):
     return v[0][0] if v else None
 
 def map_exchange(listings, home_country=None):
-    """Основная биржа: сначала биржа страны компании, потом по EXCHANGE_PRIORITY.
-    Возвращает (биржа, тикер, известна ли биржа, заметка)."""
     named, otc = [], []
     for l in listings:
         raw = l["exchange_en"].lower()
@@ -404,7 +351,6 @@ LEGAL_SUFFIXES = [", Inc.", " Inc.", ", Inc", " Inc", " Incorporated", " Corpora
     " AG", " SE", " S.A.", " SA", " N.V.", " NV", " S.p.A.", " SpA", " GmbH", " Holdings", " Holding", " Group", " Co."]
 
 def short_name(name):
-    """Apple Inc. → Apple, Tesla, Inc. → Tesla. Полное название уходит в синонимы."""
     s = name.strip()
     changed = True
     while changed:
@@ -418,16 +364,12 @@ def short_name(name):
         s = s[4:]
     return s
 
-# Короткие названия известных компаний (решение автора 01.12): «Toyota Motor» → «Toyota».
-# Только для известных (статей в Википедиях не меньше KNOWN_LINKS) и только если короткое имя не занято
-# другой компанией (Yamaha Motor остаётся: есть Yamaha). Полное название остаётся в синонимах для поиска.
 KNOWN_LINKS = 60
 GENERIC_TAILS = [" Motor Company", " Motor Corporation", " Motor Co.", " Motor", " Companies", " Company",
                  " Group", " Holdings", " Holding", " Corporation", " Corp.", " Corp", " International", " Incorporated"]
 GENERIC_WORDS = {"general", "american", "united", "national", "first", "royal", "china", "japan", "international",
                  "global", "world", "new", "great", "central", "standard", "universal", "public", "state", "bank"}
 SHORT_NAMES = {"Walt Disney": "Disney", "International Business Machines": "IBM"}
-
 
 def known_short(name):
     if name in SHORT_NAMES:
@@ -436,12 +378,10 @@ def known_short(name):
     for t in GENERIC_TAILS:
         if s.endswith(t) and len(s) - len(t) >= 3:
             cut = s[: -len(t)].rstrip(" ,&")
-            # «General Motors», «American Express»: остаток — общее слово, не сокращаем
             if cut.lower() not in GENERIC_WORDS:
                 s = cut
             break
     return s
-
 
 def year_of(s):
     try: return int(s[:5].lstrip("+")) if s.startswith(("+", "-")) else int(s[:4])
@@ -451,14 +391,6 @@ def level_of(links):
     for threshold, name in LEVELS:
         if links >= threshold: return name
 
-# ---------------- Ручные правки (data/overrides.json) ----------------
-# Формат: {"companies": {"Q312": {"check": "Apple", "status": "ok", "sector": "Электроника и компьютеры; Видеоигры",
-#          "country": "США", "founded": 1976, "exchange": "NASDAQ", "name": "Apple", "comment": "…"}}}
-#   status "no"  — компания убирается из базы;
-#   status "ok"  — компания идёт в игру, даже если у неё были замечания;
-#   остальные поля заменяют данные Wikidata. sector — один или два сектора через «;».
-#   check — название, по которому сверяется ID: если не совпало, правка НЕ применяется (защита от опечатки в ID).
-#   include: true — добавить компанию, даже если в Wikidata у неё не указана биржа (тогда укажите exchange).
 def load_overrides():
     path = os.path.join(OUT_DIR, "overrides.json")
     if not os.path.exists(path): return {}
@@ -466,8 +398,6 @@ def load_overrides():
     return {k: v for k, v in data.get("companies", {}).items() if not k.startswith("_")}
 
 def resolve_name_overrides(overrides, ids, names):
-    """Ключ вида «name:Enel» — правка по названию, если ID неизвестен. Применяется, только если название
-    однозначно (ровно одна компания с таким названием или английской подписью)."""
     by = defaultdict(list)
     for i in ids:
         nm = names[i]
@@ -490,11 +420,10 @@ def check_matches(check, rec, nm):
     names = [rec.get("name"), nm.get("en"), nm.get("ru")] + list(nm.get("alt", []))
     return any(n and (c in n.casefold() or n.casefold() in c) for n in names)
 
-# ---------------- SEC EDGAR ----------------
 REVENUE_TAGS = ["Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax", "SalesRevenueNet"]
 
 def sec_get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": f"finanedly-data {SEC_CONTACT}"})
+    req = urllib.request.Request(url, headers={"User-Agent": f"finandly {SEC_CONTACT}"})
     with urllib.request.urlopen(req, timeout=60) as r:
         return json.load(r)
 
@@ -509,7 +438,6 @@ def latest_annual(facts, tags):
     return best
 
 def fetch_sec_exchanges():
-    """Тикер → биржа (NYSE / NASDAQ) из официального списка SEC; пусто, если SEC выключен."""
     if not SEC_CONTACT:
         return {}
     try:
@@ -549,14 +477,9 @@ def enrich_sec(companies):
             c["revenue_usd"] = rev["val"]; c["revenue_date"] = rev["end"]; c.pop("revenue_old", None)
             c["revenue_source"] = "SEC"
         n += 1
-        time.sleep(0.15)  # ≈7 запросов в секунду, лимит SEC — 10
+        time.sleep(0.15)
     print(f"SEC EDGAR: обогащено {n} компаний")
 
-# ---------------- Сборка ----------------
-# ---------------- Индексы (состав — из Википедии и с сайта Мосбиржи; факты — по-прежнему из Wikidata) ----------------
-# kind: wiki — таблица на странице Википедии (company — столбец с названием компании, ticker — с тикером);
-#       wikilinks — все ссылки на странице (шаблон-навигация); moex — официальный API Мосбиржи (ISS).
-# country — Q-id страны биржи: тикеры сопоставляются только с листингами в этой стране.
 INDEXES = [
     {"code": "SP500", "name": "S&P 500", "kind": "wiki", "host": "en.wikipedia.org", "page": "List of S&P 500 companies",
      "company": r"security|company", "ticker": r"symbol", "country": "Q30"},
@@ -575,10 +498,8 @@ INDEXES = [
     {"code": "KASE", "name": "Индекс KASE", "kind": "wikilinks", "host": "en.wikipedia.org", "page": "Template:Index KASE",
      "country": "Q232"},
 ]
-# Если строк меньше — значит, страница изменилась: индекс пропускаем, прежние отметки не трогаем
 MIN_INDEX_SIZE = {"SP500": 450, "SP400": 350, "SP600": 500, "IMOEX": 30, "MOEXBMI": 80, "FTSE100": 90,
                   "TSX60": 50, "ASX200": 150, "KASE": 5}
-
 
 def http_json(url, params=None, timeout=60):
     if params:
@@ -587,15 +508,12 @@ def http_json(url, params=None, timeout=60):
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.load(r)
 
-
 def wiki_wikitext(host, page):
     d = http_json(f"https://{host}/w/api.php", {"action": "parse", "page": page, "prop": "wikitext",
                                                  "format": "json", "formatversion": "2", "redirects": "1"})
     return d["parse"]["wikitext"]
 
-
 def wiki_titles_to_qids(host, titles):
-    """Названия статей Википедии → Q-id Wikidata (с учётом перенаправлений)."""
     out, titles = {}, list(dict.fromkeys(t for t in titles if t))
     for i in range(0, len(titles), 50):
         chunk = titles[i:i + 50]
@@ -620,21 +538,17 @@ def wiki_titles_to_qids(host, titles):
         time.sleep(0.5)
     return out
 
-
 LINK_RE = re.compile(r"\[\[([^\]|#]+)(?:#[^\]|]*)?(?:\|[^\]]*)?\]\]")
 
-
 def _cell_text(c):
-    c = re.sub(r"\{\{[^{}]*?\|([^{}|]+)\}\}", r"\1", c)                 # {{NyseSymbol|MMM}} → MMM
-    c = LINK_RE.sub(lambda m: m.group(0).strip("[]").split("|")[-1], c)  # [[Статья|текст]] → текст
+    c = re.sub(r"\{\{[^{}]*?\|([^{}|]+)\}\}", r"\1", c)
+    c = LINK_RE.sub(lambda m: m.group(0).strip("[]").split("|")[-1], c)
     c = re.sub(r"\[https?://\S+ ([^\]]*)\]", r"\1", c)
     c = re.sub(r"<[^>]+>|\{\{[^}]*\}\}", "", c)
     c = c.replace("'''", "").replace("''", "")
     return re.sub(r"\s+", " ", c).strip()
 
-
 def parse_wiki_tables(wt):
-    """Простой разбор таблиц вики-разметки: [(заголовки, [ячейки строки…]), …]."""
     tables = []
     for block in re.findall(r"\{\|.*?\n\|\}", wt, re.S):
         rows = re.split(r"\n\|-[^\n]*", block)
@@ -652,7 +566,6 @@ def parse_wiki_tables(wt):
             for l in lines:
                 if l.startswith("|") or l.startswith("!"):
                     for c in re.split(r"\|\||!!", l[1:]):
-                        # «style="…" | значение» → значение
                         if re.match(r'^\s*[a-z-]+\s*=\s*"[^"]*"\s*\|', c):
                             c = c.split("|", 1)[1]
                         cells.append(c)
@@ -664,14 +577,9 @@ def parse_wiki_tables(wt):
             tables.append((headers, data))
     return tables
 
-
-# --- Сектор из таблицы индекса (классификация GICS / FTSE ICB) → наши 34 сектора ---
-# Используется только если по Wikidata сектор не определился.
-GICS_SUB = [  # (регулярное выражение по подотрасли GICS или ICB, наш сектор) — от узких к общим
-    # Слишком общие названия (уровень сектора GICS / ICB) — не угадываем: «Financial Services» у TSX — это и банки,
-    # и страховщики; ICB «Travel and Leisure» — и авиакомпании, и отели; «Health Care» — и фарма, и клиники
+GICS_SUB = [
     (r"^(financials?|financial services|health ?care|travel and leisure|consumer (discretionary|staples)|industrials|materials|information technology|communication services)$", None),
-    (r"personal care, drug and grocery", None),   # ICB: в одной группе Tesco и Unilever — не угадываем
+    (r"personal care, drug and grocery", None),
     (r"reit|real estate", "Недвижимость"),
     (r"drug retail|food retail", "Розничные сети"),
     (r"oil|gas (drilling|equipment|exploration|refining|storage)|integrated oil", "Нефть и газ"),
@@ -713,11 +621,9 @@ GICS_SUB = [  # (регулярное выражение по подотрасл
     (r"chemicals|fertilizers|industrial gases", "Химия и удобрения"),
     (r"utilit|electricity|power producers", "Электроэнергетика"),
 ]
-# Если подотрасли нет (только сектор GICS) — сопоставляем лишь однозначные сектора
 KEEP_WIKIDATA_SECTOR = {"Электронная торговля", "Роскошь", "Видеоигры"}
 INDEX_COUNTRY_RU = {"Q30": "США", "Q159": "Россия", "Q145": "Великобритания", "Q16": "Канада", "Q408": "Австралия", "Q232": "Казахстан"}
 GICS_SECTOR = {"real estate": "Недвижимость", "utilities": "Электроэнергетика", "energy": "Нефть и газ"}
-
 
 def gics_to_sector(text):
     t = (text or "").lower().strip()
@@ -728,15 +634,12 @@ def gics_to_sector(text):
             return sec
     return GICS_SECTOR.get(t)
 
-
-# --- Запасной разбор таблиц по готовой HTML-странице Википедии (если разметка не разобралась) ---
 from html.parser import HTMLParser
-
 
 class _TableHTML(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
-        self.tables, self.stack = [], []   # stack: [(rows, row, cell)]
+        self.tables, self.stack = [], []
         self.skip = 0
 
     def handle_starttag(self, tag, attrs):
@@ -771,7 +674,6 @@ class _TableHTML(HTMLParser):
         if self.stack and not self.skip and self.stack[-1]["cell"] is not None:
             self.stack[-1]["cell"]["text"] += d
 
-
 def rows_from_html(html, company_re, ticker_re, sector_re=None):
     p = _TableHTML(); p.feed(html)
     best = None
@@ -804,21 +706,17 @@ def rows_from_html(html, company_re, ticker_re, sector_re=None):
                     "founded": int(fy.group(1)) if fy else None})
     return out
 
-
 def _sector_col(head, sector_re=None):
-    """Колонка с отраслью: подотрасль GICS важнее сектора."""
     for rx in ([sector_re] if sector_re else []) + [r"sub-?industry", r"industry|sector"]:
         k = next((k for k, h in enumerate(head) if re.search(rx, h)), None)
         if k is not None:
             return k
     return None
 
-
 def wiki_html(host, page):
     d = http_json(f"https://{host}/w/api.php", {"action": "parse", "page": page, "prop": "text",
                                                  "format": "json", "formatversion": "2", "redirects": "1"})
     return d["parse"]["text"]
-
 
 def rows_from_tables(tables, company_re, ticker_re):
     best = None
@@ -852,15 +750,11 @@ def rows_from_tables(tables, company_re, ticker_re):
                     "founded": int(fy.group(1)) if fy else None})
     return out
 
-
 def fetch_wiki_index(ix):
-    """Строки индекса из таблицы Википедии: [{'name', 'title', 'ticker', 'cik'}]."""
     rows = rows_from_tables(parse_wiki_tables(wiki_wikitext(ix["host"], ix["page"])), ix["company"], ix["ticker"])
     if len(rows) < MIN_INDEX_SIZE.get(ix["code"], 1):
-        # разметка не разобралась (шаблоны, нестандартная таблица) — читаем готовую страницу
         rows = rows_from_html(wiki_html(ix["host"], ix["page"]), ix["company"], ix["ticker"])
     return rows
-
 
 def fetch_wikilinks_index(ix):
     wt = wiki_wikitext(ix["host"], ix["page"])
@@ -873,31 +767,25 @@ def fetch_wikilinks_index(ix):
         out.append({"name": t, "title": t, "ticker": None, "cik": None, "sector": None})
     return out
 
-
 def moex_json(path, params=None):
     try:
         return http_json("https://" + path, params)
     except Exception as e:
-        # у сайта Мосбиржи российский сертификат, которому не доверяют серверы GitHub — те же открытые данные по http
         if "CERTIFICATE" not in str(e).upper() and "SSL" not in str(e).upper():
             raise
         return http_json("http://" + path, params)
 
-
 def moex_security(secid):
-    """Описание бумаги с сайта Мосбиржи: полное и английское название, ISIN, тип (обычная / привилегированная)."""
     d = moex_json(f"iss.moex.com/iss/securities/{secid}.json", {"iss.meta": "off", "iss.only": "description"})
     desc = d.get("description", {})
     cols = desc.get("columns", [])
     ni, vi = cols.index("name"), cols.index("value")
     return {r[ni]: r[vi] for r in desc.get("data", [])}
 
-
 def _clean_ru_name(n):
     n = re.sub(r"\b(ПАО|ОАО|АО|МКПАО|ао|ап|ап\.|ао\.|-п|-ао)\b", " ", n or "")
     n = re.sub(r"[\"«»“”]", " ", n)
     return re.sub(r"\s+", " ", n).strip()
-
 
 def wikidata_by_isin(isins):
     out = {}
@@ -910,9 +798,7 @@ def wikidata_by_isin(isins):
         time.sleep(1)
     return out
 
-
 def wikidata_search_company(names):
-    """Поиск в Wikidata по названию; берётся первый результат, который в Wikidata — организация/компания."""
     cands = []
     for n, lang in names:
         if not n:
@@ -931,10 +817,7 @@ def wikidata_search_company(names):
     ok = {qid(val(b, "item")) for b in sparql(q)}
     return next((c for c in cands if c in ok), None)
 
-
 def moex_resolve(rows, report_name=""):
-    """Тикеры Мосбиржи, которых нет в Wikidata: ISIN → Wikidata, иначе поиск по названию (такие — на проверку).
-    Возвращает {тикер: (Q-id, как найдено)}."""
     out = {}
     descs = {}
     for r in rows:
@@ -955,9 +838,7 @@ def moex_resolve(rows, report_name=""):
             out[t] = (q, "name")
     return out
 
-
 def fetch_en_titles(ids):
-    """Q-id → название статьи английской Википедии."""
     out = {}
     for i in range(0, len(ids), BATCH):
         q = f"""SELECT ?item ?article WHERE {{ VALUES ?item {{ {batch_values(ids[i:i + BATCH])} }}
@@ -967,12 +848,9 @@ def fetch_en_titles(ids):
         time.sleep(1)
     return out
 
-
 INFOBOX_FOUNDED = re.compile(r"\n\s*\|\s*(?:founded|foundation|established|formation)[ \t]*=[ \t]*([^\n]*)", re.I)
 
-
 INFOBOX_INDUSTRY = re.compile(r"\n\s*\|\s*industry[ \t]*=[ \t]*([^\n]*(?:\n(?!\s*\|)[^\n]*)*)", re.I)
-
 
 def _industry_labels(raw):
     raw = re.sub(r"<ref[^>]*/>|<ref[^>]*>.*?</ref>|<!--.*?-->", "", raw, flags=re.S)
@@ -981,13 +859,9 @@ def _industry_labels(raw):
     raw = re.sub(r"\{\{|\}\}|<br\s*/?>|\n\*|\*", "|", raw)
     return [x.strip(" ,;'") for x in re.split(r"[|,;]", raw) if x.strip(" ,;'") and len(x.strip()) > 2][:8]
 
-
-INFOBOX_INDUSTRIES = {}   # название статьи → отрасли из карточки (заполняется infobox_years)
-
+INFOBOX_INDUSTRIES = {}
 
 def infobox_years(titles):
-    """Название статьи → год из поля «Founded» карточки (инфобокса) английской Википедии.
-    По этому правилу автор сам выбирал годы (Adidas 1949, Coca-Cola 1892, Mercedes-Benz 1926)."""
     out = {}
     titles = sorted(set(titles))
     for i in range(0, len(titles), 50):
@@ -1027,9 +901,7 @@ def infobox_years(titles):
         time.sleep(1)
     return out
 
-
 def fetch_moex_index(ix):
-    """Состав индекса Мосбиржи с официального API (ISS): тикеры."""
     out, start = [], 0
     while True:
         d = moex_json(f"iss.moex.com/iss/statistics/engines/stock/markets/index/analytics/{ix['index']}.json",
@@ -1049,15 +921,12 @@ def fetch_moex_index(ix):
         time.sleep(0.5)
     return out
 
-
 def fetch_ciks(ids):
-    """Q-id → CIK (номер компании в SEC), из Wikidata P5531."""
     out = {}
     for k, v in fetch_prop(ids, "P5531", literal=True).items():
         for c in v:
             out.setdefault(k, c.zfill(10))
     return out
-
 
 def wikidata_by_cik(ciks):
     out = {}
@@ -1070,9 +939,7 @@ def wikidata_by_cik(ciks):
         time.sleep(1)
     return out
 
-
 def wikidata_by_ticker(tickers, country):
-    """Тикер → Q-id по листингам Wikidata (P414 с квалификатором P249) на биржах нужной страны."""
     out = {}
     tickers = sorted(set(t for t in tickers if t))
     for i in range(0, len(tickers), 150):
@@ -1086,9 +953,7 @@ def wikidata_by_ticker(tickers, country):
         time.sleep(1)
     return out
 
-
 def names_agree(row_name, nm):
-    """Первое значимое слово названия из таблицы индекса встречается в названиях компании из Wikidata."""
     if not nm:
         return True
     words = [w for w in re.findall(r"[a-z0-9]+", (row_name or "").lower()) if w not in ("the", "inc", "corp", "co", "plc")]
@@ -1097,27 +962,22 @@ def names_agree(row_name, nm):
     names = " ".join(re.findall(r"[a-z0-9]+", " ".join(x for x in (nm.get("en"), nm.get("mul"), nm.get("ru")) if x).lower()))
     return words[0] in names.split() or words[0][:5] in names
 
-
 def norm_ticker(t):
     return re.sub(r"(\.L|\.TO|\.AX|\.ME|:[A-Z]+)$", "", (t or "").upper().strip()).replace(" ", "")
 
-
 INDEX_FETCHERS = {"wiki": "fetch_wiki_index", "wikilinks": "fetch_wikilinks_index", "moex": "fetch_moex_index"}
-
 
 def _key(n):
     return re.sub(r"[^a-zа-я0-9]", "", short_name(n or "").lower())
 
-
 def fetch_indexes(listed, names_hint=None):
-    """Возвращает: {Q-id: [коды индексов]}, список новых Q-id, отчёт, {Q-id: (наш сектор, отрасль из таблицы)}."""
     report = []
     idx_sector = {}
-    by_name = set()   # найдены по названию — на проверку
+    by_name = set()
     ids = sorted(listed)
     ciks = fetch_ciks(ids)
     cik_to_id = {c: i for i, c in ciks.items()}
-    tick = defaultdict(set)   # (страна, тикер) → Q-id из листингов выборки
+    tick = defaultdict(set)
     for i, it in listed.items():
         for l in it["listings"]:
             short = EXCHANGES.get(l["exchange_en"].lower())
@@ -1156,12 +1016,10 @@ def fetch_indexes(listed, names_hint=None):
                 hit = tick.get((ix["country"], norm_ticker(r["ticker"])))
                 if hit and len(hit) == 1:
                     q = next(iter(hit))
-                    # тикер мог перейти к другой компании (Actavis → Rithm): для таблиц Википедии сверяем название
                     if ix["kind"] == "wiki" and not names_agree(r["name"], (names_hint or {}).get(q)):
                         q = None
             if not q and r["title"]:
                 q = title_q.get(r["title"])
-                # ссылка ведёт на объект вне базы, а по названию в базе есть ровно одна компания — берём её (бренд ≠ компания)
                 if q and q not in listed:
                     same = [i for i in name_index.get(_key(r["name"]), [])]
                     if len(same) == 1: q = same[0]
@@ -1180,11 +1038,9 @@ def fetch_indexes(listed, names_hint=None):
                     still.append(r)
             unmatched = still
         if unmatched and ix["kind"] == "moex":
-            # привилегированные акции (SBERP, SNGSP…) — та же компания, что и обычные
             all_t = {norm_ticker(r["ticker"]) for r in rows if r.get("ticker")}
             prefs = [r for r in unmatched if norm_ticker(r["ticker"]).endswith("P") and norm_ticker(r["ticker"])[:-1] in all_t]
             unmatched = [r for r in unmatched if r not in prefs]
-            # решение автора 01.12: недостающие российские компании добавляем — по ISIN или по названию
             try:
                 res = moex_resolve(unmatched)
             except Exception as e:
@@ -1222,9 +1078,7 @@ def fetch_indexes(listed, names_hint=None):
                       + (": " + miss if unmatched else ""))
     return {q: sorted(v) for q, v in members.items()}, sorted(new_ids), report, idx_sector
 
-
 def fetch_listings(ids):
-    """Листинги (биржа, тикер) и число статей для конкретных Q-id — для членов индексов вне основной выборки."""
     out = {}
     for i in range(0, len(ids), BATCH):
         chunk = ids[i:i + BATCH]
@@ -1240,8 +1094,6 @@ def fetch_listings(ids):
         time.sleep(1)
     return out
 
-
-# ---------------- Карточка компании: город штаб-квартиры и действующий CEO на двух языках ----------------
 def fetch_current_ceo(ids, lang):
     out = {}
     for i in range(0, len(ids), BATCH):
@@ -1263,7 +1115,6 @@ def fetch_current_ceo(ids, lang):
         time.sleep(1)
     return out
 
-
 def fetch_hq(ids, lang):
     out = {}
     for k, v in fetch_prop(ids, "P159", lang=lang).items():
@@ -1272,10 +1123,7 @@ def fetch_hq(ids, lang):
             out[k] = lab
     return out
 
-
-# ---------------- Курсы ЦБ РФ — для валют, которых нет у ЕЦБ (рубль, тенге, дирхам и др.) ----------------
 CBR_URLS = ["https://www.cbr.ru/scripts/XML_daily.asp", "https://www.cbr-xml-daily.ru/daily_utf8.xml"]
-
 
 def parse_cbr_xml(xml):
     out = {"RUB": 1.0}
@@ -1286,9 +1134,7 @@ def parse_cbr_xml(xml):
         out[code] = value / nominal
     return out
 
-
 def fetch_cbr_rub():
-    """Код валюты → рублей за 1 единицу. Официальные курсы ЦБ РФ; запасной адрес — зеркало тех же данных."""
     for url in CBR_URLS:
         try:
             req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
@@ -1302,9 +1148,7 @@ def fetch_cbr_rub():
             print(f"  ! курсы ЦБ РФ не загрузились с {url} ({e})", file=sys.stderr)
     return {}
 
-
 def merge_rates(ecb, cbr):
-    """Дополняет курсы ЕЦБ (единиц за 1 евро) курсами ЦБ РФ для валют, которых у ЕЦБ нет."""
     rates = dict(ecb)
     if cbr.get("EUR"):
         for code, rub in cbr.items():
@@ -1312,18 +1156,15 @@ def merge_rates(ecb, cbr):
                 rates[code] = cbr["EUR"] / rub
     return rates
 
-
 def build():
     print(f"Wikidata: ищу компании с листингом и ≥{MIN_SITELINKS} статьями в Википедиях…")
     listed = fetch_listed()
     overrides = load_overrides()
-    # Компании, которых нет в выборке (в Wikidata у них не указана биржа), но автор просит добавить: include: true
     extra = [k for k, v in overrides.items() if v.get("include") and k not in listed]
     if extra:
         for k, n in fetch_sitelinks(extra).items():
             listed[k] = {"listings": [], "links": n}
         print(f"  добавлено по списку автора: {len(extra)}")
-    # Индексы: члены индексов, которых нет в выборке, добавляются и идут на проверку
     try:
         idx_of, idx_new, idx_report, idx_sector = fetch_indexes(listed, fetch_names(sorted(listed)))
     except Exception as e:
@@ -1341,12 +1182,10 @@ def build():
     kind = fetch_prop(ids, "P31", lang="en,mul")
     country = fetch_prop(ids, "P17")
     inception = fetch_prop(ids, "P571", literal=True)
-    # Год из карточки английской Википедии — для тех, у кого в Wikidata года нет или их несколько
     need_year = [i for i in ids if len({y for y in (year_of(s) for s in inception.get(i, [])) if y}) != 1]
     wiki_year, wiki_industry = {}, {}
     industry = fetch_prop(ids, "P452", lang="en,mul")
     try:
-        # и год, и отрасль из карточки: для тех, у кого в Wikidata нет года (или их несколько) или нет отрасли
         need = sorted(set(need_year) | {i for i in ids if not industry.get(i)})
         en_titles = fetch_en_titles(need)
         by_title = infobox_years(list(en_titles.values()))
@@ -1363,17 +1202,14 @@ def build():
     country_ids = sorted({c[0] for v in list(country.values()) + list(hq_country.values()) for c in v} | set(INDEX_COUNTRY_RU))
     sec_exch = fetch_sec_exchanges() if any(v["country"] == "Q30" for v in idx_sector.values()) else {}
     continent = fetch_prop(country_ids, "P30")
-    # Капитализация и сотрудники (с датами)
     caps = fetch_quantity(ids, "P2226", with_unit=True)
     emps = fetch_quantity(ids, "P1128")
     revs = fetch_quantity(ids, "P2139", with_unit=True)
     cur_ids = sorted({v[2] for vs in list(caps.values()) + list(revs.values()) for v in vs if v[2]})
     cur_code = {k: v[0] for k, v in fetch_prop(cur_ids, "P498", literal=True).items() if v} if cur_ids else {}
     rates = merge_rates(fetch_ecb_rates(), fetch_cbr_rub())
-    # Карточка компании
     hq_en, hq_ru = fetch_hq(ids, "en,mul"), fetch_hq(ids, "ru,mul,en")
     ceo_en, ceo_ru = fetch_current_ceo(ids, "en,mul"), fetch_current_ceo(ids, "ru,mul,en")
-    # страна (подпись) → регион, чтобы правильно ставить регион при ручной правке страны
     region_of = {}
     for v in list(country.values()) + list(hq_country.values()):
         for cq, cl in v:
@@ -1386,7 +1222,6 @@ def build():
               "idx": idx_report, "card": {"hq": 0, "ceo": 0}}
     seen_ov = set()
     companies, review = [], []
-    # Занятые названия: короткое имя не должно совпасть с другой компанией
     taken = defaultdict(set)
     for k in ids:
         for n in (names[k]["en"], names[k].get("mul"), names[k]["ru"]):
@@ -1403,22 +1238,19 @@ def build():
                 nm.setdefault("alt", set()).add(name)
                 name = sn
 
-        # Фильтр «не компания»
         kinds = [k[1] for k in kind.get(i, []) if k[1]]
         bad = [k for k in kinds if NOT_COMPANY.search(k.lower()) or k.lower() in NOT_COMPANY_EXACT]
         bad += [x[1] for x in industry.get(i, []) if x[1] and m_index(x[1])]
         if only_crypto(listed[i]["listings"]): bad.append("торгуется только на криптобиржах")
-        problems, notes = [], []   # problems: (поле, текст)
+        problems, notes = [], []
         if bad:
-            # Не убираем, а отправляем на проверку: автор сам решит (статус ok — в игру, no — убрать)
             bad = list(dict.fromkeys(bad))
             report["not_company"].append(f"{name or i} ({i}) — {', '.join(bad)}")
             problems.append(("kind", "возможно, не компания: " + ", ".join(bad)))
-            if i in idx_of:   # входит в биржевой индекс — значит, всё-таки компания
+            if i in idx_of:
                 problems.pop()
                 report["not_company"].pop()
                 notes.append("тип объекта в Wikidata странный (" + ", ".join(bad) + "), но компания входит в индекс")
-        # Страна: по штаб-квартире (надёжнее), если её нет — по свойству «страна» компании
         hq_c = list(dict.fromkeys(c for h in hq.get(i, []) for c in hq_country.get(h[0], [])))
         own_c = list(dict.fromkeys(country.get(i, [])))
         pool = hq_c if len(hq_c) == 1 else own_c
@@ -1444,7 +1276,6 @@ def build():
         c_qid = next((c[0] for c in pool if c[1] == cid), None)
         region = (continent.get(c_qid) or [(None, None)])[0][1] if c_qid else None
 
-        # Сектор
         ind_labels = [x[1] for x in industry.get(i, [])]
         votes = sector_votes(ind_labels)
         if not votes and wiki_industry.get(i):
@@ -1462,7 +1293,6 @@ def build():
             notes.append("сектор взят из таблицы индекса: " + gs[1])
             report["idx_sector"] = report.get("idx_sector", 0) + 1
         elif gs and sectors[0] != gs[0] and sectors[0] not in KEEP_WIKIDATA_SECTOR:
-            # классификация индекса (GICS / ICB) надёжнее отраслей Wikidata
             notes.append(f"сектор по таблице индекса ({gs[1]}) вместо Wikidata ({sectors[0]})")
             report.setdefault("idx_sector_changed", []).append((listed[i]["links"], f"{nm.get('en') or i} — {sectors[0]} → {gs[0]} ({gs[1]})"))
             sectors = [gs[0]]
@@ -1471,7 +1301,6 @@ def build():
         tie = (len(votes) > 1 and votes[1][1] == votes[0][1] and votes[0][1] >= 2
                and SECTOR_INFO[votes[1][0]]["group"] != SECTOR_INFO[votes[0][0]]["group"])
 
-        # Год основания
         years = sorted({y for y in (year_of(s) for s in inception.get(i, [])) if y})
         wy = wiki_year.get(i)
         if wy and len(years) != 1:
@@ -1491,7 +1320,6 @@ def build():
             if years[-1] - years[0] > YEAR_SPREAD_OK:
                 report["year_check"].append((listed[i]["links"], f"{name} ({i}) — взят {years[0]}, в Wikidata: " + ", ".join(map(str, years))))
 
-        # Биржа: сначала биржа родной страны
         exch, ticker, known, ex_note = map_exchange(listed[i]["listings"], c_qid)
         if ex_note: notes.append(ex_note)
         if not exch and ii.get("ticker"):
@@ -1521,7 +1349,6 @@ def build():
             "source": f"https://www.wikidata.org/wiki/{i}",
         }
 
-        # Капитализация: самое свежее значение, в долларах по курсу ЕЦБ; в игре — только не старше года
         c_best = latest(caps.get(i, []))
         if c_best:
             amount, d, unit = c_best
@@ -1539,7 +1366,6 @@ def build():
                 else: report["cap"]["stale"] += 1; rec["market_cap_stale"] = True
         else:
             report["cap"]["none"] += 1
-        # Выручка за год: самое свежее значение, в долларах; старше двух лет — пометка
         r_best = latest([v for v in revs.get(i, []) if v[1]])
         if r_best:
             code = cur_code.get(r_best[2]) if r_best[2] else None
@@ -1552,7 +1378,6 @@ def build():
                 report["rev"]["no_rate"] += 1
         else:
             report["rev"]["none"] += 1
-        # Сотрудники: самое свежее значение; старше двух лет — пометка
         e_best = latest(emps.get(i, []))
         if e_best:
             rec["employees"] = int(e_best[0]); rec["employees_date"] = e_best[1]
@@ -1564,7 +1389,6 @@ def build():
             report["emp"]["none"] += 1
 
         if i in idx_new:
-            # решение автора 01.12: член индекса со всеми полями идёт в игру сразу; на проверку — только если чего-то не хватает
             notes.append("добавлена из индекса (" + ", ".join(idx_of.get(i, [])) + ")")
         if (idx_sector.get(i) or {}).get("check"):
             problems.append(("index", "найдена по названию с сайта Мосбиржи (в Wikidata нет тикера) — проверить, та ли компания"))
@@ -1573,7 +1397,6 @@ def build():
         if rec["card"].get("ceo_ru") or rec["card"].get("ceo_en"):
             report["card"]["ceo"] += 1
 
-        # Ручные правки автора
         ov = overrides.get(i)
         if ov:
             seen_ov.add(i)
@@ -1629,7 +1452,6 @@ def build():
     report["rev"]["sec"] = sum(1 for c in companies if c.get("revenue_source") == "SEC")
     return companies, review, report
 
-# ---------------- Изменения ----------------
 WATCH = ["name", "country", "sector", "sectors", "founded", "exchange", "ticker", "ceo"]
 
 def diff(old, new):
@@ -1704,8 +1526,6 @@ def main():
     json.dump({"updated": meta["updated"], "count": len(review), "companies": review},
               open(os.path.join(OUT_DIR, "review.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     write_changes(os.path.join(OUT_DIR, "changes.md"), *diff(old, companies), len(companies), len(review), report)
-    # Компактный файл для игр: только нужные поля, без отступов (грузится быстрее).
-    # Новые поля добавляются только в конец списка fields — игры читают поля по имени, старый код не ломается.
     def short_aliases(c):
         seen, out = {c["name"].lower()}, []
         for x in sorted(c["aliases"], key=len):
@@ -1720,17 +1540,14 @@ def main():
             "companies": [[c["id"], c["name"], short_aliases(c), c["country"], c["region"], c["sector"], c["founded"],
                            c["exchange"], c["ticker"], c["popularity"], c["level"],
                            (c.get("sectors") or [None, None])[1] if len(c.get("sectors") or []) > 1 else None,
-                           # капитализация — млрд долларов, только свежая (не старше года)
                            round(c["market_cap_usd"] / 1e9, 2) if c.get("market_cap_usd") and not c.get("market_cap_stale") else None,
                            c.get("market_cap_date") if c.get("market_cap_usd") and not c.get("market_cap_stale") else None,
                            c.get("employees"), c.get("employees_date"), bool(c.get("employees_old")),
-                           # выручка — млрд долларов
                            round(c["revenue_usd"] / 1e9, 2) if c.get("revenue_usd") else None,
                            c.get("revenue_date"), bool(c.get("revenue_old")),
                            c.get("idx") or []]
                           for c in companies]}
     json.dump(game, open(os.path.join(OUT_DIR, "game.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
-    # Карточка компании (показывается после ответа): отдельный файл, чтобы не утяжелять game.json
     cards = {"updated": meta["updated"],
              "indexes": {ix["code"]: ix["name"] for ix in INDEXES},
              "companies": {c["id"]: dict(c.get("card") or {}, **({"idx": c["idx"]} if c.get("idx") else {}))
