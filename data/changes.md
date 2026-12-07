@@ -1,189 +1,24 @@
-# Изменения базы компаний — 2026-12-02
+# Изменения базы компаний — 2026-12-07
 
 В игре: **3564** компаний. На ручной проверке: **1** (data/review.json).
 
-## Добавлены (157)
-- Logitech — Швейцария, Электроника и компьютеры, NASDAQ
-- Carrefour — Франция, Розничные сети, Париж
-- Rio Tinto — Великобритания, Металлы и добыча, Лондон
-- Philip Morris International — США, Табак, NYSE
-- Air France-KLM — Франция, Перевозки и логистика, Париж
-- Unibail Rodamco Westfield — Франция, Недвижимость, Париж
-- International Airlines — Великобритания, Туризм и отели, Лондон
-- TVB — Китай, Медиа и стриминг, Гонконг
-- Estée Lauder Companies — США, Бытовая химия и косметика, NYSE
-- Bureau Veritas — Франция, Бизнес-услуги, Париж
-- Linde — Великобритания, Химия и удобрения, NASDAQ
-- JCDecaux — Франция, Медиа и стриминг, Париж
-- Yonex — Япония, Одежда и обувь, Токио
-- Carnival — США, Туризм и отели, NYSE
-- Hyundai Rotem — Республика Корея, Авиация, космос и оборона · Промышленное оборудование, Сеул
-- Nexans — Франция, Промышленное оборудование, Париж
-- Samsonite — США, Одежда и обувь, Гонконг
-- Groupe TF1 — Франция, Медиа и стриминг, Париж
-- Sandoz — Швейцария, Фармацевтика, Цюрих
-- Giant Bicycles — Тайвань, Автомобили и автодетали, Тайбэй
-- Amer Sports — Финляндия, Одежда и обувь, NYSE
-- SGS — Швейцария, Бизнес-услуги, Цюрих
-- Edenred — Франция, Платежи и финтех, Париж
-- Zomato — Индия, Интернет-сервисы, Мумбаи (NSE)
-- Sumitomo Chemical — Япония, Химия и удобрения, Токио
-- Anta — Китай, Одежда и обувь, Гонконг
-- CME — США, Инвестиции и биржи, NASDAQ
-- Rosbank — Россия, Банки, Мосбиржа
-- 3i — Великобритания, Инвестиции и биржи, Лондон
-- Kcell — Казахстан, Телеком, Алматы
-- Nizhnekamskneftekhim — Россия, Химия и удобрения, Мосбиржа
-- KazakhTelecom — Казахстан, Телеком, Алматы
-- Link REIT — Китай, Недвижимость, Гонконг
-- SPB Exchange - All Markets — Россия, Инвестиции и биржи, Мосбиржа
-- Laureate Education — США, Бизнес-услуги, NASDAQ
-- Coles — Австралия, Розничные сети, Сидней
-- Acushnet — США, Одежда и обувь, NYSE
-- Sovcombank — Россия, Банки, Мосбиржа
-- Leggett & Platt — США, Промышленное оборудование, NYSE
-- Brambles — Австралия, Перевозки и логистика, Сидней
-- Fix Price — Россия, Розничные сети, Мосбиржа
-- Peloton — США, Электроника и компьютеры, NASDAQ
-- H&R Block — США, Бизнес-услуги, NYSE
-- EL5-Energo — Россия, Электроэнергетика, Мосбиржа
-- Kontoor Brands — США, Одежда и обувь, NYSE
-- Codan — Австралия, Электроника и компьютеры, Сидней
-- MTS-Bank — Россия, Банки, Мосбиржа
-- Tempur Sealy International — США, Строительство и материалы, NYSE
-- TGC-1 — Россия, Электроэнергетика, Мосбиржа
-- Atlas Arteria — Австралия, Перевозки и логистика, Сидней
-- HeadHunter — Россия, Бизнес-услуги, Мосбиржа
-- Lion Finance — Грузия, Банки, Лондон
-- YETI — США, Одежда и обувь, NYSE
-- Cboe Global Markets — США, Инвестиции и биржи, Cboe
-- Perdoceo Education — США, Бизнес-услуги, NASDAQ
-- Covista — США, Медтехника и клиники, NYSE
-- Ryman Healthcare — Новая Зеландия, Медтехника и клиники, Окленд
-- Universal Technical Institute — США, Бизнес-услуги, NYSE
-- Promoned — Россия, Фармацевтика, Мосбиржа
-- Южуралзолото — Россия, Металлы и добыча, Мосбиржа
-- Noventiq — Великобритания, Программы и облачные сервисы, Лондон
-- CNX Resources — США, Нефть и газ, NYSE
-- TXNM Energy — США, Электроэнергетика, NYSE
-- REA — Австралия, Интернет-сервисы, Сидней
-- Evolution Mining — Австралия, Металлы и добыча, Сидней
-- ЭсЭфАй — Россия, Инвестиции и биржи, Мосбиржа
-- Acadian Asset Management — США, Инвестиции и биржи, NYSE
-- Liberty Energy — США, Нефть и газ, NYSE
-- Norfolk Southern — США, Перевозки и логистика, NYSE
-- Banc of California — США, Банки, NYSE
-- Renaissance Insurance — Россия, Страхование, Мосбиржа
-- Polar Capital Technology Trust — Великобритания, Инвестиции и биржи, Лондон
-- Washington H. Soul Pattinson — Австралия, Инвестиции и биржи, Сидней
-- Westamerica Bank — США, Банки, NASDAQ
-- Eagers Automotive — Австралия, Автомобили и автодетали, Сидней
-- Reliance Worldwide — Австралия, Строительство и материалы, Сидней
-- Phibro Animal Health — США, Фармацевтика, NASDAQ
-- Corporate Travel Management — Австралия, Туризм и отели, Сидней
-- Ventia — Австралия, Бизнес-услуги, Сидней
-- Ozon Pharmaceutica — Россия, Фармацевтика, Мосбиржа
-- Lantheus — США, Медтехника и клиники, NASDAQ
-- Pursuit — США, Туризм и отели, NYSE
-- Karman — США, Авиация, космос и оборона, NYSE
-- Группа «Самолет» — Россия, Строительство и материалы, Мосбиржа
-- DoubleVerify — США, Программы и облачные сервисы, NYSE
-- Lottery — Австралия, Туризм и отели, Сидней
-- Insperity — США, Бизнес-услуги, NYSE
-- Park National Bank — США, Банки, NYSE
-- Summerset — Новая Зеландия, Медтехника и клиники, Окленд
-- Integra LifeSciences — США, Медтехника и клиники, NASDAQ
-- Grand Canyon Education — США, Бизнес-услуги, NASDAQ
-- Par Pacific — США, Нефть и газ, NYSE
-- ДОМ.РФ — Россия, Банки, Мосбиржа
-- Диасофт — Россия, Программы и облачные сервисы, Мосбиржа
-- Beluga — Россия, Напитки, Мосбиржа
-- Marriott Vacations Worldwide — США, Туризм и отели, NYSE
-- Tompkins Financial — США, Банки, NYSE
-- Dave.com — США, Платежи и финтех, NASDAQ
-- Australian Foundation Investment — Австралия, Инвестиции и биржи, Сидней
-- Starwood Property Trust — США, Недвижимость, NYSE
-- eXp World — США, Недвижимость, NASDAQ
-- Envista — США, Медтехника и клиники, NYSE
-- TG Therapeutics — США, Биотехнологии, NASDAQ
-- Charter Hall Long WALE REIT — Австралия, Недвижимость, Сидней
-- NexGen Energy — Канада, Металлы и добыча, Сидней
-- BWP TRUST — Австралия, Недвижимость, Сидней
-- CHAMPION IRON LIMITED — Канада, Металлы и добыча, Сидней
-- CENTURIA INDUSTRIAL REIT — Австралия, Недвижимость, Сидней
-- CHARTER HALL RETAIL REIT — Австралия, Недвижимость, Сидней
-- DETERRA ROYALTIES LIMITED — Австралия, Металлы и добыча, Сидней
-- HUB24 LIMITED — Австралия, Инвестиции и биржи, Сидней
-- IGO LIMITED — Австралия, Металлы и добыча, Сидней
-- LIONTOWN RESOURCES LIMITED — Австралия, Металлы и добыча, Сидней
-- NICKEL MINES LIMITED — Австралия, Металлы и добыча, Сидней
-- NETWEALTH GROUP LIMITED — Австралия, Инвестиции и биржи, Сидней
-- ORORA LIMITED — Австралия, Упаковка и бумага, Сидней
-- PRO MEDICUS LIMITED — Австралия, Медтехника и клиники, Сидней
-- PEXA GROUP LIMITED — Австралия, Программы и облачные сервисы, Сидней
-- STEADFAST GROUP LIMITED — Австралия, Страхование, Сидней
-- Sandfire Resources — Австралия, Металлы и добыча, Сидней
-- Zimplats — Зимбабве, Металлы и добыча, Сидней
-- ALKANE RESOURCES LIMITED — Австралия, Металлы и добыча, Сидней
-- AUB GROUP LIMITED — Австралия, Страхование, Сидней
-- BELLEVUE GOLD LIMITED — Австралия, Металлы и добыча, Сидней
-- CAPRICORN METALS LTD — Австралия, Металлы и добыча, Сидней
-- DALRYMPLE BAY INFRASTRUCTURE LIMITED — Австралия, Перевозки и логистика, Сидней
-- DEEP YELLOW LIMITED — Австралия, Металлы и добыча, Сидней
-- EMERALD RESOURCES NL — Австралия, Металлы и добыча, Сидней
-- Genesis Minerals — Австралия, Металлы и добыча, Сидней
-- IMDEX LIMITED — Австралия, Промышленное оборудование, Сидней
-- L1 LONG SHORT FUND LIMITED — Австралия, Инвестиции и биржи, Сидней
-- MFF CAPITAL INVESTMENTS LIMITED — Австралия, Инвестиции и биржи, Сидней
-- MONADELPHOUS GROUP LIMITED — Австралия, Строительство и материалы, Сидней
-- METRICS MASTER INCOME TRUST — Австралия, Инвестиции и биржи, Сидней
-- PREDICTIVE DISCOVERY LIMITED — Австралия, Металлы и добыча, Сидней
-- PERENTI GLOBAL LIMITED — Австралия, Металлы и добыча, Сидней
-- RAMELIUS RESOURCES LIMITED — Австралия, Металлы и добыча, Сидней
-- TELIX PHARMACEUTICALS LIMITED — Австралия, Биотехнологии, Сидней
-- TUAS LIMITED — Австралия, Телеком, Сидней
-- WEST AFRICAN RESOURCES LIMITED — Австралия, Металлы и добыча, Сидней
-- WAM CAPITAL LIMITED — Австралия, Инвестиции и биржи, Сидней
-- WAM LEADERS LIMITED — Австралия, Инвестиции и биржи, Сидней
-- Matthews International — США, Промышленное оборудование, NASDAQ
-- Argan — США, Строительство и материалы, NYSE
-- Cactus — США, Нефть и газ, NYSE
-- Frontdoor — США, Бизнес-услуги, NASDAQ
-- Gibraltar Industries — США, Строительство и материалы, NASDAQ
-- Vestis — США, Бизнес-услуги, NYSE
-- Krystal Biotech — США, Биотехнологии, NASDAQ
-- Employers — США, Страхование, NYSE
-- Simply Good — США, Продукты питания, NASDAQ
-- Warrior Met Coal — США, Металлы и добыча, NYSE
-- Liquidia — США, Фармацевтика, NASDAQ
-- Permian Resources — США, Нефть и газ, NYSE
-- ADMA Biologics — США, Биотехнологии, NASDAQ
-- Mirion Technologies — США, Электроника и компьютеры, NYSE
-- Electro Optic Systems — Австралия, Авиация, космос и оборона, Сидней
+## Добавлены (2)
+- MKS — Канада, Полупроводники, NASDAQ
+- Penguin Solutions — Франция, Полупроводники, NASDAQ
 
-## Убраны (0)
-—
+## Убраны (2)
+- SharkNinja
+- MKS Instruments
 
-## Изменились (19)
-- Oracle: ceo: [] → ['Clay Magouyrk']
-- Hershey: ceo: [] → ['Kirk Tanner']
-- Micron Technology: ceo: [] → ['Sanjay Mehrotra']
-- SLB: ceo: [] → ['Olivier Le Peuch']
-- Gartner: ceo: [] → ['Eugene Hall']
-- Cummins: ceo: [] → ['Jennifer Rumsey']
-- Amgen: ceo: [] → ['Robert A. Bradway']
-- Kohlberg Kravis Roberts: ceo: [] → ['Joseph Bae', 'Scott Nuttall']
-- Tyson Foods: ceo: [] → ['Jeff Schomburger']
-- State Street: ceo: [] → ["Ronald P. O'Hanley"]
-- MetLife: ceo: ['Steven A. Kandarian'] → ['Steven A. Kandarian', 'Michel Khalaf']
-- Fortinet: ceo: [] → ['Ken Xie']
-- S&P Global: ceo: [] → ['Martina Cheung']
-- Live Nation Entertainment: ceo: [] → ['Michael Rapino']
-- Carrier: ceo: [] → ['Dave Gitlin']
-- Robinhood: ceo: [] → ['Vlad Tenev']
-- Aon: ceo: [] → ['Gregory C. Case']
-- Nucor: ceo: [] → ['Леон Топалян']
-- Analog Devices: ceo: [] → ['Vincent Roche']
+## Изменились (8)
+- Walmart: ceo: ['Doug McMillon'] → ['John Furner']
+- Pinterest: sector: Видеоигры → Интернет-сервисы; sectors: ['Видеоигры'] → ['Интернет-сервисы']
+- Berkshire Hathaway: ceo: ['Грег Абель'] → ['Уоррен Баффетт', 'Грег Абель']
+- Aravel: name: Air France-KLM → Aravel; founded: 2004 → 2026
+- Shimano: ceo: ['Yōzō Shimano', 'Синдзабуро Симано', 'Shozo Shimano', 'Keizo Shimano'] → ['Yoshizō Shimano', 'Синдзабуро Симано', 'Shozo Shimano', 'Keizō Shimano', 'Q142375543', 'Taizo Shimano']
+- Bezeq: name: Bezeq The Israeli Telecommunication → Bezeq
+- ADP: name: Automatic Data Processing → ADP
+- Carlisle Companies: sector: Промышленное оборудование → Строительство и материалы; sectors: ['Промышленное оборудование'] → ['Строительство и материалы']
 
 ## Ручные правки (overrides.json): применено 346
 
@@ -416,15 +251,15 @@
 
 ## Капитализация и сотрудники
 
-- Капитализация (Wikidata, в долларах по курсу ЕЦБ): свежая, не старше года — **81**; старше года (в игре не показывается) — 367; валюта без курса ЕЦБ — 3; нет данных — 3264.
-- Сотрудники (Wikidata): не старше двух лет — **141**; старше двух лет (с пометкой) — 783; без даты (с пометкой) — 319; нет данных — 2472.
-- Выручка за год (Wikidata, в долларах): не старше двух лет — **161**; старше двух лет — 843; валюта без курса ЕЦБ — 22; нет данных — 2689. Из SEC (США): 1254.
+- Капитализация (Wikidata, в долларах по курсу ЕЦБ): свежая, не старше года — **93**; старше года (в игре не показывается) — 364; валюта без курса ЕЦБ — 3; нет данных — 3255.
+- Сотрудники (Wikidata): не старше двух лет — **146**; старше двух лет (с пометкой) — 779; без даты (с пометкой) — 319; нет данных — 2471.
+- Выручка за год (Wikidata, в долларах): не старше двух лет — **178**; старше двух лет — 839; валюта без курса ЕЦБ — 22; нет данных — 2676. Из SEC (США): 1250.
 
 ## Индексы
 
 - **S&P 500**: в составе 503, сопоставлено 499, из них новых для базы — 159; не найдено в Wikidata — 0
 - **S&P 400**: в составе 400, сопоставлено 361, из них новых для базы — 275; не найдено в Wikidata — 38: Agree Realty (ADC), AGNC Investment (AGNC), American Healthcare REIT (AHR), APi Group (APG), BrightSpring Health Services (BTSG), Chemed Corp. (CHE), Columbia Banking System (COLB), CareTrust REIT (CTRE), Darling Ingredients (DAR), DT Midstream (DTM), Dycom Industries (DY), EastGroup Properties (EGP), Equity Lifestyle Properties (ELS), Ensign Group (ENSG), Essent Group Ltd. (ESNT), First Financial Bankshares (FFIN), Fabrinet (FN), First Industrial Realty Trust (FR), Glaukos (GKOS), Healthcare Realty Trust (HR), Independence Realty Trust (IRT), Kinsale Capital Group (KNSL), Kilroy Realty Corp (KRC), Kite Realty Group Trust (KRG), Matador Resources (MTDR), Novanta (NOVT), Omega Healthcare Investors (OHI), Option Care Health (OPCH), RBC Bearings (RBC), Rexford Industrial Realty (REXR), Ryan Specialty (RYAN), Sabra Health Care REIT (SBRA), Sotera Health (SHC), Selective Insurance Group (SIGI), Sensata Technologies (ST), STAG Industrial (STAG), Sterling Infrastructure (STRL), Viper Energy (VNOM)
-- **S&P 600**: в составе 603, сопоставлено 444, из них новых для базы — 385; не найдено в Wikidata — 158: American Assets Trust (AAT), Arbor Realty Trust (ABR), Arcosa, Inc. (ACA), Adamas Trust, Inc. (ADAM), Atlas Energy Solutions, Inc. (AESI), Assured Guaranty Ltd. (AGO), Alignment Healthcare, Inc. (ALHC), Amn Healthcare Services, Inc. (AMN), Amerisafe, Inc. (AMSF), ANI Pharmaceuticals, Inc. (ANIP), Apple Hospitality REIT, Inc. (APLE), Apogee Enterprises, Inc. (APOG), Archrock, Inc. (AROC), Armour Residential REIT (ARR), Astec Industries, Inc. (ASTE), Astrana Health, Inc. (ASTH), Atmus Filtration Technologies Inc. (ATMU), AZZ, Inc. (AZZ), Balchem Corporation (BCPC), Saul Centers, Inc. (BFS), BioLife Solutions, Inc. (BLFS), Badger Meter, Inc. (BMI), Broadstone Net Lease, Inc. (BNL), Blackstone Mortgage Trust, Inc. (BXMT), Century Communities, Inc. (CCS), Central Garden & Pet Company (CENT), Central Garden & Pet Company (Class A) (CENTA), Certara, Inc. (CERT), City Holding Company (CHCO), Chefs' Warehouse, Inc. (CHEF), Cohu, Inc. (COHU), Collegium Pharmaceutical, Inc. (COLL), Concentra Group Holdings Parent, Inc. (CON), Crescent Energy Company (CRGY), Comstock Resources, Inc. (CRK), Centerspace Trust (CSR), CTS Corporation (CTS), Customers Bancorp, Inc. (CUBI), Curbline Properties Corp. (CURB), CVB Financial Corp. (CVBF) …
+- **S&P 600**: в составе 603, сопоставлено 445, из них новых для базы — 386; не найдено в Wikidata — 157: American Assets Trust (AAT), Arbor Realty Trust (ABR), Arcosa, Inc. (ACA), Adamas Trust, Inc. (ADAM), Atlas Energy Solutions, Inc. (AESI), Assured Guaranty Ltd. (AGO), Alignment Healthcare, Inc. (ALHC), Amn Healthcare Services, Inc. (AMN), Amerisafe, Inc. (AMSF), ANI Pharmaceuticals, Inc. (ANIP), Apple Hospitality REIT, Inc. (APLE), Apogee Enterprises, Inc. (APOG), Archrock, Inc. (AROC), Armour Residential REIT (ARR), Astec Industries, Inc. (ASTE), Astrana Health, Inc. (ASTH), Atmus Filtration Technologies Inc. (ATMU), AZZ, Inc. (AZZ), Balchem Corporation (BCPC), Saul Centers, Inc. (BFS), BioLife Solutions, Inc. (BLFS), Badger Meter, Inc. (BMI), Broadstone Net Lease, Inc. (BNL), Blackstone Mortgage Trust, Inc. (BXMT), Century Communities, Inc. (CCS), Central Garden & Pet Company (CENT), Central Garden & Pet Company (Class A) (CENTA), Certara, Inc. (CERT), City Holding Company (CHCO), Chefs' Warehouse, Inc. (CHEF), Cohu, Inc. (COHU), Collegium Pharmaceutical, Inc. (COLL), Concentra Group Holdings Parent, Inc. (CON), Crescent Energy Company (CRGY), Comstock Resources, Inc. (CRK), Centerspace Trust (CSR), CTS Corporation (CTS), Customers Bancorp, Inc. (CUBI), Curbline Properties Corp. (CURB), CVB Financial Corp. (CVBF) …
 - **Индекс МосБиржи**: в составе 44, сопоставлено 32, из них новых для базы — 6; не найдено в Wikidata — 10: iЦиан (CNRU), ЭН+ГРУП ао (ENPG), MDMG-ао (MDMG), iПозитив (POSI), Русагро (RAGR), Сургнфгз (SNGS), Т-Техно ао (T), iМКПАО ВК (VKCO), КЦ ИКС 5 (X5), Сургнфгз-п (SNGSP)
 - **Индекс широкого рынка МосБиржи**: в составе 100, сопоставлено 65, из них новых для базы — 28; не найдено в Wikidata — 31: ИНАРКТИКА (AQUA), iАстра ао (ASTR), iБАЗИС (BAZA), iВ2В-РТС (BTBR), iЦиан (CNRU), iАренадата (DATA), ЭН+ГРУП ао (ENPG), ЭталонГруп (ETLN), ДВМП ао (FESH), МКПАО ЮМГ (GEMC), ГЛОРАКС (GLRX), Лента ао (LENT), РСетиЛЭ-п (LSNGP), MDMG-ао (MDMG), РоссЦентр (MRKC), РСетиЦП ао (MRKP), РсетВол ао (MRKV), РСетиСЗ ао (MRKZ), РСетиМР ао (MSRS), НКХП ао (NKHP), iПозитив (POSI), Русагро (RAGR), Селигдар (SELG), Сургнфгз (SNGS), Т-Техно ао (T), iМКПАО ВК (VKCO), ВИ.ру (VSEH), iВУШХолднг (WUSH), КЦ ИКС 5 (X5), Займер ао (ZAYM), Сургнфгз-п (SNGSP)
 - **FTSE 100**: в составе 100, сопоставлено 100, из них новых для базы — 38; не найдено в Wikidata — 0
@@ -438,7 +273,6 @@
 - Meta Platforms — Программы и облачные сервисы → Интернет-сервисы (Interactive Media & Services)
 - Hewlett-Packard — Программы и облачные сервисы → Электроника и компьютеры (Technology Hardware, Storage & Peripherals)
 - Alphabet Inc. — Программы и облачные сервисы → Интернет-сервисы (Interactive Media & Services)
-- Q255381 — Интернет-сервисы → Видеоигры (Interactive Home Entertainment)
 - Uber — Программы и облачные сервисы → Перевозки и логистика (Passenger Ground Transportation)
 - Cisco — Телеком → Электроника и компьютеры (Communications Equipment)
 - Visa Inc. — Банки → Платежи и финтех (Transaction & Payment Processing Services)
@@ -516,13 +350,13 @@
 - Clorox — Продукты питания → Бытовая химия и косметика (Household Products)
 - CACI — Программы и облачные сервисы → Бизнес-услуги (Diversified Support Services)
 - TJX Companies — Розничные сети → Одежда и обувь (Apparel Retail)
+- Trimble — Продукты питания → Программы и облачные сервисы (Application Software)
 - Ross Dress for Less — Розничные сети → Одежда и обувь (Apparel Retail)
 - IG Group — Банки → Инвестиции и биржи (Investment Banking and Brokerage Services)
 - Mettler Toledo — Промышленное оборудование → Биотехнологии (Life Sciences Tools & Services)
 - Ashland Inc. — Промышленное оборудование → Химия и удобрения (Diversified Chemicals)
 - Danaher Corporation — Промышленное оборудование → Биотехнологии (Life Sciences Tools & Services)
 - Fiserv — Банки → Платежи и финтех (Transaction & Payment Processing Services)
-- Trimble — Продукты питания → Программы и облачные сервисы (Application Software)
 - Actavis — Фармацевтика → Инвестиции и биржи (Commercial & Residential Mortgage Finance)
 - Urban Outfitters — Розничные сети → Одежда и обувь (Apparel Retail)
 - Lumen Technologies — Программы и облачные сервисы → Телеком (Alternative Carriers)
@@ -541,7 +375,7 @@
 - GE Vernova — Нефть и газ → Промышленное оборудование (Heavy Electrical Equipment)
 - Peabody Energy — Нефть и газ → Металлы и добыча (Coal & Consumable Fuels)
 - A. O. Smith — Электроэнергетика → Строительство и материалы (Building Products)
-- Automatic Data Processing — Программы и облачные сервисы → Бизнес-услуги (Human Resource & Employment Services)
+- ADP — Программы и облачные сервисы → Бизнес-услуги (Human Resource & Employment Services)
 - Leidos — Авиация, космос и оборона → Бизнес-услуги (Diversified Support Services)
 - Digital Realty Trust — Инвестиции и биржи → Недвижимость (Data Center REITs)
 - Huntington Ingalls Industries — Промышленное оборудование → Авиация, космос и оборона (Aerospace & Defense)
@@ -551,6 +385,7 @@
 - Diebold Nixdorf — Розничные сети → Электроника и компьютеры (Electronic Equipment & Instruments)
 - Synaptics — Электроника и компьютеры → Полупроводники (Semiconductors)
 - Weyerhaeuser — Упаковка и бумага → Недвижимость (Timber REITs)
+- Ameriprise Financial — Банки → Инвестиции и биржи (Asset Management & Custody Banks)
 - Jacobs Engineering Group — Бизнес-услуги → Строительство и материалы (Construction & Engineering)
 - SSE plc — Нефть и газ → Электроэнергетика (Electricity)
 - The J.M. Smucker Company — Напитки → Продукты питания (Packaged Foods & Meats)
@@ -564,7 +399,6 @@
 - Iron Mountain Incorporated — Электроника и компьютеры → Недвижимость (Other Specialized REITs)
 - FactSet — Программы и облачные сервисы → Инвестиции и биржи (Financial Exchanges & Data)
 - Smiths Group — Авиация, космос и оборона → Промышленное оборудование (General Industrials)
-- Ameriprise Financial — Банки → Инвестиции и биржи (Asset Management & Custody Banks)
 - MSA Safety — Промышленное оборудование → Бизнес-услуги (Office Services & Supplies)
 - Ball Corporation — Промышленное оборудование → Упаковка и бумага (Metal, Glass & Plastic Containers)
 - Invesco — Банки → Инвестиции и биржи (Asset Management & Custody Banks)
@@ -584,11 +418,12 @@
 - Waters Corporation — Промышленное оборудование → Биотехнологии (Life Sciences Tools & Services)
 - Versant — Телеком → Медиа и стриминг (Cable & Satellite)
 - Houlihan Lokey — Банки → Инвестиции и биржи (Investment Banking & Brokerage)
-- … и ещё 232
+- GEO Group — Инвестиции и биржи → Бизнес-услуги (Environmental & Facilities Services)
+- … и ещё 234
 
 ## Карточка компании
 
-- Город штаб-квартиры есть у 3491, действующий CEO — у 826 компаний (файл data/cards.json).
+- Город штаб-квартиры есть у 3490, действующий CEO — у 827 компаний (файл data/cards.json).
 
 ## Короткие названия известных компаний (прежнее название осталось в поиске) (4)
 - Walt Disney → Disney
@@ -652,10 +487,10 @@
 - NCR (Q524989) — 1884; в Wikidata: 1884, 1974
 - Ørsted (Q1241260) — 2006; в Wikidata: 1972, 2006
 - CVS Health (Q624375) — 1963; в Wikidata: 1963, 1996
+- Richemont (Q689240) — 1988; в Wikidata: 1979, 1987, 1988
 - Fresenius SE & Co. KGaA (Q705361) — 1912; в Wikidata: 1912, 1981
 - Australia and New Zealand Banking (Q714641) — 1835; в Wikidata: 1835, 1970
 - TVS Motor (Q3300084) — 1911; в Wikidata: 1978, 1979
-- Richemont (Q689240) — 1988; в Wikidata: 1979, 1987, 1988
 - PNC Financial Services (Q38928) — 1845; в Wikidata: 1845, 1982
 - Villeroy & Boch (Q705042) — 1748; в Wikidata: 1748, 1836
 - Tomy (Q1335998) — 1924; в Wikidata: 1924, 2006
@@ -749,8 +584,8 @@
 - American Water Works (Q467238) — 1886; в Wikidata: 1886, 1914, 1947
 - … и ещё 6
 
-Год взят из карточки Википедии там, где в Wikidata его не было: 135
-Сектор определён по отрасли из карточки Википедии (в Wikidata отрасли нет): 366
+Год взят из карточки Википедии там, где в Wikidata его не было: 134
+Сектор определён по отрасли из карточки Википедии (в Wikidata отрасли нет): 364
 
 ## Проверить год основания: в Wikidata годы расходятся больше чем на 10 лет, взят ранний (7)
 - Discovery (Q621592) — взят 1982, в Wikidata: 1982, 1994
