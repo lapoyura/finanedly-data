@@ -1,32 +1,68 @@
-# Изменения базы компаний — 2026-12-07
+# Изменения базы компаний — 2026-12-14
 
-В игре: **3564** компаний. На ручной проверке: **1** (data/review.json).
+В игре: **3562** компаний. На ручной проверке: **1** (data/review.json).
 
-## Добавлены (2)
-- MKS — Канада, Полупроводники, NASDAQ
-- Penguin Solutions — Франция, Полупроводники, NASDAQ
+## Добавлены (7)
+- Fosun Pharmaceutical — Китай, Фармацевтика, Гонконг
+- Inspur — Китай, Программы и облачные сервисы, Гонконг
+- Actions Technology — Китай, Электроника и компьютеры, NASDAQ
+- SharkNinja — США, Электроника и компьютеры, NYSE
+- Tenable Network Security — США, Программы и облачные сервисы, NASDAQ
+- Freshworks — США, Программы и облачные сервисы, NASDAQ
+- Rocket Companies — США, Инвестиции и биржи, NYSE
 
-## Убраны (2)
-- SharkNinja
-- MKS Instruments
+## Убраны (9)
+- SPB Exchange - All Markets
+- Novorossiysk Commercial Sea Port
+- Leggett & Platt
+- EL5-Energo
+- Bio-Techne
+- Noventiq
+- Renaissance Insurance
+- Ozon Pharmaceutica
+- Диасофт
 
-## Изменились (8)
-- Walmart: ceo: ['Doug McMillon'] → ['John Furner']
-- Pinterest: sector: Видеоигры → Интернет-сервисы; sectors: ['Видеоигры'] → ['Интернет-сервисы']
-- Berkshire Hathaway: ceo: ['Грег Абель'] → ['Уоррен Баффетт', 'Грег Абель']
-- Aravel: name: Air France-KLM → Aravel; founded: 2004 → 2026
-- Shimano: ceo: ['Yōzō Shimano', 'Синдзабуро Симано', 'Shozo Shimano', 'Keizo Shimano'] → ['Yoshizō Shimano', 'Синдзабуро Симано', 'Shozo Shimano', 'Keizō Shimano', 'Q142375543', 'Taizo Shimano']
-- Bezeq: name: Bezeq The Israeli Telecommunication → Bezeq
-- ADP: name: Automatic Data Processing → ADP
-- Carlisle Companies: sector: Промышленное оборудование → Строительство и материалы; sectors: ['Промышленное оборудование'] → ['Строительство и материалы']
+## Изменились (26)
+- Paradox Interactive: founded: 1999 → 2004
+- CBRE: ceo: [] → ['Robert E. Sulentic']
+- CME: ceo: [] → ['Terrence A. Duffy']
+- Newmont Mining: ceo: [] → ['Natascha Viljoen']
+- Franklin Templeton Investments: ceo: [] → ['Jennifer Johnson']
+- Baker Hughes: ceo: [] → ['Lorenzo Simonelli']
+- Cardinal Health: ceo: [] → ['Jason Hollar']
+- Equifax: ceo: [] → ['Mark Begor']
+- LyondellBasell: ceo: [] → ['Peter Vanacker']
+- Thermo Fisher Scientific: ceo: [] → ['Marc N. Casper']
+- ServiceNow: ceo: [] → ['Bill McDermott']
+- MSCI: ceo: [] → ['Henry Fernandez']
+- RealNetworks: founded: 1993 → 1994
+- Ulta Beauty: ceo: [] → ['Kecia Steelman']
+- Truist Financial: ceo: [] → ['William H. Rogers Jr.']
+- HCA Healthcare: ceo: [] → ['Sam Hazen']
+- International Flavors & Fragrances: ceo: [] → ['Erik Fyrwald']
+- Sysco: ceo: [] → ['Kevin Hourican']
+- Arista Networks: ceo: [] → ['Jayshree Ullal']
+- IQVIA: ceo: [] → ['Ari Bousbib']
+- Progressive: ceo: [] → ['Tricia Griffith']
+- Wabtec: ceo: [] → ['Rafael Santana']
+- Aflac: ceo: [] → ['Dan Amos']
+- CSX: ceo: [] → ['Stephen Angel']
+- Iron Mountain: ceo: [] → ['William L. Meaney']
+- M&T Bank: ceo: [] → ['René F. Jones']
 
-## Ручные правки (overrides.json): применено 346
+## Ручные правки (overrides.json): применено 339
 
 ## Правки не применены: ID и название не совпали (0)
 —
 
-## Правки для компаний, которых нет в Wikidata-выборке (0)
-—
+## Правки для компаний, которых нет в Wikidata-выборке (7)
+- Q2306284 (SPB Exchange - All Markets)
+- Q1812555 (Leggett & Platt)
+- Q835518 (EL5-Energo)
+- Q2297567 (Noventiq)
+- Q4393241 (Renaissance Insurance)
+- Q125181605 (Ozon Pharmaceutica)
+- Q4161073 (Диасофт)
 
 ## Убраны автором (статус no) (150)
 - Groupe Bull (Q1004175)
@@ -251,17 +287,17 @@
 
 ## Капитализация и сотрудники
 
-- Капитализация (Wikidata, в долларах по курсу ЕЦБ): свежая, не старше года — **93**; старше года (в игре не показывается) — 364; валюта без курса ЕЦБ — 3; нет данных — 3255.
-- Сотрудники (Wikidata): не старше двух лет — **146**; старше двух лет (с пометкой) — 779; без даты (с пометкой) — 319; нет данных — 2471.
-- Выручка за год (Wikidata, в долларах): не старше двух лет — **178**; старше двух лет — 839; валюта без курса ЕЦБ — 22; нет данных — 2676. Из SEC (США): 1250.
+- Капитализация (Wikidata, в долларах по курсу ЕЦБ): свежая, не старше года — **93**; старше года (в игре не показывается) — 364; валюта без курса ЕЦБ — 3; нет данных — 3253.
+- Сотрудники (Wikidata): не старше двух лет — **148**; старше двух лет (с пометкой) — 778; без даты (с пометкой) — 319; нет данных — 2468.
+- Выручка за год (Wikidata, в долларах): не старше двух лет — **189**; старше двух лет — 832; валюта без курса ЕЦБ — 22; нет данных — 2670. Из SEC (США): 1247.
 
 ## Индексы
 
 - **S&P 500**: в составе 503, сопоставлено 499, из них новых для базы — 159; не найдено в Wikidata — 0
 - **S&P 400**: в составе 400, сопоставлено 361, из них новых для базы — 275; не найдено в Wikidata — 38: Agree Realty (ADC), AGNC Investment (AGNC), American Healthcare REIT (AHR), APi Group (APG), BrightSpring Health Services (BTSG), Chemed Corp. (CHE), Columbia Banking System (COLB), CareTrust REIT (CTRE), Darling Ingredients (DAR), DT Midstream (DTM), Dycom Industries (DY), EastGroup Properties (EGP), Equity Lifestyle Properties (ELS), Ensign Group (ENSG), Essent Group Ltd. (ESNT), First Financial Bankshares (FFIN), Fabrinet (FN), First Industrial Realty Trust (FR), Glaukos (GKOS), Healthcare Realty Trust (HR), Independence Realty Trust (IRT), Kinsale Capital Group (KNSL), Kilroy Realty Corp (KRC), Kite Realty Group Trust (KRG), Matador Resources (MTDR), Novanta (NOVT), Omega Healthcare Investors (OHI), Option Care Health (OPCH), RBC Bearings (RBC), Rexford Industrial Realty (REXR), Ryan Specialty (RYAN), Sabra Health Care REIT (SBRA), Sotera Health (SHC), Selective Insurance Group (SIGI), Sensata Technologies (ST), STAG Industrial (STAG), Sterling Infrastructure (STRL), Viper Energy (VNOM)
-- **S&P 600**: в составе 603, сопоставлено 445, из них новых для базы — 386; не найдено в Wikidata — 157: American Assets Trust (AAT), Arbor Realty Trust (ABR), Arcosa, Inc. (ACA), Adamas Trust, Inc. (ADAM), Atlas Energy Solutions, Inc. (AESI), Assured Guaranty Ltd. (AGO), Alignment Healthcare, Inc. (ALHC), Amn Healthcare Services, Inc. (AMN), Amerisafe, Inc. (AMSF), ANI Pharmaceuticals, Inc. (ANIP), Apple Hospitality REIT, Inc. (APLE), Apogee Enterprises, Inc. (APOG), Archrock, Inc. (AROC), Armour Residential REIT (ARR), Astec Industries, Inc. (ASTE), Astrana Health, Inc. (ASTH), Atmus Filtration Technologies Inc. (ATMU), AZZ, Inc. (AZZ), Balchem Corporation (BCPC), Saul Centers, Inc. (BFS), BioLife Solutions, Inc. (BLFS), Badger Meter, Inc. (BMI), Broadstone Net Lease, Inc. (BNL), Blackstone Mortgage Trust, Inc. (BXMT), Century Communities, Inc. (CCS), Central Garden & Pet Company (CENT), Central Garden & Pet Company (Class A) (CENTA), Certara, Inc. (CERT), City Holding Company (CHCO), Chefs' Warehouse, Inc. (CHEF), Cohu, Inc. (COHU), Collegium Pharmaceutical, Inc. (COLL), Concentra Group Holdings Parent, Inc. (CON), Crescent Energy Company (CRGY), Comstock Resources, Inc. (CRK), Centerspace Trust (CSR), CTS Corporation (CTS), Customers Bancorp, Inc. (CUBI), Curbline Properties Corp. (CURB), CVB Financial Corp. (CVBF) …
-- **Индекс МосБиржи**: в составе 44, сопоставлено 32, из них новых для базы — 6; не найдено в Wikidata — 10: iЦиан (CNRU), ЭН+ГРУП ао (ENPG), MDMG-ао (MDMG), iПозитив (POSI), Русагро (RAGR), Сургнфгз (SNGS), Т-Техно ао (T), iМКПАО ВК (VKCO), КЦ ИКС 5 (X5), Сургнфгз-п (SNGSP)
-- **Индекс широкого рынка МосБиржи**: в составе 100, сопоставлено 65, из них новых для базы — 28; не найдено в Wikidata — 31: ИНАРКТИКА (AQUA), iАстра ао (ASTR), iБАЗИС (BAZA), iВ2В-РТС (BTBR), iЦиан (CNRU), iАренадата (DATA), ЭН+ГРУП ао (ENPG), ЭталонГруп (ETLN), ДВМП ао (FESH), МКПАО ЮМГ (GEMC), ГЛОРАКС (GLRX), Лента ао (LENT), РСетиЛЭ-п (LSNGP), MDMG-ао (MDMG), РоссЦентр (MRKC), РСетиЦП ао (MRKP), РсетВол ао (MRKV), РСетиСЗ ао (MRKZ), РСетиМР ао (MSRS), НКХП ао (NKHP), iПозитив (POSI), Русагро (RAGR), Селигдар (SELG), Сургнфгз (SNGS), Т-Техно ао (T), iМКПАО ВК (VKCO), ВИ.ру (VSEH), iВУШХолднг (WUSH), КЦ ИКС 5 (X5), Займер ао (ZAYM), Сургнфгз-п (SNGSP)
+- **S&P 600**: в составе 603, сопоставлено 446, из них новых для базы — 387; не найдено в Wikidata — 155: American Assets Trust (AAT), Arbor Realty Trust (ABR), Arcosa, Inc. (ACA), Adamas Trust, Inc. (ADAM), Atlas Energy Solutions, Inc. (AESI), Assured Guaranty Ltd. (AGO), Alignment Healthcare, Inc. (ALHC), Amn Healthcare Services, Inc. (AMN), Amerisafe, Inc. (AMSF), ANI Pharmaceuticals, Inc. (ANIP), Apple Hospitality REIT, Inc. (APLE), Apogee Enterprises, Inc. (APOG), Archrock, Inc. (AROC), Armour Residential REIT (ARR), Astec Industries, Inc. (ASTE), Astrana Health, Inc. (ASTH), Atmus Filtration Technologies Inc. (ATMU), AZZ, Inc. (AZZ), Balchem Corporation (BCPC), Saul Centers, Inc. (BFS), Badger Meter, Inc. (BMI), Broadstone Net Lease, Inc. (BNL), Blackstone Mortgage Trust, Inc. (BXMT), Century Communities, Inc. (CCS), Central Garden & Pet Company (CENT), Central Garden & Pet Company (Class A) (CENTA), Certara, Inc. (CERT), City Holding Company (CHCO), Chefs' Warehouse, Inc. (CHEF), Cohu, Inc. (COHU), Collegium Pharmaceutical, Inc. (COLL), Concentra Group Holdings Parent, Inc. (CON), Crescent Energy Company (CRGY), Comstock Resources, Inc. (CRK), Centerspace Trust (CSR), CTS Corporation (CTS), Customers Bancorp, Inc. (CUBI), Curbline Properties Corp. (CURB), CVB Financial Corp. (CVBF), CVR Energy, Inc. (CVI) …
+- **Индекс МосБиржи**: в составе 44, сопоставлено 30, из них новых для базы — 4; не найдено в Wikidata — 12: iЦиан (CNRU), ЭН+ГРУП ао (ENPG), MDMG-ао (MDMG), iПозитив (POSI), Русагро (RAGR), Ренессанс (RENI), Сургнфгз (SNGS), Совкомбанк (SVCB), Т-Техно ао (T), iМКПАО ВК (VKCO), КЦ ИКС 5 (X5), Сургнфгз-п (SNGSP)
+- **Индекс широкого рынка МосБиржи**: в составе 100, сопоставлено 54, из них новых для базы — 19; не найдено в Wikidata — 42: ИНАРКТИКА (AQUA), iАстра ао (ASTR), iБАЗИС (BAZA), iВ2В-РТС (BTBR), iЦиан (CNRU), iАренадата (DATA), iДиасофт (DIAS), ЭЛ5Энер ао (ELFV), ЭН+ГРУП ао (ENPG), ЭталонГруп (ETLN), ДВМП ао (FESH), МКПАО ЮМГ (GEMC), ГЛОРАКС (GLRX), Хэдхантер (HEAD), Лента ао (LENT), РСетиЛЭ-п (LSNGP), MDMG-ао (MDMG), РоссЦентр (MRKC), РСетиЦП ао (MRKP), РсетВол ао (MRKV), РСетиСЗ ао (MRKZ), РСетиМР ао (MSRS), НКХП ао (NKHP), НКНХ ап (NKNCP), НМТП ао (NMTP), iОзонФарм (OZPH), iПозитив (POSI), Русагро (RAGR), Ренессанс (RENI), Селигдар (SELG), Сургнфгз (SNGS), iСофтлайн (SOFL), СПБ Биржа (SPBE), Т-Техно ао (T), ЮГК (UGLD), iМКПАО ВК (VKCO), ВИ.ру (VSEH), ВСМПО-АВСМ (VSMO), iВУШХолднг (WUSH), КЦ ИКС 5 (X5) …
 - **FTSE 100**: в составе 100, сопоставлено 100, из них новых для базы — 38; не найдено в Wikidata — 0
 - **S&P/TSX 60**: в составе 60, сопоставлено 60, из них новых для базы — 18; не найдено в Wikidata — 0
 - **S&P/ASX 200**: в составе 200, сопоставлено 188, из них новых для базы — 153; не найдено в Wikidata — 12: Abacus Storage King (ASK), Catalyst Metals (CYL), Dyno Nobel (DNL), Freightways Group (FRW), Generation Development Group (GDG), Greatland Resources (GGP), L1 Group (L1G), Ora Banda Mining (OBM), Redox (RDX), Region Group (RGN), Stanmore Resources (SMR), Vault Minerals (VAU)
@@ -324,9 +360,9 @@
 - Charter Communications — Телеком → Медиа и стриминг (Cable & Satellite)
 - Agilent Technologies — Электроника и компьютеры → Биотехнологии (Life Sciences Tools & Services)
 - The Carlyle Group — Банки → Инвестиции и биржи (Asset Management & Custody Banks)
+- Morningstar, Inc. — Банки → Инвестиции и биржи (Financial Exchanges & Data)
 - Robinhood — Банки → Инвестиции и биржи (Investment Banking & Brokerage)
 - Aon plc — Бизнес-услуги → Страхование (Insurance Brokers)
-- Morningstar, Inc. — Банки → Инвестиции и биржи (Financial Exchanges & Data)
 - Interactive Brokers — Банки → Инвестиции и биржи (Investment Banking & Brokerage)
 - Johnson Controls — Промышленное оборудование → Строительство и материалы (Building Products)
 - Stanley Black & Decker — Розничные сети → Промышленное оборудование (Industrial Machinery & Supplies & Components)
@@ -339,12 +375,12 @@
 - Charles Schwab Corporation — Банки → Инвестиции и биржи (Investment Banking & Brokerage)
 - First Solar — Электроэнергетика → Полупроводники (Semiconductors)
 - Exelon — Нефть и газ → Электроэнергетика (Electric Utilities)
+- Lululemon Athletica — Розничные сети → Одежда и обувь (Apparel, Accessories & Luxury Goods)
 - Franklin Templeton Investments — Банки → Инвестиции и биржи (Asset Management & Custody Banks)
 - F5, Inc. — Программы и облачные сервисы → Электроника и компьютеры (Communications Equipment)
 - London Stock Exchange Group — Банки → Инвестиции и биржи (Finance and Credit Services)
 - KLA Corporation — Электроника и компьютеры → Полупроводники (Semiconductor Materials & Equipment)
 - Lazard — Банки → Инвестиции и биржи (Diversified Capital Markets)
-- Lululemon Athletica — Розничные сети → Одежда и обувь (Apparel, Accessories & Luxury Goods)
 - Regeneron Pharmaceuticals — Фармацевтика → Биотехнологии (Biotechnology)
 - Equinix — Интернет-сервисы → Недвижимость (Data Center REITs)
 - Clorox — Продукты питания → Бытовая химия и косметика (Household Products)
@@ -380,25 +416,26 @@
 - Digital Realty Trust — Инвестиции и биржи → Недвижимость (Data Center REITs)
 - Huntington Ingalls Industries — Промышленное оборудование → Авиация, космос и оборона (Aerospace & Defense)
 - Wabtec — Перевозки и логистика → Промышленное оборудование (Construction Machinery & Heavy Transportation Equipment)
-- Teledyne Technologies — Промышленное оборудование → Электроника и компьютеры (Electronic Equipment & Instruments)
 - NextEra Energy — Нефть и газ → Электроэнергетика (Multi-Utilities)
+- Haleon — Бытовая химия и косметика → Фармацевтика (Pharmaceuticals, Biotechnology and Marijuana Producers)
 - Diebold Nixdorf — Розничные сети → Электроника и компьютеры (Electronic Equipment & Instruments)
 - Synaptics — Электроника и компьютеры → Полупроводники (Semiconductors)
 - Weyerhaeuser — Упаковка и бумага → Недвижимость (Timber REITs)
 - Ameriprise Financial — Банки → Инвестиции и биржи (Asset Management & Custody Banks)
 - Jacobs Engineering Group — Бизнес-услуги → Строительство и материалы (Construction & Engineering)
 - SSE plc — Нефть и газ → Электроэнергетика (Electricity)
+- Teledyne Technologies — Промышленное оборудование → Электроника и компьютеры (Electronic Equipment & Instruments)
 - The J.M. Smucker Company — Напитки → Продукты питания (Packaged Foods & Meats)
 - AutoNation — Розничные сети → Автомобили и автодетали (Automotive Retail)
 - Viasat — Телеком → Электроника и компьютеры (Communications Equipment)
 - Northern Trust — Банки → Инвестиции и биржи (Asset Management & Custody Banks)
 - Genpact — Бизнес-услуги → Программы и облачные сервисы (Data Processing & Outsourced Services)
 - Kyndryl — Бизнес-услуги → Программы и облачные сервисы (IT Consulting & Other Services)
-- Haleon — Бытовая химия и косметика → Фармацевтика (Pharmaceuticals, Biotechnology and Marijuana Producers)
 - Six Flags — Медиа и стриминг → Туризм и отели (Leisure Facilities)
 - Iron Mountain Incorporated — Электроника и компьютеры → Недвижимость (Other Specialized REITs)
 - FactSet — Программы и облачные сервисы → Инвестиции и биржи (Financial Exchanges & Data)
 - Smiths Group — Авиация, космос и оборона → Промышленное оборудование (General Industrials)
+- Constellation Energy — Нефть и газ → Электроэнергетика (Electric Utilities)
 - MSA Safety — Промышленное оборудование → Бизнес-услуги (Office Services & Supplies)
 - Ball Corporation — Промышленное оборудование → Упаковка и бумага (Metal, Glass & Plastic Containers)
 - Invesco — Банки → Инвестиции и биржи (Asset Management & Custody Banks)
@@ -408,7 +445,6 @@
 - Realty Income Corporation — Инвестиции и биржи → Недвижимость (Retail REITs)
 - Ecolab — Промышленное оборудование → Химия и удобрения (Specialty Chemicals)
 - US Foods — Рестораны → Продукты питания (Food Distributors)
-- Constellation Energy — Нефть и газ → Электроэнергетика (Electric Utilities)
 - Brink's — Перевозки и логистика → Бизнес-услуги (Security & Alarm Services)
 - Cognex Corporation — Программы и облачные сервисы → Электроника и компьютеры (Electronic Equipment & Instruments)
 - Weir Group — Металлы и добыча → Промышленное оборудование (Industrial Engineering)
@@ -419,11 +455,11 @@
 - Versant — Телеком → Медиа и стриминг (Cable & Satellite)
 - Houlihan Lokey — Банки → Инвестиции и биржи (Investment Banking & Brokerage)
 - GEO Group — Инвестиции и биржи → Бизнес-услуги (Environmental & Facilities Services)
-- … и ещё 234
+- … и ещё 235
 
 ## Карточка компании
 
-- Город штаб-квартиры есть у 3490, действующий CEO — у 827 компаний (файл data/cards.json).
+- Город штаб-квартиры есть у 3488, действующий CEO — у 851 компаний (файл data/cards.json).
 
 ## Короткие названия известных компаний (прежнее название осталось в поиске) (4)
 - Walt Disney → Disney
@@ -459,18 +495,18 @@
 - Moderna (Q17081612) — 2010; в Wikidata: 2010, 2016
 - Deere (Q496302) — 1837; в Wikidata: 1837, 1868
 - Kawasaki Heavy Industries (Q748148) — 1896; в Wikidata: 1878, 1939, 1969, 2000
+- State Bank of India (Q1340361) — 1955; в Wikidata: 1806, 1955
 - Commerzbank (Q157617) — 1870; в Wikidata: 1870, 1958
 - DuPont (Q221062) — 1802; в Wikidata: 1802, 2015
 - Kering (Q931207) — 1962; в Wikidata: 1955, 1962
-- State Bank of India (Q1340361) — 1955; в Wikidata: 1806, 1955
 - Target (Q1046951) — 1902; в Wikidata: 1902, 1962
 - Merck KGaA (Q156959) — 1668; в Wikidata: 1668, 1850
 - Eli Lilly (Q632240) — 1876; в Wikidata: 1875, 1901
 - Legrand (Q636755) — 1865; в Wikidata: 1904, 1953
 - DHL (Q157645) — 1995; в Wikidata: 1989, 1995
 - SABMiller (Q4995) — 1999; в Wikidata: 1895, 2002
-- Commonwealth Bank (Q285328) — 1911; в Wikidata: 1911, 1991
 - Teva Pharmaceutical Industries (Q898750) — 1935; в Wikidata: 1901, 1944
+- Commonwealth Bank (Q285328) — 1911; в Wikidata: 1911, 1991
 - Citizen Watch (Q1368019) — 1918; в Wikidata: 1918, 1930, 2007, 2016
 - Beiersdorf (Q201691) — 1882; в Wikidata: 1880, 1882, 1922
 - Alcoa (Q135325) — 1888; в Wikidata: 1888, 1907
@@ -578,14 +614,14 @@
 - Bunzl (Q872718) — 1854; в Wikidata: 1940, 1952, 1957
 - General American Transportation (Q940421) — 1898; в Wikidata: 1898, 1902, 1916, 1933
 - Consol Energy (Q945521) — 1864; в Wikidata: 1864, 1991
-- PDF Solutions (Q7118809) — 1991; в Wikidata: 1991, 1992
 - Ingredion (Q8273105) — 1906; в Wikidata: 1906, 1959, 1969, 1997
 - Koppers (Q1784126) — 1912; в Wikidata: 1912, 1988
 - American Water Works (Q467238) — 1886; в Wikidata: 1886, 1914, 1947
-- … и ещё 6
+- Medibank Private (Q6806228) — 1975; в Wikidata: 1975, 1997
+- … и ещё 5
 
-Год взят из карточки Википедии там, где в Wikidata его не было: 134
-Сектор определён по отрасли из карточки Википедии (в Wikidata отрасли нет): 364
+Год взят из карточки Википедии там, где в Wikidata его не было: 135
+Сектор определён по отрасли из карточки Википедии (в Wikidata отрасли нет): 367
 
 ## Проверить год основания: в Wikidata годы расходятся больше чем на 10 лет, взят ранний (7)
 - Discovery (Q621592) — взят 1982, в Wikidata: 1982, 1994
