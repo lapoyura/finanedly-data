@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14",
- "count": 1,
+ "updated": "2026-12-21",
+ "count": 2,
  "companies": [
   {
    "id": "Q3303765",
@@ -36,6 +36,40 @@
    "sector_group": null,
    "problems": [
     "сектор не определён: отрасль не указана"
+   ]
+  },
+  {
+   "id": "Q119140995",
+   "name": "MarineMax",
+   "name_ru": null,
+   "aliases": [],
+   "country": "США",
+   "region": "Северная Америка",
+   "sector": "Розничные сети",
+   "sectors": [
+    "Розничные сети"
+   ],
+   "industries": [],
+   "founded": 1998,
+   "exchange": null,
+   "ticker": null,
+   "founders": [],
+   "ceo": [],
+   "hq": [],
+   "popularity": 1,
+   "level": "эксперт",
+   "idx": [
+    "SP600"
+   ],
+   "card": {},
+   "source": "https://www.wikidata.org/wiki/Q119140995",
+   "sector_group": "Торговля",
+   "notes": [
+    "сектор определён по типу объекта в Wikidata: retail chain",
+    "добавлена из индекса (SP600)"
+   ],
+   "problems": [
+    "нет биржи"
    ]
   }
  ]
