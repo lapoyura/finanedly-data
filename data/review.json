@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-21",
- "count": 2,
+ "updated": "2026-12-28",
+ "count": 4,
  "companies": [
+  {
+   "id": "Q585666",
+   "name": "NGK",
+   "name_ru": "Niterra",
+   "aliases": [
+    "5334",
+    "NGK Spark Plug",
+    "NGK Spark Plug Co. Ltd.",
+    "NGK Spark Plug Co.,Ltd.",
+    "Nippon Tokushu Tōgyō Kabushiki-gaisha",
+    "Niterra",
+    "Niterra Co. Ltd.",
+    "Niterra Co., Ltd."
+   ],
+   "country": "Япония",
+   "region": "Азия",
+   "sector": "Автомобили и автодетали",
+   "sectors": [
+    "Автомобили и автодетали"
+   ],
+   "industries": [
+    "automotive industry"
+   ],
+   "founded": 1936,
+   "exchange": "Nagoya Stock Exchange Premier Market",
+   "ticker": "5334",
+   "founders": [
+    "Ngk"
+   ],
+   "ceo": [],
+   "hq": [
+    "Хигаси"
+   ],
+   "popularity": 13,
+   "level": "эксперт",
+   "idx": [],
+   "card": {
+    "hq_ru": "Хигаси",
+    "hq_en": "Higashi-ku"
+   },
+   "source": "https://www.wikidata.org/wiki/Q585666",
+   "sector_group": "Транспорт",
+   "problems": [
+    "незнакомая биржа: Nagoya Stock Exchange Premier Market"
+   ]
+  },
   {
    "id": "Q3303765",
    "name": "Mead Johnson",
@@ -36,6 +82,44 @@
    "sector_group": null,
    "problems": [
     "сектор не определён: отрасль не указана"
+   ]
+  },
+  {
+   "id": "Q6109069",
+   "name": "JTEKT",
+   "name_ru": null,
+   "aliases": [
+    "6473",
+    "JTEKT Corporation"
+   ],
+   "country": "Япония",
+   "region": "Азия",
+   "sector": null,
+   "sectors": [],
+   "industries": [],
+   "founded": 2006,
+   "exchange": "Nagoya Stock Exchange Premier Market",
+   "ticker": "6473",
+   "founders": [],
+   "ceo": [],
+   "hq": [
+    "Осака"
+   ],
+   "popularity": 10,
+   "level": "эксперт",
+   "idx": [],
+   "card": {
+    "hq_ru": "Осака",
+    "hq_en": "Osaka"
+   },
+   "source": "https://www.wikidata.org/wiki/Q6109069",
+   "employees": 43456,
+   "employees_date": null,
+   "employees_old": true,
+   "sector_group": null,
+   "problems": [
+    "сектор не определён: отрасль не указана",
+    "незнакомая биржа: Nagoya Stock Exchange Premier Market"
    ]
   },
   {
